@@ -4,6 +4,11 @@
 [ext_resource type="Texture2D" path="res://assets/title-screen/walnut-wordmark-medieval.png" id="2_wordmark"]
 [ext_resource type="AudioStream" path="res://assets/title-screen/titlescreen_music.ogg" id="3_music"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_valley_wide"]
+atlas = ExtResource("1_valley")
+region = Rect2(0, 0, 1536, 864)
+filter_clip = true
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_play"]
 bg_color = Color(0.084, 0.318, 0.329, 1)
 border_width_left = 2
@@ -78,7 +83,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-texture = ExtResource("1_valley")
+texture = SubResource("AtlasTexture_valley_wide")
 expand_mode = 1
 stretch_mode = 6
 
