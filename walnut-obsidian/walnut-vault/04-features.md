@@ -14,3 +14,7 @@
 ## Treehouse
 
 - [[Treehouse interior]] records the standalone room, furniture layout and collisions, and translucent windowed front wall.
+
+## Cinematic introduction
+
+- [[Cinematic introduction]] records the validated standalone Shot 0, asset approvals, and remaining integration work.

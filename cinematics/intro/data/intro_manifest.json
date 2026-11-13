@@ -1,0 +1,41 @@
+{
+  "shots": [
+    {
+      "shot": 0,
+      "title": "The Beginning",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_00.tscn",
+      "notes": "Standalone visual preview. Title integration, cinematic audio, and the cut into Shot 1 are pending.",
+      "assets": [
+        {
+          "subshot": null,
+          "asset_id": "shot_00_valley",
+          "filename": "res://assets/title-screen/valley.png",
+          "description": "Existing title valley artwork used for the entire doorway push",
+          "reference_images": ["res://assets/title-screen/valley.png"],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [1536, 1024],
+          "revision": "existing title asset",
+          "approval_status": "approved",
+          "approval_evidence": "User directed Shot 0 to zoom into the existing valley background and approved the standalone implementation.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "shot_00_wordmark",
+          "filename": "res://assets/title-screen/walnut-wordmark-medieval.png",
+          "description": "Existing Walnut wordmark that slides up at the start of Shot 0",
+          "reference_images": ["res://assets/title-screen/walnut-wordmark-medieval.png"],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [2172, 724],
+          "revision": "existing title asset",
+          "approval_status": "approved",
+          "approval_evidence": "User approved the standalone implementation and confirmed the Walnut title slides up before the zoom.",
+          "implementation_status": "implemented"
+        }
+      ]
+    }
+  ]
+}

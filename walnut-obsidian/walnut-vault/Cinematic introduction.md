@@ -1,0 +1,21 @@
+# Cinematic introduction
+
+The approved storyboard runs from the valley title into Player's treehouse, the festival and its disappearance, the Owl encounter, and a return to the treehouse. Follow [[08-art-bible]] and use the supplied Treehouse, Player, Owl, and dialogue UI references. Keep the cinematic scenes isolated from [[Treehouse interior]].
+
+## Shot 0
+
+Open `res://cinematics/intro/shots/shot_00.tscn` in Godot and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. The scene emits `finished` at 3 seconds and holds its camera position in the standalone preview. The scene fits a 16:9 composition inside the available viewport and scales it uniformly.
+
+Validated in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. The standalone preview is silent pending cinematic audio, and Shot 1 is pending asset and implementation approvals. Title Play wiring, save integration, and the final gameplay handoff each require the integration approval described in the production specification.
+
+## Asset review and handoff
+
+`res://cinematics/intro/data/intro_manifest.json` records the scene and asset progress. Shot 0 reuses the title assets. The trial doorway image was superseded when Paddy requested a zoom into the existing valley and is excluded from the project. Keep revisions traceable and stage new assets before production use. Present each new image for explicit approval individually. Request separate permission to implement each shot after all its required generated images have been approved.
+
+The next planned image is Shot 1's empty room viewed diagonally down from the doorway. Use the supplied Treehouse reference and the existing room as the geometry guides. Keep Player's seated poses, backpack, and coin as separate images.
+
+### Open production decisions
+
+- The dialogue formula gives 30.25 seconds for Shot 9 and 123.85 seconds for Shot 11 before action and holds. The approved plan keeps the script and timing formula and uses the shorter timings.
+- Shot 6's ladder is planned for a side of the treehouse landing outside the title framing.
+- Cinematic music, ambience, and sound effects still need sourcing and provenance. The existing Ogg is documented for title-screen use.
