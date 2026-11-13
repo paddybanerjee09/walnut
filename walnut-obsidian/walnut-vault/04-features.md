@@ -10,3 +10,7 @@
 ## Player character
 
 - [[Player character placeholder]] records the staged eight-direction idle and walk atlas, camera, and Godot animation resource.
+
+## Treehouse
+
+- [[Treehouse interior]] records the standalone room scene, staged artwork, and collision layout.

@@ -1,6 +1,33 @@
 {
   "assets": [
     {
+      "path": "assets/staging/treehouse/background.png",
+      "original_url": null,
+      "source": "ChatGPT Image Nov 13, 2026, 02_44_09 PM.png (user attachment)",
+      "creator": "OpenAI image generation (user-supplied ChatGPT image)",
+      "license": "No separate license supplied; user-provided for the Walnut prototype",
+      "attribution": "No attribution requirements supplied",
+      "usage": "Placeholder treehouse interior background"
+    },
+    {
+      "path": "assets/staging/treehouse/bed.png",
+      "original_url": null,
+      "source": "ChatGPT Image Nov 13, 2026, 02_45_08 PM.png (user attachment)",
+      "creator": "OpenAI image generation (user-supplied ChatGPT image)",
+      "license": "No separate license supplied; user-provided for the Walnut prototype",
+      "attribution": "No attribution requirements supplied",
+      "usage": "Treehouse bed sprite"
+    },
+    {
+      "path": "assets/staging/treehouse/desk.png",
+      "original_url": null,
+      "source": "ChatGPT Image Nov 13, 2026, 02_45_16 PM.png (user attachment)",
+      "creator": "OpenAI image generation (user-supplied ChatGPT image)",
+      "license": "No separate license supplied; user-provided for the Walnut prototype",
+      "attribution": "No attribution requirements supplied",
+      "usage": "Treehouse desk sprite"
+    },
+    {
       "path": "assets/title-screen/valley.png",
       "original_url": null,
       "reference": "Walnutbackgroundreference.png (user attachment)",
