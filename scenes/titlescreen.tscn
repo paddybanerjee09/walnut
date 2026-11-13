@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://d04ghyv4qqp56"]
 
-[ext_resource type="Texture2D" path="res://assets/title-screen/valley.png" id="1_valley"]
-[ext_resource type="Texture2D" path="res://assets/title-screen/walnut-wordmark-medieval.png" id="2_wordmark"]
-[ext_resource type="AudioStream" path="res://assets/title-screen/titlescreen_music.ogg" id="3_music"]
+[ext_resource type="Texture2D" uid="uid://dxmyh0bom31ph" path="res://assets/title-screen/valley.png" id="1_valley"]
+[ext_resource type="Texture2D" uid="uid://c0kybxtnk8bwg" path="res://assets/title-screen/walnut-wordmark-medieval.png" id="2_wordmark"]
+[ext_resource type="AudioStream" uid="uid://bpkdg07qgo17d" path="res://assets/title-screen/titlescreen_music.ogg" id="3_music"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_valley_wide"]
 atlas = ExtResource("1_valley")
@@ -18,23 +18,8 @@ border_width_bottom = 2
 border_color = Color(0.918, 0.804, 0.529, 1)
 corner_radius_top_left = 28
 corner_radius_top_right = 28
-corner_radius_bottom_left = 28
 corner_radius_bottom_right = 28
-shadow_color = Color(0.051, 0.188, 0.204, 0.6)
-shadow_size = 4
-shadow_offset = Vector2(0, 4)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
-bg_color = Color(0.125, 0.388, 0.361, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.984, 0.929, 0.659, 1)
-corner_radius_top_left = 28
-corner_radius_top_right = 28
 corner_radius_bottom_left = 28
-corner_radius_bottom_right = 28
 shadow_color = Color(0.051, 0.188, 0.204, 0.6)
 shadow_size = 4
 shadow_offset = Vector2(0, 4)
@@ -48,8 +33,23 @@ border_width_bottom = 2
 border_color = Color(0.918, 0.804, 0.529, 1)
 corner_radius_top_left = 28
 corner_radius_top_right = 28
-corner_radius_bottom_left = 28
 corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.125, 0.388, 0.361, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.984, 0.929, 0.659, 1)
+corner_radius_top_left = 28
+corner_radius_top_right = 28
+corner_radius_bottom_right = 28
+corner_radius_bottom_left = 28
+shadow_color = Color(0.051, 0.188, 0.204, 0.6)
+shadow_size = 4
+shadow_offset = Vector2(0, 4)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_focus"]
 draw_center = false
@@ -60,8 +60,8 @@ border_width_bottom = 2
 border_color = Color(0.984, 0.929, 0.659, 1)
 corner_radius_top_left = 33
 corner_radius_top_right = 33
-corner_radius_bottom_left = 33
 corner_radius_bottom_right = 33
+corner_radius_bottom_left = 33
 expand_margin_left = 4.0
 expand_margin_top = 4.0
 expand_margin_right = 4.0
@@ -75,7 +75,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Background" type="TextureRect" parent="."]
+[node name="Background" type="TextureRect" parent="." unique_id=1994292486]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -87,16 +87,16 @@ texture = SubResource("AtlasTexture_valley_wide")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="Menu" type="VBoxContainer" parent="."]
+[node name="Menu" type="VBoxContainer" parent="." unique_id=764786850]
 layout_mode = 0
-offset_left = 474.0
+offset_left = 563.0
 offset_top = 171.0
-offset_right = 1030.0
+offset_right = 1119.0
 offset_bottom = 441.0
 mouse_filter = 2
 theme_override_constants/separation = 20
 
-[node name="Wordmark" type="TextureRect" parent="Menu"]
+[node name="Wordmark" type="TextureRect" parent="Menu" unique_id=2126578503]
 custom_minimum_size = Vector2(0, 185)
 layout_mode = 2
 mouse_filter = 2
@@ -104,22 +104,22 @@ texture = ExtResource("2_wordmark")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="PlayButton" type="Button" parent="Menu"]
+[node name="PlayButton" type="Button" parent="Menu" unique_id=1412735412]
 custom_minimum_size = Vector2(164, 56)
 layout_mode = 2
 size_flags_horizontal = 4
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.984, 0.929, 0.659, 1)
-theme_override_colors/font_hover_color = Color(1, 0.97, 0.83, 1)
 theme_override_colors/font_focus_color = Color(1, 0.97, 0.83, 1)
 theme_override_colors/font_pressed_color = Color(0.984, 0.929, 0.659, 1)
+theme_override_colors/font_hover_color = Color(1, 0.97, 0.83, 1)
 theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxFlat_play")
-theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_pressed")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
 theme_override_styles/focus = SubResource("StyleBoxFlat_focus")
 text = "Play"
 
-[node name="Music" type="AudioStreamPlayer" parent="."]
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1926120964]
 stream = ExtResource("3_music")
 autoplay = true

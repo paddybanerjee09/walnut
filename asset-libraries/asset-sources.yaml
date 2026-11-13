@@ -1,0 +1,31 @@
+sources:
+  - name: Kenney
+    domain: kenney.nl
+    allowed: true
+    licenses: [CC0]
+    auto_import: true
+
+  - name: itch.io
+    domain: itch.io
+    allowed: true
+    approved_packs_only: true
+    auto_import: false
+
+  - name: OpenGameArt
+    domain: opengameart.org
+    allowed: true
+    approved_assets_only: true
+    auto_import: false
+
+  - name: Freesound
+    domain: freesound.org
+    allowed: true
+    licenses: [CC0]
+    auto_import: false
+
+policy:
+  unknown_sources: reject
+  missing_license: reject
+  identity_assets: placeholders_only
+  record_provenance: true
+  require_style_match: true

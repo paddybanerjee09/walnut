@@ -1,0 +1,14 @@
+---
+description: Walnut project-wide development rules
+alwaysApply: true
+---
+
+Follow the root AGENTS.md instructions.
+
+Before implementing a feature, read the relevant
+project documentation and inspect existing code.
+
+Treat Godot source files as the implementation
+source of truth.
+
+Do not mark a feature complete without validation.

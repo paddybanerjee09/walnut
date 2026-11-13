@@ -1,6 +1,6 @@
 # Walnut Project Memory
 
-This vault contains persistent project context and memory.
+This vault contains persistent project context and memory. When making additions to the following sections, create NEW .md files that branch off of those existing ones, creating a nested structure where the 8 files function as indexes to the other feature-specific docs. When subfeatures are implemented of any given feature, nest documents again.
 
 ## Navigation
 

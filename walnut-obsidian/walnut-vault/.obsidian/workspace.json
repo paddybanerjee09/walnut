@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08-art-bible.md",
+                "file": "00-index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "08-art-bible"
+              "title": "00-index"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "08-art-bible.md",
+                "file": "00-index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "08-art-bible.md",
+                "file": "00-index.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "08-art-bible.md",
+                "file": "00-index.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -191,12 +191,13 @@
   "active": "036d9ed239853405",
   "lastOpenFiles": [
     "08-art-bible.md",
-    "00-index.md",
-    "01-game-design.md",
     "07-handoffs.md",
+    "04-features.md",
+    "01-game-design.md",
+    "00-index.md",
+    "Untitled",
     "06-bugs.md",
     "05-decisions.md",
-    "04-features.md",
     "02-architecture.md",
     "03-levels.md"
   ]

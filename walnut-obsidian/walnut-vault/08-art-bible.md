@@ -2,7 +2,7 @@
 
 ## Creative direction
 
-Walnut is a whimsical fantasy world with an ancient, nostalgic feel. Draw on the warmth of *Animal Crossing*, the playful fantasy of *Adventure Time*, and the expressive shapes of *Steven Universe*.
+Walnut is a whimsical fantasy world with an ancient, nostalgic feel. Draw on the warmth of _Animal Crossing_, the playful fantasy of _Adventure Time_, and the expressive shapes of _Steven Universe_.
 
 ## Gameplay camera
 
@@ -10,12 +10,12 @@ Use a three-quarter view. Keep the angle consistent across gameplay environments
 
 ## Illustration style
 
-| Element | Direction |
-| --- | --- |
-| Visual style | Cartoon 2D vector artwork. Use *Prodigy*, *Animal Crossing*, *Adventure Time*, and *Steven Universe* as visual references. |
-| Shape language | Build solid forms from hard-edged shapes with rounded corners. Use *Steven Universe* for expressive silhouettes and *Born of Bread* for chunky forms. |
-| Brushes | Use the fountain pen for all drawing. Make exceptions only when another brush is absolutely necessary. |
-| Texture and detail | Keep fills mostly flat and texture sparse. Let silhouettes and colour blocks carry the detail. |
+|Element|Direction|
+|---|---|
+|Visual style|Cartoon 2D vector artwork. Use _Prodigy_, _Animal Crossing_, _Adventure Time_, and _Steven Universe_ as visual references.|
+|Shape language|Build solid forms from hard-edged shapes with rounded corners. Use _Steven Universe_ for expressive silhouettes and _Born of Bread_ for chunky forms.|
+|Brushes|Use the fountain pen for all drawing. Make exceptions only when another brush is absolutely necessary.|
+|Texture and detail|Keep fills mostly flat and texture sparse. Let silhouettes and colour blocks carry the detail.|
 
 ## Lighting and shading
 
@@ -25,7 +25,7 @@ Draw only ambient occlusion into the base artwork. Keep it localized to creases,
 
 The reference combines muted earth tones, soft pastels, and saturated accents. Moss, bark, clay, ochre, and parchment give the world an aged, grounded feel. Creams, blush pinks, mint greens, and pale blues bring warmth and whimsy. Deep plums, ocean blues, and teals give cooler scenes depth, while bright coral, citrus yellow, and violet work as focal accents.
 
-The values below are representative RGB samples from the supplied *TR’s Palette Challenge* image. Each colour was sampled from the interior of its swatch, and the lists follow the image from left to right. Individual colour names are descriptive labels for Walnut.
+The values below are representative RGB samples from the supplied _TR’s Palette Challenge_ image. Each colour was sampled from the interior of its swatch, and the lists follow the image from left to right. Individual colour names are descriptive labels for Walnut.
 
 ### Great Barrier Reef
 
@@ -258,3 +258,17 @@ The values below are representative RGB samples from the supplied *TR’s Palett
 - Pale Olive — `#BDC97F`
 - Leaf Green — `#8DB16C`
 - Dark Moss — `#546D45`
+
+### In Game/Export Asset Sizing
+
+|Asset|Size in game at 1280 × 720|Suggested export|
+|---|---|---|
+|Player and similarly sized NPCs|96 px tall, width varies|192 px-tall silhouette in a 256 × 256 px frame|
+|Small creatures|40–64 px tall|80–128 px-tall silhouette, with room for animation|
+|Ground tiles, if using a tilemap|64 × 64 px per cell|128 × 128 px per cell at 2×, with the tilemap scaled accordingly|
+|Dropped items|24–32 px across|64 × 64 px transparent canvas|
+|Inventory and HUD icons|32–40 px across|80 × 80 px transparent canvas|
+|Dialogue portraits|128–192 px across|384 × 384 px transparent canvas|
+|World props|Crate around 48–64 px wide, door around 120–140 px tall|2× the intended size, preserving proportions|
+|Full-screen title or menu background|1280 × 720 px|1920 × 1080 px at 16:9|
+|Scrolling or parallax background|Sized to the camera’s visible area and travel|Start with 1920 × 1080 px per screen of coverage, then extend or tile each layer as needed|
