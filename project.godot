@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Walnut"
-run/main_scene="uid://d04ghyv4qqp56"
+run/main_scene="res://scenes/titlescreen.tscn"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
