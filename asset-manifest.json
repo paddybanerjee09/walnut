@@ -1,0 +1,43 @@
+{
+  "assets": [
+    {
+      "path": "assets/title-screen/valley.png",
+      "original_url": null,
+      "reference": "Walnutbackgroundreference.png (user attachment)",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated project placeholder; no third-party asset imported",
+      "attribution": "None added; preserve reference provenance",
+      "usage": "Title screen background",
+      "palette": [
+        "Morning Glory Pool",
+        "Meltwater Pulse",
+        "Planetarium"
+      ],
+      "generation_prompt": "Use case: precise-object-edit / illustration-story. Asset: full-bleed text-free background for the Walnut Godot title screen. Use gpt-image-2.6-sunburst if model routing supports it. Use the attached reference as the composition and style target. Create a fresh faithful rendition of the same wide landscape, omitting the gold Walnut lettering entirely and naturally painting in the sky, clouds and distant ridges it covered. Preserve the original visual balance closely: broad rounded tree canopy and cozy timber treehouse with blue roof, balcony and curved staircase on the left; earthy path and low fence on a mossy cliff with violet flowers in the near left; layered sage and dusty teal mountains, bright turquoise winding river and small waterfalls to the right; playful blue sky and chunky pastel clouds. Keep the upper right comparatively calm for a separate title overlay. Walnut Art Bible: whimsical, ancient and nostalgic fantasy; 2D fountain-pen-like hard-edged color blocks with rounded corners, expressive chunky silhouettes and mostly flat fills; sparse texture and only localized ambient occlusion at overlaps. Preserve the reference's foreground three-quarter view and use moss, bark, ochre, pale sky blue, deep pine teal, slate teal and restrained violet accents. Match the reference's broad shapes and simplified illustration, no glossy rendering, cast shadows, or realism. 3:2 landscape, edge to edge. No text, lettering, logos, watermarks, borders, characters or UI."
+    },
+    {
+      "path": "assets/title-screen/walnut-wordmark-medieval.png",
+      "original_url": null,
+      "style_reference_url": "https://hypixel.net/",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated project placeholder; no third-party asset imported",
+      "attribution": "None added",
+      "usage": "Title screen wordmark",
+      "palette": [
+        "Daybreak",
+        "Bonfire",
+        "Morning Glory Pool"
+      ],
+      "generation_prompt": "Use case: logo-brand. Create a replacement wordmark, exact text WALNUT (W A L N U T), with tall uppercase W and slightly smaller uppercase A L N U T in sharp medieval whimsical fantasy lettering. Match the typographic energy of the Hypixel network logo: broad tightly spaced capitals with lively height variation, pointed wedge serifs, chiseled facets, hard angular diagonals, and dramatic tapered strokes like the lettering on a medieval adventure map. Original Walnut design with an oversized angular W, an angular A counter and pointed corners on L, N, U, and T. The letter edges and tips must be visibly sharp, with small notches and asymmetric cuts, almost no round curves. Avoid bulbous, bubbly, cartoon-script letters, swash curls and pill-shaped serifs. Warm amber faces and sparse lighter parchment facets, restrained dark ochre bevel along lower edges, and a deep pine-teal silhouette that reads cleanly against sky, consistent with Walnut's 2D fantasy art bible. Keep the feel welcoming, like a children's fantasy quest. Standalone custom wordmark, wide 3:1 layout, fills canvas with small even clear margins, transparent alpha background. No plaque, icons, scenery, sparkles, flourishes detached from letters, swords, crowns, watermark, or any other text."
+    },
+    {
+      "path": "assets/title-screen/titlescreen_music.ogg",
+      "original_url": null,
+      "source": "titlescreen_music.ogg (user attachment)",
+      "creator": "Not provided",
+      "license": "Not provided; supplied for use in this title screen",
+      "attribution": "Not provided",
+      "usage": "Title screen music"
+    }
+  ]
+}
