@@ -3,12 +3,14 @@
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/background.png" id="1_background"]
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/bed.png" id="2_bed"]
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/desk.png" id="3_desk"]
+[ext_resource type="Texture2D" path="res://assets/staging/treehouse/chair.png" id="4_chair"]
+[ext_resource type="Texture2D" path="res://assets/staging/treehouse/front-wall.png" id="5_front_wall"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_horizontal_wall"]
 size = Vector2(1108, 24)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_side_wall"]
-size = Vector2(24, 347)
+size = Vector2(24, 411)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bed"]
 size = Vector2(210, 58)
@@ -16,20 +18,26 @@ size = Vector2(210, 58)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_desk"]
 size = Vector2(235, 50)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chair"]
+size = Vector2(62, 34)
+
 [node name="Treehouse" type="Node2D"]
 y_sort_enabled = true
 
 [node name="Background" type="Sprite2D" parent="."]
 z_index = -1
-scale = Vector2(0.76555024, 0.76555024)
+scale = Vector2(0.76555024, 0.90452261)
 texture = ExtResource("1_background")
 centered = false
+region_enabled = true
+region_rect = Rect2(0, 145, 1672, 796)
+region_filter_clip_enabled = true
 
 [node name="Walls" type="StaticBody2D" parent="."]
 collision_mask = 0
 
 [node name="BackWall" type="CollisionShape2D" parent="Walls"]
-position = Vector2(640, 358)
+position = Vector2(640, 294)
 shape = SubResource("RectangleShape2D_horizontal_wall")
 
 [node name="FrontEdge" type="CollisionShape2D" parent="Walls"]
@@ -37,15 +45,15 @@ position = Vector2(640, 729)
 shape = SubResource("RectangleShape2D_horizontal_wall")
 
 [node name="LeftEdge" type="CollisionShape2D" parent="Walls"]
-position = Vector2(98, 543.5)
+position = Vector2(98, 511.5)
 shape = SubResource("RectangleShape2D_side_wall")
 
 [node name="RightEdge" type="CollisionShape2D" parent="Walls"]
-position = Vector2(1182, 543.5)
+position = Vector2(1182, 511.5)
 shape = SubResource("RectangleShape2D_side_wall")
 
 [node name="Bed" type="StaticBody2D" parent="."]
-position = Vector2(521, 428)
+position = Vector2(995, 364)
 collision_mask = 0
 
 [node name="Sprite" type="Sprite2D" parent="Bed"]
@@ -58,8 +66,22 @@ offset = Vector2(-793, -756)
 position = Vector2(0, -29)
 shape = SubResource("RectangleShape2D_bed")
 
+[node name="Chair" type="StaticBody2D" parent="."]
+position = Vector2(995, 627)
+collision_mask = 0
+
+[node name="Sprite" type="Sprite2D" parent="Chair"]
+scale = Vector2(0.104, 0.104)
+texture = ExtResource("4_chair")
+centered = false
+offset = Vector2(-599, -1229)
+
+[node name="Footprint" type="CollisionShape2D" parent="Chair"]
+position = Vector2(0, -17)
+shape = SubResource("RectangleShape2D_chair")
+
 [node name="Desk" type="StaticBody2D" parent="."]
-position = Vector2(995, 420)
+position = Vector2(995, 669)
 collision_mask = 0
 
 [node name="Sprite" type="Sprite2D" parent="Desk"]
@@ -71,3 +93,14 @@ offset = Vector2(-887, -798)
 [node name="Footprint" type="CollisionShape2D" parent="Desk"]
 position = Vector2(0, -25)
 shape = SubResource("RectangleShape2D_desk")
+
+[node name="FrontWall" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 1, 0.48)
+z_index = 1
+position = Vector2(87, 412)
+scale = Vector2(0.5354, 0.54417)
+texture = ExtResource("5_front_wall")
+centered = false
+region_enabled = true
+region_rect = Rect2(54, 77, 2064, 566)
+region_filter_clip_enabled = true

@@ -1,6 +1,26 @@
 {
   "assets": [
     {
+      "path": "assets/staging/treehouse/chair.png",
+      "original_url": null,
+      "reference": "User-supplied treehouse desk and bed",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated project placeholder; no third-party asset imported",
+      "attribution": "None added",
+      "usage": "Treehouse chair sprite layered behind the desk",
+      "generation_prompt": "Use case illustration-story. New separate game prop for Walnut. The supplied desk and bed PNGs are style references only. Generate exactly one cozy simple armless wooden desk chair, from the same slightly overhead straight-on orthographic camera as the desk, facing toward the viewer so that the front edge of its seat and upper surface are visible. Warm honey oak and dark umber outline, rounded hard-edged chunky proportions, matte flat fill, a few restrained woodgrain lines and localized ambient occlusion. Small muted sage green seat cushion to echo the bed. Tall wooden slat back readable when the chair is tucked behind a desk. Four simple legs. Isolate it on genuine transparent alpha, centered with modest margins, no floor, no cast shadow, no text or other props. Route to gpt-image-2.6-flare if available."
+    },
+    {
+      "path": "assets/staging/treehouse/front-wall.png",
+      "original_url": null,
+      "reference": "Back wall of the user-supplied treehouse background",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated project placeholder; no third-party asset imported",
+      "attribution": "None added",
+      "usage": "Translucent foreground wall and window in the treehouse",
+      "generation_prompt": "Use case illustration-story. Create a replacement separate foreground wall game sprite for Walnut. Input room is a style and exact wall proportions reference. Copy the back wall's proportions exactly: outer width is 3.6 times the outer height, including the rails. Use the same thick warm amber top beam, chunky rounded square end caps, vertical honey oak boards, narrow side posts, and a narrower dark baseboard. Outer silhouette is a horizontal rectangle 3.6:1, never an extra-wide short strip. Put one arched four-pane sage green window on the left at 20.6 percent of the full wall width from the left edge. It is the only opening, with pale mint glass. Match the supplied room's warm flat palette, dark umber outlines, sparse grain and localized ambient occlusion. Draw the wall alone front-on without taper, centered on a genuinely transparent canvas, with the wall itself opaque so game engine can apply opacity. No floor, foliage, other scenery, other objects, or lettering. Route to gpt-image-2.6-flare if available."
+    },
+    {
       "path": "assets/staging/treehouse/background.png",
       "original_url": null,
       "source": "ChatGPT Image Nov 13, 2026, 02_44_09 PM.png (user attachment)",

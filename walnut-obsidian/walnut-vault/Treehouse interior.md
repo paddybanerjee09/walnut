@@ -1,5 +1,7 @@
 # Treehouse interior
 
-Open `res://scenes/treehouse.tscn` in Godot and run the current scene with F6. The background, bed, and desk use separate supplied textures in `res://assets/staging/treehouse/`.
+Open `res://scenes/treehouse.tscn` in Godot and run the current scene with F6. The background, bed, desk, chair, and front wall use separate textures in `res://assets/staging/treehouse/`.
 
-The floor perimeter and the furniture footprints are static collision on physics layer 1. The closed door is part of the back wall. The bed and desk sort at their front edges, so a future player can sort with them using a node origin at its feet.
+The background is framed from the top of the back wall down to the floor edge. The bed sits against the back wall on the right, across from the desk. The chair is tucked behind the desk. The translucent front wall matches the back wall's on-screen dimensions and has an arched window across from the closed door.
+
+The floor perimeter and all three furniture footprints use static collision on physics layer 1. The furniture sorts at its front edges, so a future player can sort with it using a node origin at its feet.

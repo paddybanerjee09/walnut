@@ -13,4 +13,4 @@
 
 ## Treehouse
 
-- [[Treehouse interior]] records the standalone room scene, staged artwork, and collision layout.
+- [[Treehouse interior]] records the standalone room, furniture layout and collisions, and translucent windowed front wall.
