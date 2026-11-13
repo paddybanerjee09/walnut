@@ -53,7 +53,7 @@ position = Vector2(1182, 511.5)
 shape = SubResource("RectangleShape2D_side_wall")
 
 [node name="Bed" type="StaticBody2D" parent="."]
-position = Vector2(995, 364)
+position = Vector2(1065, 364)
 collision_mask = 0
 
 [node name="Sprite" type="Sprite2D" parent="Bed"]
