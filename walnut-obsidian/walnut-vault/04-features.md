@@ -17,4 +17,4 @@
 
 ## Cinematic introduction
 
-- [[Cinematic introduction]] records the title sequence through approved Shot 4 and the standalone Shot 5 preview with the extended frozen village view and synchronized walking sound.
+- [[Cinematic introduction]] records the title sequence through approved Shot 5, including the extended frozen village view and synchronized walking sound.
