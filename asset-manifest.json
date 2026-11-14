@@ -1,6 +1,51 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-05/05-07-walk-window.png",
+      "original_url": null,
+      "reference": "05-04-window.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "First illustrated stride toward the window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-08-approach-window.png",
+      "original_url": null,
+      "reference": "05-07-walk-window.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Next illustrated stride approaching the window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-09-walk-door.png",
+      "original_url": null,
+      "reference": "05-04-window.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Illustrated rear three-quarter stride toward the door"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-10-threshold.png",
+      "original_url": null,
+      "reference": "05-06-door.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Illustrated final stride across the open doorway"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-11-left-knob.png",
+      "original_url": null,
+      "reference": "05-06-door.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Original-size brass knob on the viewer-left flat face of the open door"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png",
       "original_url": null,
       "reference": "03-01-festival-v3.png",

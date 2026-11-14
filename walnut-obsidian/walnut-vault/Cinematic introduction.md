@@ -34,6 +34,8 @@ The approved four-second shot follows the festival. The music and crowd bed cut 
 
 Open `res://cinematics/intro/shots/shot_05.tscn` and press F6 to review the nine-second shot. Player rises from the desk, crosses to the left window, sees the motionless, slightly grey villagers in the same festival layout, then turns and exits through the rear door. Creaking floorboards and the door accompany the walk. The shot awaits user approval.
 
+Player's walks use four illustrated poses. The hood matches the preceding shot's olive color across the rise, window reaction, and walking frames. The open-door poses use the original-size brass knob on the viewer-left flat face.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.

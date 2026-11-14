@@ -4,18 +4,20 @@ signal finished
 
 const FRAME_SIZE := Vector2(1280.0, 720.0)
 const RISE := preload("res://assets/staging/cinematics/intro/shot-05/05-03-rise-v2.png")
-const ROOM := preload("res://assets/staging/cinematics/intro/shot-05/05-02-room.png")
 const WINDOW := preload("res://assets/staging/cinematics/intro/shot-05/05-04-window.png")
 const REACTION := preload("res://assets/staging/cinematics/intro/shot-05/05-05-reaction.png")
 const OPEN_DOOR := preload("res://assets/staging/cinematics/intro/shot-05/05-06-door.png")
-const CHAIR_FEET := Vector2(696.0, 632.0)
-const WINDOW_FEET := Vector2(219.0, 594.0)
-const DOOR_FEET := Vector2(429.0, 389.0)
+const FIRST_STEP := preload("res://assets/staging/cinematics/intro/shot-05/05-07-walk-window.png")
+const NEXT_STEP := preload("res://assets/staging/cinematics/intro/shot-05/05-08-approach-window.png")
+const DOOR_STEP := preload("res://assets/staging/cinematics/intro/shot-05/05-09-walk-door.png")
+const THRESHOLD := preload("res://assets/staging/cinematics/intro/shot-05/05-10-threshold.png")
+# Sampled from the lit hood in Shot 4's final pose.
+const HOOD_GREEN := Vector3(136.0, 148.0, 57.0) / 255.0
 
 @onready var frame: Control = $Frame
 @onready var room: TextureRect = $Frame/Room
-@onready var player: AnimatedSprite2D = $Frame/Player
 @onready var village: TextureRect = $Frame/FrozenFestival
+@onready var knob: TextureRect = $Frame/Knob
 @onready var fade: ColorRect = $Frame/Fade
 @onready var footstep: AudioStreamPlayer = $Footstep
 @onready var door: AudioStreamPlayer = $Door
@@ -25,21 +27,18 @@ func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
 	var shot := create_tween().set_parallel()
-	shot.tween_callback(_show_room.bind(RISE)).set_delay(0.72)
-	shot.tween_callback(_start_walk.bind(CHAIR_FEET, 1.94, &"walk_w")).set_delay(1.5)
-	shot.tween_property(player, "position", WINDOW_FEET, 1.5).from(CHAIR_FEET).set_delay(1.5)
-	shot.tween_property(player, "scale", Vector2.ONE * 1.79, 1.5).from(Vector2.ONE * 1.94).set_delay(1.5)
-	shot.tween_callback(_show_room.bind(WINDOW)).set_delay(3.0)
+	shot.tween_callback(_show_pose.bind(RISE, Rect2(875, 280, 208, 205), Vector3(87, 114, 77))).set_delay(0.72)
+	shot.tween_callback(_show_pose.bind(FIRST_STEP, Rect2(646, 245, 160, 162), Vector3(65, 97, 60))).set_delay(1.5)
+	shot.tween_callback(_show_pose.bind(NEXT_STEP, Rect2(345, 248, 157, 165), Vector3(161, 144, 50))).set_delay(2.24)
+	shot.tween_callback(_show_pose.bind(WINDOW, Rect2(227, 234, 153, 154), Vector3(58, 95, 62))).set_delay(3.0)
 	shot.tween_callback(village.show).set_delay(4.0)
 	shot.tween_callback(village.hide).set_delay(5.5)
-	shot.tween_callback(_show_room.bind(REACTION)).set_delay(5.5)
-	shot.tween_callback(_start_walk.bind(WINDOW_FEET, 1.79, &"walk_ne")).set_delay(6.5)
-	shot.tween_property(player, "position", DOOR_FEET, 1.68).from(WINDOW_FEET).set_delay(6.5)
-	shot.tween_property(player, "scale", Vector2.ONE * 1.37, 1.68).from(Vector2.ONE * 1.79).set_delay(6.5)
+	shot.tween_callback(_show_pose.bind(REACTION, Rect2(215, 229, 169, 164), Vector3(70, 104, 59))).set_delay(5.5)
+	shot.tween_callback(_show_pose.bind(DOOR_STEP, Rect2(295, 236, 157, 158), Vector3(132, 134, 47))).set_delay(6.5)
 	shot.tween_callback(_open_door).set_delay(7.96)
-	shot.tween_property(player, "modulate:a", 0.0, 0.28).from(1.0).set_delay(8.18)
+	shot.tween_callback(_show_pose.bind(OPEN_DOOR, Rect2(), Vector3.ZERO)).set_delay(8.46)
 	shot.tween_property(fade, "modulate:a", 1.0, 0.5).from(0.0).set_delay(8.5)
-	for time in [1.60, 1.97, 2.33, 2.69, 6.62, 7.0, 7.38, 7.76, 8.13]:
+	for time in [1.50, 2.24, 3.0, 6.5, 7.22, 8.02]:
 		shot.tween_callback(footstep.play).set_delay(time)
 	shot.tween_callback(finished.emit).set_delay(9.0)
 
@@ -50,21 +49,15 @@ func _fit_frame() -> void:
 	frame.position = (size - FRAME_SIZE * fit) * 0.5
 
 
-func _show_room(texture: Texture2D) -> void:
-	player.hide()
-	player.stop()
+func _show_pose(texture: Texture2D, hood: Rect2, source_green: Vector3) -> void:
 	room.texture = texture
-
-
-func _start_walk(feet: Vector2, sprite_scale: float, animation: StringName) -> void:
-	room.texture = ROOM
-	player.position = feet
-	player.scale = Vector2.ONE * sprite_scale
-	player.show()
-	player.play(animation, 1.4)
+	var palette := room.material as ShaderMaterial
+	palette.set_shader_parameter(&"hood_bounds", Vector4(hood.position.x, hood.position.y, hood.end.x, hood.end.y))
+	palette.set_shader_parameter(&"source_green", source_green / 255.0)
+	palette.set_shader_parameter(&"hood_green", HOOD_GREEN)
 
 
 func _open_door() -> void:
-	room.texture = OPEN_DOOR
-	player.play(&"walk_n", 1.2)
+	_show_pose(THRESHOLD, Rect2(533, 204, 88, 86), Vector3(142, 143, 48))
+	knob.show()
 	door.play()
