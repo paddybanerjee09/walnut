@@ -953,6 +953,51 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 11,
+      "title": "The Explanation",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_11.tscn",
+      "notes": "Packing, the twenty-two original dialogue lines, two seconds of reaction, and a one-second fade. The typewriter rules give about 123.85 seconds of autoplay dialogue before the action and holds.",
+      "assets": [
+        {
+          "subshot": "Opening",
+          "asset_id": "11-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
+          "description": "Player packs while Owl watches",
+          "reference_images": [
+            "05-02-room.png",
+            "07-04-player-reaction.png",
+            "OwlRefImage.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "Dialogue",
+          "asset_id": "11-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
+          "description": "Player turns toward Owl",
+          "reference_images": [
+            "11-01-treehouse-packing.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }

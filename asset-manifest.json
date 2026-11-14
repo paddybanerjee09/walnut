@@ -1,6 +1,24 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
+      "original_url": null,
+      "reference": "05-02-room.png, 07-04-player-reaction.png, OwlRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player packs while Owl watches"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
+      "original_url": null,
+      "reference": "11-01-treehouse-packing.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player turns toward Owl"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-10/10-01-owl-gaze.png",
       "original_url": null,
       "reference": "09-01-encounter.png, OwlRefImage.png",
