@@ -165,7 +165,7 @@
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_02.tscn",
       "approval_status": "approved",
-      "notes": "The user approved the revised three-second shot. It now plays in the title sequence with continuous festival ambience from Shot 1.",
+      "notes": "Approved shot with the user-requested extra half-second on the silent sigh. Total duration is 3.5 seconds. Festival ambience continues from Shot 1.",
       "assets": [
         {
           "subshot": null,

@@ -23,8 +23,8 @@ func _ready() -> void:
 	var shot := create_tween().set_parallel()
 	shot.tween_callback(_show_pose.bind(GLANCE)).set_delay(0.7)
 	shot.tween_callback(_show_pose.bind(SIGH)).set_delay(1.4)
-	shot.tween_callback(_show_pose.bind(RESUME)).set_delay(2.1)
-	shot.tween_callback(_finish).set_delay(3.0)
+	shot.tween_callback(_show_pose.bind(RESUME)).set_delay(2.6)
+	shot.tween_callback(_finish).set_delay(3.5)
 
 
 func _fit_frame() -> void:

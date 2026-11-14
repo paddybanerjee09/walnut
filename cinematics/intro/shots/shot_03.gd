@@ -18,7 +18,7 @@ func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
 	if play_festival_preview:
-		festival.play(17.0)
+		festival.play(17.5)
 	var shot := create_tween()
 	var dance := create_tween()
 	for beat in range(3):
