@@ -5,6 +5,7 @@ const SHOTS: Array[PackedScene] = [
 	preload("res://cinematics/intro/shots/shot_01.tscn"),
 	preload("res://cinematics/intro/shots/shot_02.tscn"),
 	preload("res://cinematics/intro/shots/shot_03.tscn"),
+	preload("res://cinematics/intro/shots/shot_04.tscn"),
 ]
 
 @onready var festival: AudioStreamPlayer = $Festival
@@ -18,8 +19,10 @@ func _start_shot(index: int) -> void:
 	var shot := SHOTS[index].instantiate()
 	if index == 1:
 		festival.play(8.0)
-	if index > 0:
+	if index >= 1 and index <= 3:
 		shot.play_festival_preview = false
+	if index == 4:
+		festival.stop()
 	shot.connect(&"finished", _on_shot_finished.bind(index, shot), CONNECT_ONE_SHOT)
 	add_child(shot)
 

@@ -17,4 +17,4 @@
 
 ## Cinematic introduction
 
-- [[Cinematic introduction]] records the title sequence through approved Shot 3 and the standalone Shot 4 preview.
+- [[Cinematic introduction]] records the title sequence through approved Shot 4.

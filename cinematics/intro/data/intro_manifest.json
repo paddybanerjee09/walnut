@@ -318,7 +318,8 @@
       "title": "Silence",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_04.tscn",
-      "notes": "Standalone four-second preview awaiting whole-shot approval. Festival ambience ends at the preceding cut; three brief coin taps are followed by silence.",
+      "approval_status": "approved",
+      "notes": "User approved the four-second shot. Festival ambience stops at the cut into the shot; three brief coin taps are followed by silence.",
       "assets": [
         {
           "subshot": null,

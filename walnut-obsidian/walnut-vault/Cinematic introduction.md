@@ -28,7 +28,7 @@ The dance circle and ribbon carriers cycle through three poses while the window,
 
 ## Shot 4
 
-Open `res://cinematics/intro/shots/shot_04.tscn` and press F6. The standalone four-second shot returns to Shot 2's room. The seven coins tip and settle by 0.6 seconds with three short taps. Player freezes, then looks toward the left-wall window in silence. The reviewer approved the three new frames, and the shot awaits user approval.
+The approved four-second shot follows the festival. The music and crowd bed cut at the transition. The seven coins tip and settle by 0.6 seconds with three short taps. Player freezes, then looks toward the left-wall window in silence. Open `res://cinematics/intro/shots/shot_04.tscn` and press F6 for standalone playback.
 
 ## Treehouse continuity
 
