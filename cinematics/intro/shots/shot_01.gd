@@ -17,6 +17,8 @@ const POSES: Array[Texture2D] = [
 const POSE_TIMES: Array[float] = [0.0, 1.0, 1.47, 2.12, 3.24, 4.5, 5.15]
 const CONTACT_TIMES: Array[float] = [2.17, 3.29, 4.55]
 
+var play_festival_preview := true
+
 @onready var frame: Control = $Frame
 @onready var room: TextureRect = $Frame/Room
 @onready var incoming_pose: TextureRect = $Frame/IncomingPose
@@ -29,7 +31,8 @@ func _ready() -> void:
 	_fit_frame()
 	room.texture = POSES[0]
 	incoming_pose.hide()
-	festival.play(8.0)
+	if play_festival_preview:
+		festival.play(8.0)
 	var shot := create_tween().set_parallel()
 	for index in range(1, POSES.size()):
 		var time := POSE_TIMES[index]

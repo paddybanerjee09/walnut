@@ -1,15 +1,31 @@
 extends Control
 
-const OPENING: PackedScene = preload("res://cinematics/intro/shots/shot_00.tscn")
-const ORDINARY_DAY: PackedScene = preload("res://cinematics/intro/shots/shot_01.tscn")
+const SHOTS: Array[PackedScene] = [
+	preload("res://cinematics/intro/shots/shot_00.tscn"),
+	preload("res://cinematics/intro/shots/shot_01.tscn"),
+	preload("res://cinematics/intro/shots/shot_02.tscn"),
+]
+
+@onready var festival: AudioStreamPlayer = $Festival
 
 
 func _ready() -> void:
-	var opening := OPENING.instantiate()
-	opening.connect(&"finished", _start_ordinary_day.bind(opening), CONNECT_ONE_SHOT)
-	add_child(opening)
+	_start_shot(0)
 
 
-func _start_ordinary_day(opening: Node) -> void:
-	opening.queue_free()
-	add_child(ORDINARY_DAY.instantiate())
+func _start_shot(index: int) -> void:
+	var shot := SHOTS[index].instantiate()
+	if index == 1:
+		festival.play(8.0)
+	if index > 0:
+		shot.play_festival_preview = false
+	shot.connect(&"finished", _on_shot_finished.bind(index, shot), CONNECT_ONE_SHOT)
+	add_child(shot)
+
+
+func _on_shot_finished(index: int, shot: Node) -> void:
+	if index + 1 == SHOTS.size():
+		festival.stop()
+		return
+	shot.queue_free()
+	_start_shot(index + 1)

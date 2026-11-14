@@ -16,7 +16,7 @@ The user approved the opening, reach, and lift. The user-authorized reviewer app
 
 ## Shot 2
 
-Open `res://cinematics/intro/shots/shot_02.tscn` and press F6. The revised three-second shot cuts to the opposite side of the desk, where Player pauses, glances at the left-wall window, sighs visibly, and turns back to the loose coin. Its fixed background holds the desk in the front-right corner, the bed below its own window with a gap to the wall, and a clear floor beside the desk. The standalone preview starts the crowd recording where Shot 1 ends. The reviewer approved the corrected base and poses. The revision awaits whole-shot approval.
+The approved three-second shot follows Shot 1 from the title's Play button. Player pauses, glances at the left-wall window, sighs visibly, and turns back to the loose coin. The desk sits in the front-right corner and the bed sits below its own window, separated from the wall trim. Festival ambience continues across the cut. For a standalone preview, open `res://cinematics/intro/shots/shot_02.tscn` and press F6.
 
 Dialogue is text only, shown in the dialogue boxes defined by the production specification. Play vocal reactions such as Shot 2's sigh through character animation. The festival and other environmental sounds may accompany the action.
 

@@ -164,7 +164,8 @@
       "title": "A Distraction",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_02.tscn",
-      "notes": "Revised standalone three-second preview awaiting whole-shot approval. It uses one fixed room and pose overlays. Festival ambience is the only audio.",
+      "approval_status": "approved",
+      "notes": "The user approved the revised three-second shot. It now plays in the title sequence with continuous festival ambience from Shot 1.",
       "assets": [
         {
           "subshot": null,

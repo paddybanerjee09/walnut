@@ -7,6 +7,8 @@ const GLANCE := preload("res://assets/staging/cinematics/intro/shot-02/02-02-gla
 const SIGH := preload("res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png")
 const RESUME := preload("res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png")
 
+var play_festival_preview := true
+
 @onready var frame: Control = $Frame
 @onready var pose_overlay: TextureRect = $Frame/PoseOverlay
 @onready var festival: AudioStreamPlayer = $Festival
@@ -16,7 +18,8 @@ func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
 	# Shot 1 starts this same recording at 8 seconds and plays for 6.
-	festival.play(14.0)
+	if play_festival_preview:
+		festival.play(14.0)
 	var shot := create_tween().set_parallel()
 	shot.tween_callback(_show_pose.bind(GLANCE)).set_delay(0.7)
 	shot.tween_callback(_show_pose.bind(SIGH)).set_delay(1.4)
