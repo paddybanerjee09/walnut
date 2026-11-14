@@ -1,6 +1,50 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-02/02-01-pause-v2.png",
+      "original_url": null,
+      "reference": "01-07-release-v1.png and PlayerRefImage.png, plus TreehouseRefImage.png and the approved backpack",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player pauses over the coins beside the window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-02-glance-v1.png",
+      "original_url": null,
+      "reference": "02-01-pause-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player looks up toward the window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-03-sigh-v1.png",
+      "original_url": null,
+      "reference": "02-02-glance-v1.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player exhales softly while looking toward the window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-04-resume-v1.png",
+      "original_url": null,
+      "reference": "02-01-pause-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player returns their attention to the loose coin"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/soft-sigh.mp3",
+      "original_url": "https://freesound.org/people/Drkvixn91/sounds/318088/",
+      "creator": "Drkvixn91",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Short excerpt from the publisher's high-quality preview for Player's sigh in Shot 2"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-01/01-03-lift-v1.png",
       "original_url": null,
       "reference": "Approved reach frame and PlayerRefImage.png",

@@ -4,7 +4,7 @@ The approved storyboard runs from the valley title into Player's treehouse, the 
 
 ## Shot 0
 
-Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. The scene emits `finished` at 3 seconds and holds its camera position until Shot 1 is available. The scene fits a 16:9 composition inside the available viewport and scales it uniformly.
+Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. At 3 seconds the intro cuts to the approved Shot 1. In a standalone preview Shot 0 holds its final framing.
 
 Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Shot 0 is silent pending cinematic audio. Save integration and the final gameplay handoff are pending separate approval.
 
@@ -13,6 +13,10 @@ Validated the live Play button and doorway framing in Godot 4.7 on desktop with 
 Open `res://cinematics/intro/shots/shot_01.tscn` and press F6 to review the six-second shot. It opens on Player already seated with loose coins on the desk, then shows the reach, lift, placement, buildup, final nudge, and withdrawal. Player, chair, desk, and coins share each illustration. The backpack sits on the floor as a separate prop. Distant festival chatter runs under the shot and soft coin contacts coincide with placement, buildup, and the final adjustment.
 
 The user approved the opening, reach, and lift. The user-authorized reviewer approved the remaining frames and backpack after size and count revisions to the coins. The user then approved the complete shot. When sequencing later shots, carry the festival ambience through Shot 3 and stop it on the first frame of Shot 4.
+
+## Shot 2
+
+Open `res://cinematics/intro/shots/shot_02.tscn` and press F6. The three-second shot cuts to the opposite side of the desk, where Player pauses, glances at the window, sighs, and turns back to the loose coin. The reviewer approved all four frames. The standalone preview starts the crowd recording at the point where Shot 1 ends. The whole shot awaits user approval.
 
 ## Asset review and handoff
 
