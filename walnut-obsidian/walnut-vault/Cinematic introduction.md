@@ -12,7 +12,7 @@ Validated the live Play button and doorway framing in Godot 4.7 on desktop with 
 
 `res://cinematics/intro/data/intro_manifest.json` records the scene and asset progress. Shot 0 reuses the title assets. The trial doorway image was superseded when Paddy requested a zoom into the existing valley and is excluded from the project. Keep revisions traceable and stage new assets before production use. Present each new image for explicit approval individually. Request separate permission to implement each shot after all its required generated images have been approved.
 
-The next planned image is Shot 1's empty room viewed diagonally down from the doorway. Use the supplied Treehouse reference and the existing room as the geometry guides. Keep Player's seated poses, backpack, and coin as separate images.
+Shot 1's empty room (`01-01`) is approved and staged. Player's seated idle pose (`01-02`, coin-stacking frame 1) is pending review. Use the room and approved Player reference to register subsequent poses. Keep the backpack and coin separate.
 
 ### Open production decisions
 

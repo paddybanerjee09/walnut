@@ -36,6 +36,41 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 1,
+      "title": "An Ordinary Day",
+      "implementation_status": "planned",
+      "assets": [
+        {
+          "subshot": null,
+          "asset_id": "01-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-01/01-01-treehouse-room-v1.png",
+          "description": "Empty treehouse room from the doorway",
+          "reference_images": ["TreehouseRefImage.png", "res://assets/staging/treehouse/background.png"],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [1672, 941],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "User replied 'Okay, continue' after the room background and separate Player layer were explained.",
+          "implementation_status": "planned"
+        },
+        {
+          "subshot": null,
+          "asset_id": "01-02",
+          "filename": "exec-5a1eed71-9065-45fc-afa3-2369144a861e.png",
+          "review_source": "~/.codex/generated_images/01a1d749-4a91-7060-89f7-8a9ed08df43c/exec-5a1eed71-9065-45fc-afa3-2369144a861e.png",
+          "description": "Transparent seated idle pose facing the desk",
+          "reference_images": ["PlayerRefImage.png", "01-01-treehouse-room-v1.png"],
+          "animation_sequence": "coin stacking",
+          "frame_number": 1,
+          "resolution": [1199, 1312],
+          "revision": 1,
+          "approval_status": "generated_pending_approval",
+          "implementation_status": "planned"
+        }
+      ]
     }
   ]
 }

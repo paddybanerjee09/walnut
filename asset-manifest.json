@@ -1,6 +1,15 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-01/01-01-treehouse-room-v1.png",
+      "original_url": null,
+      "reference": "User-supplied TreehouseRefImage.png and the staged treehouse background",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Cinematic Shot 1 room viewed from the doorway"
+    },
+    {
       "path": "assets/staging/treehouse/chair.png",
       "original_url": null,
       "reference": "User-supplied treehouse desk and bed",
