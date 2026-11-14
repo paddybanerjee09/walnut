@@ -1,6 +1,60 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/portraits/player-shocked.png",
+      "original_url": null,
+      "reference": "player-default.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player shocked dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/portraits/player-confused.png",
+      "original_url": null,
+      "reference": "player-default.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player confused dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/portraits/owl-perplexed.png",
+      "original_url": null,
+      "reference": "owl-default.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Owl perplexed dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-09/09-01-encounter.png",
+      "original_url": null,
+      "reference": "08-03-arrival.png, 07-04-player-reaction.png, OwlRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player and Owl at the village entrance"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/portraits/player-default.png",
+      "original_url": null,
+      "reference": "07-04-player-reaction.png",
+      "creator": "Crop of approved Walnut cinematic artwork",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Shared dialogue portrait for Shots 9 and 11"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/portraits/owl-default.png",
+      "original_url": null,
+      "reference": "10-01-owl-gaze.png",
+      "creator": "Crop of approved Walnut cinematic artwork",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Shared dialogue portrait for Shots 9 and 11"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",
       "original_url": null,
       "reference": "05-01-frozen-festival-v2.png",

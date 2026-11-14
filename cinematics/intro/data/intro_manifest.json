@@ -898,6 +898,34 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 9,
+      "title": "The Encounter",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_09.tscn",
+      "notes": "The eight original lines use the shared unvoiced dialogue UI. The original reveal and hold rules give about 30.25 seconds of autoplay dialogue, plus a one-second settle.",
+      "assets": [
+        {
+          "subshot": "",
+          "asset_id": "09-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-09/09-01-encounter.png",
+          "description": "Player and Owl at the village entrance",
+          "reference_images": [
+            "08-03-arrival.png",
+            "07-04-player-reaction.png",
+            "OwlRefImage.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }
