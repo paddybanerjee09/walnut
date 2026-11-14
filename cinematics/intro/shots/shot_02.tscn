@@ -3,7 +3,6 @@
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_02.gd" id="1_shot"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-02/02-01-pause-v2.png" id="2_pause"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3" id="3_crowd"]
-[ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-02/soft-sigh.mp3" id="4_sigh"]
 
 [node name="Shot02" type="Control"]
 layout_mode = 3
@@ -47,7 +46,3 @@ stretch_mode = 6
 [node name="Festival" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_crowd")
 volume_db = -4.0
-
-[node name="Sigh" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("4_sigh")
-volume_db = -7.0

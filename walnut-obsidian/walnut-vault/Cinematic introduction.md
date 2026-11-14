@@ -18,6 +18,12 @@ The user approved the opening, reach, and lift. The user-authorized reviewer app
 
 Open `res://cinematics/intro/shots/shot_02.tscn` and press F6. The three-second shot cuts to the opposite side of the desk, where Player pauses, glances at the window, sighs, and turns back to the loose coin. The reviewer approved all four frames. The standalone preview starts the crowd recording at the point where Shot 1 ends. The whole shot awaits user approval.
 
+Dialogue is text only, shown in the dialogue boxes defined by the production specification. Play vocal reactions such as Shot 2's sigh through character animation. The festival and other environmental sounds may accompany the action.
+
+## Treehouse continuity
+
+Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.
+
 ## Asset review and handoff
 
 `res://cinematics/intro/data/intro_manifest.json` records the scene and asset progress. Shot 0 reuses the title assets. The trial doorway image was superseded when Paddy requested a zoom into the existing valley and is excluded from the project. Keep revisions traceable and stage new assets before production use. Present each new image for explicit approval individually. Request separate permission to implement each shot after all its required generated images have been approved.

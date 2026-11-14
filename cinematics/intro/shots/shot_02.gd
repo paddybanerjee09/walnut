@@ -10,7 +10,6 @@ const RESUME := preload("res://assets/staging/cinematics/intro/shot-02/02-04-res
 @onready var frame: Control = $Frame
 @onready var room: TextureRect = $Frame/Room
 @onready var festival: AudioStreamPlayer = $Festival
-@onready var sigh: AudioStreamPlayer = $Sigh
 
 
 func _ready() -> void:
@@ -21,7 +20,6 @@ func _ready() -> void:
 	var shot := create_tween().set_parallel()
 	shot.tween_callback(_show_pose.bind(GLANCE)).set_delay(0.7)
 	shot.tween_callback(_show_pose.bind(SIGH)).set_delay(1.4)
-	shot.tween_callback(sigh.play).set_delay(1.4)
 	shot.tween_callback(_show_pose.bind(RESUME)).set_delay(2.1)
 	shot.tween_callback(_finish).set_delay(3.0)
 
@@ -38,5 +36,4 @@ func _show_pose(pose: Texture2D) -> void:
 
 func _finish() -> void:
 	festival.stop()
-	sigh.stop()
 	finished.emit()
