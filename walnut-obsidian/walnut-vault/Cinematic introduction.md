@@ -24,6 +24,8 @@ Dialogue is text only, shown in the dialogue boxes defined by the production spe
 
 Open `res://cinematics/intro/shots/shot_03.tscn` and press F6. From inside the left-wall window, look down over a built-out village with dancers, vendors, and visitors. Hold the view for one second, pan gently for two, and hold for one more. Festival ambience continues from the point reached in Shot 2. The full illustration establishes the village layout for Shot 5, where the same rooftops, streets, stalls, and window framing will be reused for the empty view. The standalone shot awaits user approval.
 
+The dance circle and ribbon carriers cycle through three poses while the window, village, and market stalls stay aligned. The reviewer approved both added poses.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.

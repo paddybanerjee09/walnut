@@ -271,6 +271,44 @@
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer after revisions to camera height, village density, and crowd visibility.",
           "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "03-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-03/03-02-dance-step.png",
+          "description": "Dancers lift hands and step while ribbons swing",
+          "reference_images": [
+            "03-01-festival-v3.png"
+          ],
+          "animation_sequence": "festival dance",
+          "frame_number": 2,
+          "resolution": [
+            1670,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "03-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-03/03-03-dance-landing.png",
+          "description": "Dancers land and shift their weight as ribbons trail",
+          "reference_images": [
+            "03-01-festival-v3.png"
+          ],
+          "animation_sequence": "festival dance",
+          "frame_number": 3,
+          "resolution": [
+            1670,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
         }
       ]
     }

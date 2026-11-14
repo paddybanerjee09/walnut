@@ -1,6 +1,24 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-03/03-02-dance-step.png",
+      "original_url": null,
+      "reference": "03-01-festival-v3.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Dancers lift hands and step while ribbons swing"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-03/03-03-dance-landing.png",
+      "original_url": null,
+      "reference": "03-01-festival-v3.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Dancers land and shift their weight as ribbons trail"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-03/03-01-festival-v3.png",
       "original_url": null,
       "reference": "Approved Shot 2 left-wall window and Walnut title valley",
