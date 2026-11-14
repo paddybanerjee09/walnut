@@ -17,4 +17,4 @@
 
 ## Cinematic introduction
 
-- [[Cinematic introduction]] records the title sequence through approved Shot 5 and the standalone Shot 7 preview. The sequence skips the descent.
+- [[Cinematic introduction]] records the title sequence through approved Shot 7. Shot 5 cuts directly to the overcast sky in Shot 7.

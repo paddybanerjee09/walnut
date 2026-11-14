@@ -740,7 +740,7 @@
       "title": "The World Has Changed",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_07.tscn",
-      "notes": "Standalone ten-second review. Sky, withered crops, broken glass and Player reaction each hold for 2.5 seconds. User-supplied ominous ambience begins with the sky.",
+      "notes": "User-approved ten-second shot that follows Shot 5 in title playback. Sky, withered crops, broken glass and Player reaction each hold for 2.5 seconds. User-supplied ominous ambience begins with the sky.",
       "assets": [
         {
           "subshot": "A",

@@ -38,7 +38,7 @@ Player's walks use five illustrated poses. The additional approach pose at 9.22 
 
 ## Shot 7
 
-The cut after Shot 5 skips the former descent and opens on the overcast sky for 2.5 seconds. The supplied `ominoustonalambience.wav` starts on the first frame and fades up during the sky pan. Three more 2.5-second beats show the withered crops, push in on the broken glass, and pan to Player’s worried face. Open `res://cinematics/intro/shots/shot_07.tscn` and press F6 for the standalone preview. The shot awaits user approval.
+The approved shot follows Shot 5 from the title’s Play button. The cut skips the former descent and opens on the overcast sky for 2.5 seconds. The supplied `ominoustonalambience.wav` starts on the first frame and fades up during the sky pan. Three more 2.5-second beats show the withered crops, push in on the broken glass, and pan to Player’s worried face. Open `res://cinematics/intro/shots/shot_07.tscn` and press F6 for standalone playback.
 
 ## Treehouse continuity
 
