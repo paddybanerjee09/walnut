@@ -1,6 +1,66 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",
+      "original_url": null,
+      "reference": "05-01-frozen-festival-v2.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Discovery and realization reuse the same motionless villagers"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-02-approach.png",
+      "original_url": null,
+      "reference": "08-01-frozen-village.png, 05-09-walk-door.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player approaches the entrance"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-03-arrival.png",
+      "original_url": null,
+      "reference": "08-02-approach.png, OwlRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Owl lands behind Player"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-04-next-step.png",
+      "original_url": null,
+      "reference": "08-02-approach.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Follow-through walking pose"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-hoot.wav",
+      "original_url": null,
+      "creator": "Procedural audio synthesized with FFmpeg",
+      "license": "Original Walnut project audio",
+      "attribution": "None",
+      "usage": "Shot 8 hoot cue"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-wings.wav",
+      "original_url": null,
+      "creator": "Procedural audio synthesized with FFmpeg",
+      "license": "Original Walnut project audio",
+      "attribution": "None",
+      "usage": "Shot 8 wings cue"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-landing.wav",
+      "original_url": null,
+      "creator": "Procedural audio synthesized with FFmpeg",
+      "license": "Original Walnut project audio",
+      "attribution": "None",
+      "usage": "Shot 8 landing cue"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-07/07-02-withered-crops.png",
       "original_url": null,
       "reference": "06-01-overcast-sky.png and 06-02-plank-descent.png",

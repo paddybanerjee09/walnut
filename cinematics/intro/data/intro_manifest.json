@@ -819,6 +819,85 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 8,
+      "title": "The Frozen Village",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_08.tscn",
+      "notes": "Fourteen seconds. The entrance crop reveals the same statues, Player takes a cautious illustrated step, and Owl lands behind Player. The ominous bed continues.",
+      "assets": [
+        {
+          "subshot": "A/C",
+          "asset_id": "08-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",
+          "description": "Discovery and realization reuse the same motionless villagers",
+          "reference_images": [
+            "05-01-frozen-festival-v2.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "B",
+          "asset_id": "08-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-08/08-02-approach.png",
+          "description": "Player approaches the entrance",
+          "reference_images": [
+            "08-01-frozen-village.png",
+            "05-09-walk-door.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "D",
+          "asset_id": "08-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-08/08-03-arrival.png",
+          "description": "Owl lands behind Player",
+          "reference_images": [
+            "08-02-approach.png",
+            "OwlRefImage.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "B",
+          "asset_id": "08-04",
+          "filename": "res://assets/staging/cinematics/intro/shot-08/08-04-next-step.png",
+          "description": "Follow-through walking pose",
+          "reference_images": [
+            "08-02-approach.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }
