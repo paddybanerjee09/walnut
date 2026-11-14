@@ -1,6 +1,15 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-03/03-01-festival-v3.png",
+      "original_url": null,
+      "reference": "Approved Shot 2 left-wall window and Walnut title valley",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Shot 3 festival seen from inside the treehouse"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
       "original_url": null,
       "reference": "TreehouseRefImage.png, PlayerRefImage.png, Shot 1 furniture, and the reviewed Shot 2 corner repair",

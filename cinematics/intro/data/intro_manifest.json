@@ -250,6 +250,29 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 3,
+      "title": "The Festival",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_03.tscn",
+      "notes": "Standalone preview awaiting whole-shot approval. Preserve the same window, roofs, streets, and stalls for Shot 5's empty view.",
+      "assets": [
+        {
+          "subshot": null,
+          "asset_id": "03-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-03/03-01-festival-v3.png",
+          "description": "Festival dancers, villagers and market stalls seen from the high treehouse window",
+          "reference_images": ["02-01-pause-v7.png", "valley.png", "03-01 revision 2 window composition"],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [1671, 941],
+          "revision": 3,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer after revisions to camera height, village density, and crowd visibility.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }
