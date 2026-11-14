@@ -59,14 +59,28 @@
         {
           "subshot": null,
           "asset_id": "01-02",
-          "filename": "exec-10812388-faf1-49e9-951b-f8456b76e890.png",
-          "review_source": "~/.codex/generated_images/01a1d749-4a91-7060-89f7-8a9ed08df43c/exec-10812388-faf1-49e9-951b-f8456b76e890.png",
+          "filename": "res://assets/staging/cinematics/intro/shot-01/01-02-reach-v2.png",
           "description": "Full frame with Player reaching toward the first loose coin",
           "reference_images": ["01-01-opening-coins-v3.png", "PlayerRefImage.png"],
           "animation_sequence": "coin stacking",
           "frame_number": 2,
           "resolution": [1671, 941],
           "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "User approved the reach frame and requested the next frame.",
+          "implementation_status": "planned"
+        },
+        {
+          "subshot": null,
+          "asset_id": "01-03",
+          "filename": "exec-93da1e3c-52cd-4ff9-9f73-93373638d6b6.png",
+          "review_source": "~/.codex/generated_images/01a1d749-4a91-7060-89f7-8a9ed08df43c/exec-93da1e3c-52cd-4ff9-9f73-93373638d6b6.png",
+          "description": "Full frame with Player lifting one coin above the tabletop",
+          "reference_images": ["01-02-reach-v2.png", "PlayerRefImage.png"],
+          "animation_sequence": "coin stacking",
+          "frame_number": 3,
+          "resolution": [1671, 941],
+          "revision": 1,
           "approval_status": "generated_pending_approval",
           "implementation_status": "planned"
         }

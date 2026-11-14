@@ -14,7 +14,7 @@ Validated the live Play button and doorway framing in Godot 4.7 on desktop with 
 
 Shot 1 opens on the approved full illustration (`01-01`, revision 3), with Player seated at the desk and loose coins within reach. Draw Player, chair, desk, and tabletop coins together throughout the coin-stacking sequence. Use the approved opening and Player reference to align each frame. The backpack is a separate prop.
 
-Frame `01-02` shows Player reaching toward the first coin and is pending review. The next planned action is lifting that coin.
+Frame `01-02` shows Player reaching toward the first coin and is approved and staged. Frame `01-03` shows Player lifting that coin and is pending review. The next planned action is placing it on the tabletop.
 
 ### Open production decisions
 

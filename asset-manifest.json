@@ -1,6 +1,15 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-01/01-02-reach-v2.png",
+      "original_url": null,
+      "reference": "Approved Shot 1 opening frame and user-supplied PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Cinematic Shot 1 coin-stacking frame 2 with Player reaching toward the first loose coin"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-01/01-01-treehouse-room-v1.png",
       "original_url": null,
       "reference": "User-supplied TreehouseRefImage.png and the staged treehouse background",
