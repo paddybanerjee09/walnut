@@ -22,7 +22,7 @@ Dialogue is text only, shown in the dialogue boxes defined by the production spe
 
 ## Shot 3
 
-Open `res://cinematics/intro/shots/shot_03.tscn` and press F6. From inside the left-wall window, look down over a built-out village with dancers, vendors, and visitors. Hold the view for one second, pan gently for two, and hold for one more. Festival ambience continues from the point reached in Shot 2. The full illustration establishes the village layout for Shot 5, where the same rooftops, streets, stalls, and window framing will be reused for the empty view. The standalone shot awaits user approval.
+The approved festival shot follows Shot 2 from the title's Play button. From inside the left-wall window, look down over a built-out village with dancers, vendors, and visitors. Hold the view for one second, pan gently for two, and hold for one more. Festival ambience continues across the cut. The illustration establishes the village layout for Shot 5's empty view. For standalone playback, open `res://cinematics/intro/shots/shot_03.tscn` and press F6.
 
 The dance circle and ribbon carriers cycle through three poses while the window, village, and market stalls stay aligned. The reviewer approved both added poses.
 

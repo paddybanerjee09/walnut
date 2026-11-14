@@ -4,6 +4,7 @@ const SHOTS: Array[PackedScene] = [
 	preload("res://cinematics/intro/shots/shot_00.tscn"),
 	preload("res://cinematics/intro/shots/shot_01.tscn"),
 	preload("res://cinematics/intro/shots/shot_02.tscn"),
+	preload("res://cinematics/intro/shots/shot_03.tscn"),
 ]
 
 @onready var festival: AudioStreamPlayer = $Festival

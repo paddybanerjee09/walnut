@@ -256,7 +256,8 @@
       "title": "The Festival",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_03.tscn",
-      "notes": "Standalone preview awaiting whole-shot approval. Preserve the same window, roofs, streets, and stalls for Shot 5's empty view.",
+      "approval_status": "approved",
+      "notes": "The user approved the animated festival shot. Preserve the same window, roofs, streets, and stalls for Shot 5's empty view.",
       "assets": [
         {
           "subshot": null,
