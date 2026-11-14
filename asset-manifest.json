@@ -1,6 +1,15 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-05/05-12-approach-door.png",
+      "original_url": null,
+      "reference": "05-02-room.png, 05-09-walk-door.png, 05-10-threshold.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Intermediate footfall on the walk to the closed door"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-05/05-07-walk-window.png",
       "original_url": null,
       "reference": "05-04-window.png",

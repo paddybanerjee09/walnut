@@ -34,7 +34,7 @@ The approved four-second shot follows the festival. The music and crowd bed cut 
 
 Open `res://cinematics/intro/shots/shot_05.tscn` and press F6 to review the nine-second shot. Player rises from the desk, crosses to the left window, sees the motionless, slightly grey villagers in the same festival layout, then turns and exits through the rear door. Creaking floorboards and the door accompany the walk. The shot awaits user approval.
 
-Player's walks use four illustrated poses. The hood matches the preceding shot's olive color across the rise, window reaction, and walking frames. The open-door poses use the original-size brass knob on the viewer-left flat face.
+Player's walks use five illustrated poses. The additional approach pose at 7.22 seconds shows Player facing the closed door. Footsteps are cued with the illustrated footfalls, including the step across the threshold. The hood matches the preceding shot's olive color across the rise, window reaction, and walking frames. The open-door poses use the original-size brass knob on the viewer-left flat face.
 
 ## Treehouse continuity
 
