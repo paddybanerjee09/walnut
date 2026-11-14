@@ -1,6 +1,33 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-07/07-02-withered-crops.png",
+      "original_url": null,
+      "reference": "06-01-overcast-sky.png and 06-02-plank-descent.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Withered crops by the treehouse path"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-07/07-03-broken-cup.png",
+      "original_url": null,
+      "reference": "07-02-withered-crops.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Broken drinking glass and shards on the path"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-07/07-04-player-reaction.png",
+      "original_url": null,
+      "reference": "04-03-question.png, 07-02-withered-crops.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player reacts to the changed surroundings"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
       "original_url": null,
       "reference": "valley.png",
@@ -176,7 +203,7 @@
       "creator": "Not specified",
       "license": "Not supplied",
       "attribution": "Not supplied",
-      "usage": "Ominous cinematic ambience beginning during Shot 6's ladder descent"
+      "usage": "Ominous cinematic ambience beginning on the opening sky of Shot 7"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-04/04-01-topple.png",

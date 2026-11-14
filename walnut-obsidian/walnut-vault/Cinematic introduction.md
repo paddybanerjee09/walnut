@@ -36,9 +36,9 @@ The approved eleven-second shot follows Shot 4 from the title’s Play button. P
 
 Player's walks use five illustrated poses. The additional approach pose at 9.22 seconds shows Player facing the closed door. Footsteps are cued with the illustrated footfalls, including the step across the threshold. The hood matches the preceding shot's olive color across the rise, window reaction, and walking frames. The open-door poses use the original-size brass knob on the viewer-left flat face.
 
-## Shot 6
+## Shot 7
 
-Open `res://cinematics/intro/shots/shot_06.tscn` and press F6 for the standalone preview. The opening holds on the overcast sky for 2.5 seconds before four seconds of descent. Individual blue planks fastened directly to the trunk lead from the balcony to the path. Player uses illustrated reach, contact, and settle poses. The wood creaks on contact, and the supplied `ominoustonalambience.wav` fades in under the sky and carries through the descent. The shot awaits user approval.
+The cut after Shot 5 skips the former descent and opens on the overcast sky for 2.5 seconds. The supplied `ominoustonalambience.wav` starts on the first frame and fades up during the sky pan. Three more 2.5-second beats show the withered crops, push in on the broken glass, and pan to Player’s worried face. Open `res://cinematics/intro/shots/shot_07.tscn` and press F6 for the standalone preview. The shot awaits user approval.
 
 ## Treehouse continuity
 

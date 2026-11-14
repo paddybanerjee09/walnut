@@ -634,9 +634,9 @@
     {
       "shot": 6,
       "title": "The Descent",
-      "implementation_status": "implemented",
+      "implementation_status": "superseded",
       "scene": "res://cinematics/intro/shots/shot_06.tscn",
-      "notes": "Standalone 6.5-second review. Open on 2.5 seconds of overcast sky, then follow the four-second descent on separate blue planks. User-supplied ominous ambience fades in over the opening.",
+      "notes": "The user dropped the descent from the sequence and retained the sky as Shot 7A. This standalone scene records the earlier review.",
       "assets": [
         {
           "subshot": "Sky",
@@ -729,6 +729,91 @@
             810
           ],
           "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
+    },
+    {
+      "shot": 7,
+      "title": "The World Has Changed",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_07.tscn",
+      "notes": "Standalone ten-second review. Sky, withered crops, broken glass and Player reaction each hold for 2.5 seconds. User-supplied ominous ambience begins with the sky.",
+      "assets": [
+        {
+          "subshot": "A",
+          "asset_id": "07-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
+          "description": "Reused opening sky",
+          "reference_images": [
+            "valley.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "The user directed reuse of the sky for 2.5 seconds.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "B",
+          "asset_id": "07-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-07/07-02-withered-crops.png",
+          "description": "Withered crops by the treehouse path",
+          "reference_images": [
+            "06-01-overcast-sky.png and 06-02-plank-descent.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "C",
+          "asset_id": "07-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-07/07-03-broken-cup.png",
+          "description": "Broken drinking glass and shards on the path",
+          "reference_images": [
+            "07-02-withered-crops.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "D",
+          "asset_id": "07-04",
+          "filename": "res://assets/staging/cinematics/intro/shot-07/07-04-player-reaction.png",
+          "description": "Player reacts to the changed surroundings",
+          "reference_images": [
+            "04-03-question.png, 07-02-withered-crops.png and PlayerRefImage.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
           "implementation_status": "implemented"

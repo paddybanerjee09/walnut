@@ -17,4 +17,4 @@
 
 ## Cinematic introduction
 
-- [[Cinematic introduction]] records the title sequence through approved Shot 5 and the standalone sky and treehouse descent preview for Shot 6.
+- [[Cinematic introduction]] records the title sequence through approved Shot 5 and the standalone Shot 7 preview. The sequence skips the descent.
