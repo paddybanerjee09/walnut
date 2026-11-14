@@ -1,6 +1,51 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
+      "original_url": null,
+      "reference": "valley.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Opening view of the overcast sky"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-06/06-02-plank-descent.png",
+      "original_url": null,
+      "reference": "User-provided treehouse step reference",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Exterior with separate blue wooden planks fastened to the trunk"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-06/06-03-reach.png",
+      "original_url": null,
+      "reference": "PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player reaching toward the next plank"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-06/06-04-contact.png",
+      "original_url": null,
+      "reference": "PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player planting a boot on the plank"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-06/06-05-recover.png",
+      "original_url": null,
+      "reference": "PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player settling after the descent"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-05/05-12-approach-door.png",
       "original_url": null,
       "reference": "05-02-room.png, 05-09-walk-door.png, 05-10-threshold.png",

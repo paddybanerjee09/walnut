@@ -630,6 +630,110 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 6,
+      "title": "The Descent",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_06.tscn",
+      "notes": "Standalone 6.5-second review. Open on 2.5 seconds of overcast sky, then follow the four-second descent on separate blue planks. User-supplied ominous ambience fades in over the opening.",
+      "assets": [
+        {
+          "subshot": "Sky",
+          "asset_id": "06-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
+          "description": "Opening view of the overcast sky",
+          "reference_images": [
+            "valley.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "Descent",
+          "asset_id": "06-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-02-plank-descent.png",
+          "description": "Exterior with separate blue wooden planks fastened to the trunk",
+          "reference_images": [
+            "User-provided treehouse step reference"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "Descent",
+          "asset_id": "06-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-03-reach.png",
+          "description": "Player reaching toward the next plank",
+          "reference_images": [
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "step-to descent",
+          "frame_number": 1,
+          "resolution": [
+            540,
+            810
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "Descent",
+          "asset_id": "06-04",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-04-contact.png",
+          "description": "Player planting a boot on the plank",
+          "reference_images": [
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "step-to descent",
+          "frame_number": 2,
+          "resolution": [
+            530,
+            810
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": "Descent",
+          "asset_id": "06-05",
+          "filename": "res://assets/staging/cinematics/intro/shot-06/06-05-recover.png",
+          "description": "Player settling after the descent",
+          "reference_images": [
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "step-to descent",
+          "frame_number": 3,
+          "resolution": [
+            490,
+            810
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }

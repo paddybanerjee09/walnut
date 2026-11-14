@@ -36,6 +36,10 @@ The approved eleven-second shot follows Shot 4 from the title’s Play button. P
 
 Player's walks use five illustrated poses. The additional approach pose at 9.22 seconds shows Player facing the closed door. Footsteps are cued with the illustrated footfalls, including the step across the threshold. The hood matches the preceding shot's olive color across the rise, window reaction, and walking frames. The open-door poses use the original-size brass knob on the viewer-left flat face.
 
+## Shot 6
+
+Open `res://cinematics/intro/shots/shot_06.tscn` and press F6 for the standalone preview. The opening holds on the overcast sky for 2.5 seconds before four seconds of descent. Individual blue planks fastened directly to the trunk lead from the balcony to the path. Player uses illustrated reach, contact, and settle poses. The wood creaks on contact, and the supplied `ominoustonalambience.wav` fades in under the sky and carries through the descent. The shot awaits user approval.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.
@@ -47,5 +51,3 @@ Use [[Treehouse interior]], the original treehouse reference, and the approved c
 ### Open production decisions
 
 - The dialogue formula gives 30.25 seconds for Shot 9 and 123.85 seconds for Shot 11 before action and holds. The approved plan keeps the script and timing formula and uses the shorter timings.
-- Shot 6's ladder is planned for a side of the treehouse landing outside the title framing.
-- The supplied `ominoustonalambience.wav` is staged for the musical entrance during Shot 6. The existing Ogg is documented for title-screen use.
