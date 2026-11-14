@@ -17,4 +17,4 @@
 
 ## Cinematic introduction
 
-- [[Cinematic introduction]] records the title sequence through approved Shot 7. Shot 5 cuts directly to the overcast sky in Shot 7.
+- [[Cinematic introduction]] records the title sequence through the treehouse handoff after Shot 11. Shot 5 cuts directly to the overcast sky in Shot 7.

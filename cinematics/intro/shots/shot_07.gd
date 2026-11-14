@@ -5,6 +5,8 @@ signal finished
 const FRAME_SIZE := Vector2(1280, 720)
 const BEAT := 2.5
 
+@export var play_ambience_preview := true
+
 @export var plates: Array[Texture2D]
 
 @onready var frame: Control = $Frame
@@ -16,8 +18,9 @@ func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
 	_set_view(0, Vector2(-42, -24), Vector2(1.06, 1.06))
-	ambience.play()
-	create_tween().tween_property(ambience, "volume_db", 4.0, 2.0).from(-32.0)
+	if play_ambience_preview:
+		ambience.play()
+		create_tween().tween_property(ambience, "volume_db", 4.0, 2.0).from(-32.0)
 	var shot := create_tween()
 	shot.tween_property(picture, "position", Vector2(-12, -18), BEAT)
 	shot.tween_callback(_set_view.bind(1, Vector2(-16, -28), Vector2(1.08, 1.08)))

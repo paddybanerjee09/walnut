@@ -6,7 +6,7 @@ The approved storyboard runs from the valley title into Player's treehouse, the 
 
 Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. At 3 seconds the intro cuts to the approved Shot 1. In a standalone preview Shot 0 holds its final framing.
 
-Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Shot 0 is silent pending cinematic audio. Save integration and the final gameplay handoff are pending separate approval.
+Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Shot 0 is silent. Persistent save completion and existing-save bypass remain pending.
 
 ## Shot 1
 
@@ -40,14 +40,20 @@ Player's walks use five illustrated poses. The additional approach pose at 9.22 
 
 The approved shot follows Shot 5 from the title’s Play button. The cut skips the former descent and opens on the overcast sky for 2.5 seconds. The supplied `ominoustonalambience.wav` starts on the first frame and fades up during the sky pan. Three more 2.5-second beats show the withered crops, push in on the broken glass, and pan to Player’s worried face. Open `res://cinematics/intro/shots/shot_07.tscn` and press F6 for standalone playback.
 
+## Shots 8–11
+
+The village entrance shows the same motionless statues in Shots 8A and 8C. Player advances in two illustrated poses, and Owl lands behind Player after the distant hoot and wing sounds. The ominous track continues uninterrupted from Shot 7 through the encounter and fades under Owl’s close-up in Shot 10.
+
+In Shots 9 and 11 the shared RPG dialogue panel shows speaker names and portraits, without voice audio. A press reveals the current line, then a second press advances it. The original text and auto-advance timing give about 30 seconds and 124 seconds of dialogue respectively. Shot 11 opens with packing, returns to the room with Player facing Owl, and ends on a two-second reaction and one-second fade into the existing treehouse gameplay scene.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.
 
 ## Asset review and handoff
 
-`res://cinematics/intro/data/intro_manifest.json` records the scene and asset progress. Shot 0 reuses the title assets. The trial doorway image was superseded when Paddy requested a zoom into the existing valley and is excluded from the project. Keep revisions traceable and stage new assets before production use. Present each new image for explicit approval individually. Request separate permission to implement each shot after all its required generated images have been approved.
+`res://cinematics/intro/data/intro_manifest.json` records scene and asset progress. Shot 0 reuses the title assets. The earlier trial doorway image was superseded by the title valley zoom. Paddy delegated frame and shot approvals for Shots 8–11 to the reviewing agent.
 
-### Open production decisions
+### Dialogue duration
 
 - The dialogue formula gives 30.25 seconds for Shot 9 and 123.85 seconds for Shot 11 before action and holds. The approved plan keeps the script and timing formula and uses the shorter timings.
