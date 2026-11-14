@@ -1,13 +1,49 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
+      "original_url": null,
+      "reference": "TreehouseRefImage.png, PlayerRefImage.png, Shot 1 furniture, and the reviewed Shot 2 corner repair",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Fixed Shot 2 room with both windows, corner desk, and clear floor"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+      "original_url": null,
+      "reference": "Reviewed 02-01 pause revision 6 and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Leftward glance pose source"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
+      "original_url": null,
+      "reference": "02-02-glance-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Silent exhale pose source"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
+      "original_url": null,
+      "reference": "02-01-pause-v7.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Return to coins pose source"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-02/02-01-pause-v2.png",
       "original_url": null,
       "reference": "01-07-release-v1.png and PlayerRefImage.png, plus TreehouseRefImage.png and the approved backpack",
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Player pauses over the coins beside the window"
+      "usage": "Archived first Shot 2 pause frame"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-02/02-02-glance-v1.png",
@@ -16,7 +52,7 @@
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Player looks up toward the window"
+      "usage": "Archived first Shot 2 glance frame"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-02/02-03-sigh-v1.png",
@@ -25,7 +61,7 @@
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Player exhales softly while looking toward the window"
+      "usage": "Archived first Shot 2 sigh frame"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-02/02-04-resume-v1.png",
@@ -34,7 +70,7 @@
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Player returns their attention to the loose coin"
+      "usage": "Archived first Shot 2 return frame"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-01/01-03-lift-v1.png",

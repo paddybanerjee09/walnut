@@ -3,12 +3,12 @@ extends Control
 signal finished
 
 const FRAME_SIZE := Vector2(1280.0, 720.0)
-const GLANCE := preload("res://assets/staging/cinematics/intro/shot-02/02-02-glance-v1.png")
-const SIGH := preload("res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v1.png")
-const RESUME := preload("res://assets/staging/cinematics/intro/shot-02/02-04-resume-v1.png")
+const GLANCE := preload("res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png")
+const SIGH := preload("res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png")
+const RESUME := preload("res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png")
 
 @onready var frame: Control = $Frame
-@onready var room: TextureRect = $Frame/Room
+@onready var pose_overlay: TextureRect = $Frame/PoseOverlay
 @onready var festival: AudioStreamPlayer = $Festival
 
 
@@ -31,7 +31,7 @@ func _fit_frame() -> void:
 
 
 func _show_pose(pose: Texture2D) -> void:
-	room.texture = pose
+	pose_overlay.texture = pose
 
 
 func _finish() -> void:

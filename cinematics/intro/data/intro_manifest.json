@@ -164,12 +164,12 @@
       "title": "A Distraction",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_02.tscn",
-      "notes": "Standalone three-second preview awaiting whole-shot approval.",
+      "notes": "Revised standalone three-second preview awaiting whole-shot approval. It uses one fixed room and pose overlays. Festival ambience is the only audio.",
       "assets": [
         {
           "subshot": null,
           "asset_id": "02-01",
-          "filename": "res://assets/staging/cinematics/intro/shot-02/02-01-pause-v2.png",
+          "filename": "res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
           "description": "Player pauses over the coins beside the window",
           "reference_images": [
             "01-07-release-v1.png",
@@ -180,7 +180,27 @@
           "animation_sequence": "pause, glance, sigh, and resume",
           "frame_number": 1,
           "resolution": [
-            1671,
+            1672,
+            941
+          ],
+          "revision": 7,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "02-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+          "description": "Player looks up toward the window",
+          "reference_images": [
+            "02-01-pause-v6 (reviewed source before floor cleanup)",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "pause, glance, sigh, and resume",
+          "frame_number": 2,
+          "resolution": [
+            1672,
             941
           ],
           "revision": 2,
@@ -190,40 +210,20 @@
         },
         {
           "subshot": null,
-          "asset_id": "02-02",
-          "filename": "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v1.png",
-          "description": "Player looks up toward the window",
-          "reference_images": [
-            "02-01-pause-v2.png",
-            "PlayerRefImage.png"
-          ],
-          "animation_sequence": "pause, glance, sigh, and resume",
-          "frame_number": 2,
-          "resolution": [
-            1671,
-            941
-          ],
-          "revision": 1,
-          "approval_status": "approved",
-          "approval_evidence": "Approved by the user-authorized frame reviewer.",
-          "implementation_status": "implemented"
-        },
-        {
-          "subshot": null,
           "asset_id": "02-03",
-          "filename": "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v1.png",
+          "filename": "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
           "description": "Player exhales softly while looking toward the window",
           "reference_images": [
-            "02-02-glance-v1.png",
+            "02-02-glance-v2.png",
             "PlayerRefImage.png"
           ],
           "animation_sequence": "pause, glance, sigh, and resume",
           "frame_number": 3,
           "resolution": [
-            1670,
+            1672,
             941
           ],
-          "revision": 1,
+          "revision": 2,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
           "implementation_status": "implemented"
@@ -231,19 +231,19 @@
         {
           "subshot": null,
           "asset_id": "02-04",
-          "filename": "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v1.png",
+          "filename": "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
           "description": "Player returns their attention to the loose coin",
           "reference_images": [
-            "02-01-pause-v2.png",
+            "02-01-pause-v7.png",
             "PlayerRefImage.png"
           ],
           "animation_sequence": "pause, glance, sigh, and resume",
           "frame_number": 4,
           "resolution": [
-            1670,
+            1672,
             941
           ],
-          "revision": 1,
+          "revision": 2,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
           "implementation_status": "implemented"
