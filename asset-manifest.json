@@ -1,6 +1,76 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-01/01-03-lift-v1.png",
+      "original_url": null,
+      "reference": "Approved reach frame and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Shot 1 lifting the first coin"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-04-place-v2.png",
+      "original_url": null,
+      "reference": "01-03-lift-v1.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player places the first coin flat on the desk"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-05-build-v1.png",
+      "original_url": null,
+      "reference": "01-04-place-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player builds a stepped stack of coins"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-06-nudge-v2.png",
+      "original_url": null,
+      "reference": "01-05-build-v1.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player nudges the top coin of the finished stack"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-07-release-v1.png",
+      "original_url": null,
+      "reference": "01-06-nudge-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player withdraws their hand from the finished stack"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-08-backpack-v1.png",
+      "original_url": null,
+      "reference": "01-01-opening-coins-v3.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Transparent moss-green backpack beside the desk"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3",
+      "original_url": "https://freesound.org/people/Bansemer/sounds/686975/",
+      "creator": "Bansemer",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Distant outdoor festival chatter in Shot 1, sourced from the publisher's high-quality preview"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/audio/coin-contact.mp3",
+      "original_url": "https://freesound.org/people/Flem0527/sounds/630018/",
+      "creator": "Flem0527",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Soft coin contacts in Shot 1, sourced from the publisher's high-quality preview"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-01/01-02-reach-v2.png",
       "original_url": null,
       "reference": "Approved Shot 1 opening frame and user-supplied PlayerRefImage.png",
