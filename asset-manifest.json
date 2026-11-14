@@ -7,7 +7,16 @@
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Cinematic Shot 1 room viewed from the doorway"
+      "usage": "Earlier room reference for Cinematic Shot 1"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-01/01-01-opening-coins-v3.png",
+      "original_url": null,
+      "reference": "User-supplied PlayerRefImage.png and TreehouseRefImage.png, and the prior treehouse room illustration",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Approved full Shot 1 opening frame with Player seated and loose coins on the desk"
     },
     {
       "path": "assets/staging/treehouse/chair.png",

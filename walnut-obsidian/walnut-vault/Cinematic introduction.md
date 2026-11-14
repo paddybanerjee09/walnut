@@ -12,7 +12,9 @@ Validated the live Play button and doorway framing in Godot 4.7 on desktop with 
 
 `res://cinematics/intro/data/intro_manifest.json` records the scene and asset progress. Shot 0 reuses the title assets. The trial doorway image was superseded when Paddy requested a zoom into the existing valley and is excluded from the project. Keep revisions traceable and stage new assets before production use. Present each new image for explicit approval individually. Request separate permission to implement each shot after all its required generated images have been approved.
 
-Shot 1's empty room (`01-01`) is approved and staged. Player's seated idle pose (`01-02`, coin-stacking frame 1) is pending review. Use the room and approved Player reference to register subsequent poses. Keep the backpack and coin separate.
+Shot 1 opens on the approved full illustration (`01-01`, revision 3), with Player seated at the desk and loose coins within reach. Draw Player, chair, desk, and tabletop coins together throughout the coin-stacking sequence. Use the approved opening and Player reference to align each frame. The backpack is a separate prop.
+
+Frame `01-02` shows Player reaching toward the first coin and is pending review. The next planned action is lifting that coin.
 
 ### Open production decisions
 
