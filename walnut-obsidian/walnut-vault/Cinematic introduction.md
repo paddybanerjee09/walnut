@@ -12,7 +12,7 @@ Validated the live Play button and doorway framing in Godot 4.7 on desktop with 
 
 Open `res://cinematics/intro/shots/shot_01.tscn` and press F6 to review the six-second shot. It opens on Player already seated with loose coins on the desk, then shows the reach, lift, placement, buildup, final nudge, and withdrawal. Player, chair, desk, and coins share each illustration. The backpack sits on the floor as a separate prop. Distant festival chatter runs under the shot and soft coin contacts coincide with placement, buildup, and the final adjustment.
 
-The user approved the opening, reach, and lift. The user-authorized reviewer approved the remaining frames and backpack after size and count revisions to the coins. The complete standalone shot is awaiting user approval. When sequencing later shots, carry the festival ambience through Shot 3 and stop it on the first frame of Shot 4.
+The user approved the opening, reach, and lift. The user-authorized reviewer approved the remaining frames and backpack after size and count revisions to the coins. The user then approved the complete shot. When sequencing later shots, carry the festival ambience through Shot 3 and stop it on the first frame of Shot 4.
 
 ## Asset review and handoff
 

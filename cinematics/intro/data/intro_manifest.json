@@ -42,7 +42,8 @@
       "title": "An Ordinary Day",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_01.tscn",
-      "notes": "Standalone six-second preview awaiting whole-shot approval. Festival ambience and coin contact use the CC0 recordings in the asset manifest.",
+      "approval_status": "approved",
+      "notes": "User approved the complete six-second shot. Festival ambience and coin contact use the CC0 recordings in the asset manifest.",
       "assets": [
         {
           "subshot": null,
