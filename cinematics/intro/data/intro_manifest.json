@@ -312,6 +312,75 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 4,
+      "title": "Silence",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_04.tscn",
+      "notes": "Standalone four-second preview awaiting whole-shot approval. Festival ambience ends at the preceding cut; three brief coin taps are followed by silence.",
+      "assets": [
+        {
+          "subshot": null,
+          "asset_id": "04-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-04/04-01-topple.png",
+          "description": "Coins tip as Player startles",
+          "reference_images": [
+            "02-04-resume-v2.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "coin collapse and reaction",
+          "frame_number": 1,
+          "resolution": [
+            1671,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "04-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-04/04-02-settle.png",
+          "description": "Seven coins settle while Player freezes",
+          "reference_images": [
+            "04-01-topple.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "coin collapse and reaction",
+          "frame_number": 2,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "04-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-04/04-03-question.png",
+          "description": "Player looks toward the window with a questioning expression",
+          "reference_images": [
+            "04-02-settle.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": "coin collapse and reaction",
+          "frame_number": 3,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }

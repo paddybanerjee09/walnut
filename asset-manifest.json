@@ -1,6 +1,41 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-04/04-01-topple.png",
+      "original_url": null,
+      "reference": "02-04-resume-v2.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Coins tip as Player startles"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-04/04-02-settle.png",
+      "original_url": null,
+      "reference": "04-01-topple.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Seven coins settle while Player freezes"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-04/04-03-question.png",
+      "original_url": null,
+      "reference": "04-02-settle.png and PlayerRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player looks toward the window with a questioning expression"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-04/coin-tap.wav",
+      "original_url": "https://freesound.org/people/Flem0527/sounds/630018/",
+      "creator": "Flem0527",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Trimmed individual coin contact for the three separated Shot 4 taps"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-03/03-02-dance-step.png",
       "original_url": null,
       "reference": "03-01-festival-v3.png",

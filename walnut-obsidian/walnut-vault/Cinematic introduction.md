@@ -26,6 +26,10 @@ The approved festival shot follows Shot 2 from the title's Play button. From ins
 
 The dance circle and ribbon carriers cycle through three poses while the window, village, and market stalls stay aligned. The reviewer approved both added poses.
 
+## Shot 4
+
+Open `res://cinematics/intro/shots/shot_04.tscn` and press F6. The standalone four-second shot returns to Shot 2's room. The seven coins tip and settle by 0.6 seconds with three short taps. Player freezes, then looks toward the left-wall window in silence. The reviewer approved the three new frames, and the shot awaits user approval.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.
