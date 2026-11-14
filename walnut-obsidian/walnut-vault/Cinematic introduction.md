@@ -22,7 +22,7 @@ Dialogue is text only, shown in the dialogue boxes defined by the production spe
 
 ## Shot 3
 
-The approved festival shot follows Shot 2 from the title's Play button. From inside the left-wall window, look down over a built-out village with dancers, vendors, and visitors. Hold the view for one second, pan gently for two, and hold for one more. Festival ambience continues across the cut. The illustration establishes the village layout for Shot 5's empty view. For standalone playback, open `res://cinematics/intro/shots/shot_03.tscn` and press F6.
+The approved festival shot follows Shot 2 from the title's Play button. From inside the left-wall window, look down over a built-out village with dancers, vendors, and visitors. Hold the view for one second, pan gently for two, and hold for one more. Festival ambience continues across the cut. The illustration establishes the layout for Shot 5, where the same villagers freeze in place and look slightly grey. For standalone playback, open `res://cinematics/intro/shots/shot_03.tscn` and press F6.
 
 The dance circle and ribbon carriers cycle through three poses while the window, village, and market stalls stay aligned. The reviewer approved both added poses.
 
@@ -42,4 +42,4 @@ Use [[Treehouse interior]], the original treehouse reference, and the approved c
 
 - The dialogue formula gives 30.25 seconds for Shot 9 and 123.85 seconds for Shot 11 before action and holds. The approved plan keeps the script and timing formula and uses the shorter timings.
 - Shot 6's ladder is planned for a side of the treehouse landing outside the title framing.
-- Later cinematic music and effects still need sourcing and provenance. The existing Ogg is documented for title-screen use.
+- The supplied `ominoustonalambience.wav` is staged for the musical entrance during Shot 6. The existing Ogg is documented for title-screen use.
