@@ -4,9 +4,9 @@ The approved storyboard runs from the valley title into Player's treehouse, the 
 
 ## Shot 0
 
-Open `res://cinematics/intro/shots/shot_00.tscn` in Godot and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. The scene emits `finished` at 3 seconds and holds its camera position in the standalone preview. The scene fits a 16:9 composition inside the available viewport and scales it uniformly.
+Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. The scene emits `finished` at 3 seconds and holds its camera position until Shot 1 is available. The scene fits a 16:9 composition inside the available viewport and scales it uniformly.
 
-Validated in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. The standalone preview is silent pending cinematic audio, and Shot 1 is pending asset and implementation approvals. Title Play wiring, save integration, and the final gameplay handoff each require the integration approval described in the production specification.
+Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Shot 0 is silent pending cinematic audio, and Shot 1 is pending asset and implementation approvals. Save integration and the final gameplay handoff are pending separate approval.
 
 ## Asset review and handoff
 

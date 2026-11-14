@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dxmyh0bom31ph" path="res://assets/title-screen/valley.png" id="1_valley"]
 [ext_resource type="Texture2D" uid="uid://c0kybxtnk8bwg" path="res://assets/title-screen/walnut-wordmark-medieval.png" id="2_wordmark"]
 [ext_resource type="AudioStream" uid="uid://bpkdg07qgo17d" path="res://assets/title-screen/titlescreen_music.ogg" id="3_music"]
+[ext_resource type="Script" path="res://scenes/titlescreen.gd" id="4_title"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_valley_wide"]
 atlas = ExtResource("1_valley")
@@ -74,6 +75,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("4_title")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1994292486]
 layout_mode = 1
@@ -123,3 +125,5 @@ text = "Play"
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1926120964]
 stream = ExtResource("3_music")
 autoplay = true
+
+[connection signal="pressed" from="Menu/PlayButton" to="." method="_on_play_pressed"]

@@ -5,7 +5,7 @@
       "title": "The Beginning",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_00.tscn",
-      "notes": "Standalone visual preview. Title integration, cinematic audio, and the cut into Shot 1 are pending.",
+      "notes": "The live title screen's Play button starts Shot 0. Cinematic audio, save integration, and the cut into Shot 1 are pending.",
       "assets": [
         {
           "subshot": null,
