@@ -61,8 +61,8 @@ texture = ExtResource("2_bag")
 
 [node name="Festival" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_crowd")
-volume_db = -27.0
+volume_db = -4.0
 
 [node name="Coin" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("4_coin")
-volume_db = -16.0
+volume_db = -7.0
