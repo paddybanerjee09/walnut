@@ -1,6 +1,15 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-10/10-01-owl-gaze.png",
+      "original_url": null,
+      "reference": "09-01-encounter.png, OwlRefImage.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Owl close-up"
+    },
+    {
       "path": "assets/staging/cinematics/intro/portraits/player-shocked.png",
       "original_url": null,
       "reference": "player-default.png",

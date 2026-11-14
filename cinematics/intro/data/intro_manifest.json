@@ -926,6 +926,33 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 10,
+      "title": "The Owl's Gaze",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_10.tscn",
+      "notes": "Four seconds. Push in for 2.5 seconds, hold for one second, and fade the picture over the last half second as the ominous track recedes.",
+      "assets": [
+        {
+          "subshot": "",
+          "asset_id": "10-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-10/10-01-owl-gaze.png",
+          "description": "Owl close-up",
+          "reference_images": [
+            "09-01-encounter.png",
+            "OwlRefImage.png"
+          ],
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }
