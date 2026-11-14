@@ -30,6 +30,10 @@ The dance circle and ribbon carriers cycle through three poses while the window,
 
 The approved four-second shot follows the festival. The music and crowd bed cut at the transition. The seven coins tip and settle by 0.6 seconds with three short taps. Player freezes, then looks toward the left-wall window in silence. Open `res://cinematics/intro/shots/shot_04.tscn` and press F6 for standalone playback.
 
+## Shot 5
+
+Open `res://cinematics/intro/shots/shot_05.tscn` and press F6 to review the nine-second shot. Player rises from the desk, crosses to the left window, sees the motionless, slightly grey villagers in the same festival layout, then turns and exits through the rear door. Creaking floorboards and the door accompany the walk. The shot awaits user approval.
+
 ## Treehouse continuity
 
 Use [[Treehouse interior]], the original treehouse reference, and the approved cinematic frames together when setting each camera. In the original room view, the bed sits at the back-right with its arched window on the rear wall. The door is on the left end of that wall. The desk sits at the front-right with its long edge parallel to the front and rear walls, and the chair faces it from the bed side. The front wall has its own arched window opposite the door. The left-wall window used for the festival view is a separate opening. Show both the bed window and the festival window when the camera includes both walls. Keep the backpack on the floor beside the chair and carry the same coin positions and stack heights through angle changes.

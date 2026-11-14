@@ -1,6 +1,76 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png",
+      "original_url": null,
+      "reference": "03-01-festival-v3.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Motionless, lightly grey festival villagers from the same window view"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-02-room.png",
+      "original_url": null,
+      "reference": "04-03-question.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Room and settled coins with the chair empty"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-03-rise-v2.png",
+      "original_url": null,
+      "reference": "05-02-room.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player pushes up from the chair with a concerned expression"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-04-window.png",
+      "original_url": null,
+      "reference": "05-02-room.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player looks from the left-wall window"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-05-reaction.png",
+      "original_url": null,
+      "reference": "05-04-window.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Player turns from the window with concern"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/05-06-door.png",
+      "original_url": null,
+      "reference": "05-02-room.png",
+      "creator": "OpenAI image generation (Codex built-in tool)",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "The arched door opens onto the treehouse landing"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/wood-step.wav",
+      "original_url": "https://freesound.org/people/Sclolex/sounds/210572/",
+      "creator": "Sclolex",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Trimmed creaky wooden footstep for Shot 5"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/door-creak.wav",
+      "original_url": "https://freesound.org/people/soundofsong/sounds/647646/",
+      "creator": "soundofsong",
+      "license": "CC0 1.0",
+      "attribution": "None required",
+      "usage": "Trimmed wooden door creak for Shot 5"
+    },
+    {
       "path": "assets/staging/cinematics/intro/audio/ominoustonalambience.wav",
       "original_url": null,
       "source": "User-supplied ominoustonalambience.wav",

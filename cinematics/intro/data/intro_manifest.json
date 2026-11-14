@@ -382,6 +382,134 @@
           "implementation_status": "implemented"
         }
       ]
+    },
+    {
+      "shot": 5,
+      "title": "The Frozen Festival",
+      "implementation_status": "implemented",
+      "scene": "res://cinematics/intro/shots/shot_05.tscn",
+      "notes": "Standalone nine-second review. The same villagers are held completely still with slightly muted colors. User-supplied ominous ambience begins in Shot 6.",
+      "assets": [
+        {
+          "subshot": null,
+          "asset_id": "05-01",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png",
+          "description": "Motionless, lightly grey festival villagers from the same window view",
+          "reference_images": [
+            "03-01-festival-v3.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1670,
+            941
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "05-02",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-02-room.png",
+          "description": "Room and settled coins with the chair empty",
+          "reference_images": [
+            "04-03-question.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "05-03",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-03-rise-v2.png",
+          "description": "Player pushes up from the chair with a concerned expression",
+          "reference_images": [
+            "05-02-room.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 2,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "05-04",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-04-window.png",
+          "description": "Player looks from the left-wall window",
+          "reference_images": [
+            "05-02-room.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "05-05",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-05-reaction.png",
+          "description": "Player turns from the window with concern",
+          "reference_images": [
+            "05-04-window.png",
+            "PlayerRefImage.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        },
+        {
+          "subshot": null,
+          "asset_id": "05-06",
+          "filename": "res://assets/staging/cinematics/intro/shot-05/05-06-door.png",
+          "description": "The arched door opens onto the treehouse landing",
+          "reference_images": [
+            "05-02-room.png",
+            "valley.png"
+          ],
+          "animation_sequence": null,
+          "frame_number": null,
+          "resolution": [
+            1672,
+            941
+          ],
+          "revision": 1,
+          "approval_status": "approved",
+          "approval_evidence": "Approved by the user-authorized frame reviewer.",
+          "implementation_status": "implemented"
+        }
+      ]
     }
   ]
 }
