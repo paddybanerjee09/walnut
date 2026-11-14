@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-11-left-knob.png" id="4_knob"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/wood-step.wav" id="5_step"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/door-creak.wav" id="6_door"]
+[ext_resource type="Shader" path="res://cinematics/intro/shots/frozen_festival.gdshader" id="7_festival"]
 
 [sub_resource type="Shader" id="Shader_hood"]
 code = "shader_type canvas_item;
@@ -46,6 +47,9 @@ void fragment() {
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_knob"]
 shader = SubResource("Shader_knob")
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_festival"]
+shader = ExtResource("7_festival")
+
 [node name="Shot05" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -85,6 +89,7 @@ stretch_mode = 6
 
 [node name="FrozenFestival" type="TextureRect" parent="Frame"]
 visible = false
+material = SubResource("ShaderMaterial_festival")
 offset_left = -48.0
 offset_top = -16.0
 offset_right = 1288.0

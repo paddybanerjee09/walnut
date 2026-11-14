@@ -388,7 +388,7 @@
       "title": "The Frozen Festival",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_05.tscn",
-      "notes": "Standalone nine-second review with illustrated walk poses and footsteps cued at pose changes. The poses share a hood color sampled from Shot 4. The original-size knob sits on the viewer-left flat face of the open door. The festival figures hold still with slightly muted colors.",
+      "notes": "Standalone eleven-second review with illustrated walk poses and footsteps cued at pose changes. The poses share a hood color sampled from Shot 4. The original-size knob sits on the viewer-left flat face of the open door. The window view holds for 3.5 seconds with still, slightly desaturated villagers and fluttering handheld ribbons.",
       "assets": [
         {
           "subshot": null,

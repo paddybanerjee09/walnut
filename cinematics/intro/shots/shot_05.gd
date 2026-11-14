@@ -3,6 +3,8 @@ extends Control
 signal finished
 
 const FRAME_SIZE := Vector2(1280.0, 720.0)
+const FESTIVAL_START := 4.0
+const FESTIVAL_END := FESTIVAL_START + 3.5
 const RISE := preload("res://assets/staging/cinematics/intro/shot-05/05-03-rise-v2.png")
 const WINDOW := preload("res://assets/staging/cinematics/intro/shot-05/05-04-window.png")
 const REACTION := preload("res://assets/staging/cinematics/intro/shot-05/05-05-reaction.png")
@@ -32,15 +34,15 @@ func _ready() -> void:
 	shot.tween_callback(_step_pose.bind(FIRST_STEP, Rect2(646, 245, 160, 162), Vector3(65, 97, 60))).set_delay(1.5)
 	shot.tween_callback(_step_pose.bind(NEXT_STEP, Rect2(345, 248, 157, 165), Vector3(161, 144, 50))).set_delay(2.24)
 	shot.tween_callback(_step_pose.bind(WINDOW, Rect2(227, 234, 153, 154), Vector3(58, 95, 62))).set_delay(3.0)
-	shot.tween_callback(village.show).set_delay(4.0)
-	shot.tween_callback(village.hide).set_delay(5.5)
-	shot.tween_callback(_show_pose.bind(REACTION, Rect2(215, 229, 169, 164), Vector3(70, 104, 59))).set_delay(5.5)
-	shot.tween_callback(_step_pose.bind(DOOR_STEP, Rect2(295, 236, 157, 158), Vector3(132, 134, 47))).set_delay(6.5)
-	shot.tween_callback(_step_pose.bind(DOOR_APPROACH, Rect2(442, 297, 98, 103), Vector3(140, 137, 49))).set_delay(7.22)
-	shot.tween_callback(_open_door).set_delay(7.96)
-	shot.tween_callback(_show_pose.bind(OPEN_DOOR, Rect2(), Vector3.ZERO)).set_delay(8.46)
-	shot.tween_property(fade, "modulate:a", 1.0, 0.5).from(0.0).set_delay(8.5)
-	shot.tween_callback(finished.emit).set_delay(9.0)
+	shot.tween_callback(village.show).set_delay(FESTIVAL_START)
+	shot.tween_callback(village.hide).set_delay(FESTIVAL_END)
+	shot.tween_callback(_show_pose.bind(REACTION, Rect2(215, 229, 169, 164), Vector3(70, 104, 59))).set_delay(FESTIVAL_END)
+	shot.tween_callback(_step_pose.bind(DOOR_STEP, Rect2(295, 236, 157, 158), Vector3(132, 134, 47))).set_delay(FESTIVAL_END + 1.0)
+	shot.tween_callback(_step_pose.bind(DOOR_APPROACH, Rect2(442, 297, 98, 103), Vector3(140, 137, 49))).set_delay(FESTIVAL_END + 1.72)
+	shot.tween_callback(_open_door).set_delay(FESTIVAL_END + 2.46)
+	shot.tween_callback(_show_pose.bind(OPEN_DOOR, Rect2(), Vector3.ZERO)).set_delay(FESTIVAL_END + 2.96)
+	shot.tween_property(fade, "modulate:a", 1.0, 0.5).from(0.0).set_delay(FESTIVAL_END + 3.0)
+	shot.tween_callback(finished.emit).set_delay(FESTIVAL_END + 3.5)
 
 
 func _fit_frame() -> void:
