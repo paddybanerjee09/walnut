@@ -1,6 +1,123 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png, assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Restores dark tapered trousers and the split cream tabard in the Shot 11 conversation pose"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/finale-packing-outfit.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png, assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Restores dark tapered trousers and the split cream tabard in the Shot 11 packing pose"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/head-neutral.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared neutral Player head layer in the cinematic treehouse"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/player-neutral.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared neutral Player dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/head-shocked.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared shocked Player head layer in the cinematic treehouse"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/player-shocked.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared shocked Player dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/head-confused.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared confused Player head layer in the cinematic treehouse"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/player-confused.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared confused Player dialogue portrait"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/head-worried.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Shared worried Player head layer in the cinematic treehouse"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/player-revision/player-worried.svg",
+      "original_url": null,
+      "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Player's worried reaction in Shot 7"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/approach-player-mask.svg",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-05/05-12-approach-door.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Alpha mask for Player approaching the door in Shot 5"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-05/threshold-player-mask.svg",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-05/05-10-threshold.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Alpha mask for Player crossing the threshold in Shot 5"
+    },
+    {
+      "path": "assets/staging/cinematics/intro/shot-08/08-wing.svg",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-08/08-03-arrival.png, C:/Users/paddy/Downloads/OwlRefImage.png",
+      "creator": "Codex, hand-authored vector for Walnut",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Drawn once and reused for the two wing sprites during Owl's descent in Shot 8"
+    },
+    {
       "path": "assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
       "original_url": null,
       "reference": "05-02-room.png, 07-04-player-reaction.png, OwlRefImage.png",

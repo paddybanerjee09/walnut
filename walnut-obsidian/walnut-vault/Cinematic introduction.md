@@ -2,6 +2,8 @@
 
 The approved storyboard runs from the valley title into Player's treehouse, the festival and its disappearance, the Owl encounter, and a return to the treehouse. Follow [[08-art-bible]] and use the supplied Treehouse, Player, Owl, and dialogue UI references. Keep the cinematic scenes isolated from [[Treehouse interior]].
 
+See [[Cinematic introduction continuity revision]] for the updated implementation of Shots 1–5 and 7–11. [[Cinematic introduction handoff]] preserves the original production and approval history.
+
 ## Shot 0
 
 Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. At 3 seconds the intro cuts to the approved Shot 1. In a standalone preview Shot 0 holds its final framing.

@@ -19,3 +19,4 @@
 
 - [[Cinematic introduction]] records the title sequence through the treehouse handoff after Shot 11. Shot 5 cuts directly to the overcast sky in Shot 7.
 - [[Cinematic introduction handoff]] maps user prompts to the implemented shots and records playback, commits, and open work.
+- [[Cinematic introduction continuity revision]] records the revised treehouse staging, Player design, Owl encounter, and Play loading behavior.
