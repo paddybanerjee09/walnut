@@ -1,78 +1,16 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_02.gd" id="1_shot"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png" id="2_pause"]
+[ext_resource type="PackedScene" path="res://cinematics/intro/shots/desk_stage.tscn" id="2_stage"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3" id="3_crowd"]
 
-[sub_resource type="Shader" id="Shader_pose_mask"]
-code = "shader_type canvas_item;
-
-float inside_box(vec2 pixel, vec2 start, vec2 end) {
-	vec2 edge = min(pixel - start, end - pixel);
-	return smoothstep(0.0, 12.0, min(edge.x, edge.y));
-}
-
-void fragment() {
-	// Keep the corrected furniture and floor on the base image through every pose.
-	vec2 pixel = UV / TEXTURE_PIXEL_SIZE;
-	float head = inside_box(pixel, vec2(1150.0, 245.0), vec2(1408.0, 505.0));
-	float hand = inside_box(pixel, vec2(1155.0, 495.0), vec2(1320.0, 640.0));
-	COLOR.a *= max(head, hand);
-}"
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_pose_mask"]
-shader = SubResource("Shader_pose_mask")
-
 [node name="Shot02" type="Control"]
-layout_mode = 3
-anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("1_shot")
 
-[node name="Matte" type="ColorRect" parent="."]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-color = Color(0, 0, 0, 1)
-
-[node name="Frame" type="Control" parent="."]
-clip_contents = true
-layout_mode = 0
-offset_right = 1280.0
-offset_bottom = 720.0
-mouse_filter = 2
-
-[node name="Room" type="TextureRect" parent="Frame"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-texture = ExtResource("2_pause")
-expand_mode = 1
-stretch_mode = 6
-
-[node name="PoseOverlay" type="TextureRect" parent="Frame"]
-material = SubResource("ShaderMaterial_pose_mask")
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-mouse_filter = 2
-expand_mode = 1
-stretch_mode = 6
+[node name="DeskStage" parent="." instance=ExtResource("2_stage")]
 
 [node name="Festival" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_crowd")

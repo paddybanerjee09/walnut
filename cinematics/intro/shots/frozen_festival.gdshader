@@ -1,5 +1,7 @@
 shader_type canvas_item;
 
+#include "res://cinematics/intro/shots/window_frame_grade.gdshaderinc"
+
 float figure_mask(vec2 pixel, vec2 center, vec2 radius) {
 	return 1.0 - smoothstep(0.82, 1.17, length((pixel - center) / radius));
 }
@@ -48,5 +50,5 @@ void fragment() {
 	vec3 paving = vec3(1.0, 0.77, 0.49);
 	float off_paving = smoothstep(0.09, 0.24, distance(art.rgb, paving));
 	float stillness = crowd_mask(pixel) * off_paving * 0.30;
-	COLOR = vec4(mix(art.rgb, vec3(grey), stillness), art.a);
+	COLOR = vec4(grade_window_frame(mix(art.rgb, vec3(grey), stillness), pixel), art.a);
 }

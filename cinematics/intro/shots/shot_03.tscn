@@ -4,6 +4,19 @@
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-03/03-01-festival-v3.png" id="2_festival_view"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3" id="3_crowd"]
 
+[sub_resource type="Shader" id="Shader_window"]
+code = "shader_type canvas_item;
+#include \"res://cinematics/intro/shots/window_frame_grade.gdshaderinc\"
+
+void fragment() {
+	COLOR.rgb = grade_window_frame(COLOR.rgb, UV / TEXTURE_PIXEL_SIZE);
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_window"]
+shader = SubResource("Shader_window")
+shader_parameter/wood_shift = Vector3(-13, -16, -38)
+shader_parameter/sage_shift = Vector3(-22, -8, -2)
+
 [sub_resource type="Shader" id="Shader_dancers"]
 code = "shader_type canvas_item;
 
@@ -39,6 +52,7 @@ offset_bottom = 720.0
 mouse_filter = 2
 
 [node name="WindowView" type="TextureRect" parent="Frame"]
+material = SubResource("ShaderMaterial_window")
 offset_left = -8.0
 offset_top = -16.0
 offset_right = 1328.0
