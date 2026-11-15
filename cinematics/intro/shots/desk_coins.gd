@@ -39,6 +39,11 @@ func scatter(duration: float) -> void:
 	create_tween().tween_method(_scatter, 0.0, 1.0, duration)
 
 
+func hold_scattered() -> void:
+	scatter_started = true
+	_scatter(1.0)
+
+
 func _carry(progress: float) -> void:
 	var destination := STACK - Vector2(0, stacked * 3.5)
 	carry_position = LOOSE[carried].lerp(destination, smoothstep(0.0, 1.0, progress))

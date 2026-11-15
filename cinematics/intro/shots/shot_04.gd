@@ -3,10 +3,9 @@ extends Control
 signal finished
 
 const DeskAudio = preload("res://cinematics/intro/shots/desk_audio.gd")
-const SETTLE := preload("res://assets/staging/cinematics/intro/shot-04/04-02-settle.png")
-const QUESTION := preload("res://assets/staging/cinematics/intro/shot-04/04-03-question.png")
+const DeskStage = preload("res://cinematics/intro/shots/desk_stage.gd")
 
-@onready var stage: Control = $DeskStage
+@onready var stage: DeskStage = $DeskStage
 @onready var coin: AudioStreamPlayer = $Coin
 @onready var curse: AudioStreamPlayer = $Curse
 
@@ -20,12 +19,12 @@ func _ready() -> void:
 	shot.tween_callback(_tap.bind(0.89)).set_delay(0.24)
 	shot.tween_callback(_tap.bind(1.05)).set_delay(0.37)
 	shot.tween_callback(_tap.bind(0.94)).set_delay(0.55)
-	shot.tween_callback(stage.show_head.bind(QUESTION)).set_delay(1.3)
+	shot.tween_callback(stage.show_head.bind(&"worried", true, -4.0)).set_delay(1.3)
 	shot.tween_callback(finished.emit).set_delay(4.0)
 
 
 func _collapse() -> void:
-	stage.show_head(SETTLE)
+	stage.show_head(&"shocked", false, 7.0)
 	stage.coins.scatter(0.65)
 	curse.play()
 

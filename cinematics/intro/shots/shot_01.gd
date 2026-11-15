@@ -3,12 +3,13 @@ extends Control
 signal finished
 
 const DeskAudio = preload("res://cinematics/intro/shots/desk_audio.gd")
+const DeskStage = preload("res://cinematics/intro/shots/desk_stage.gd")
 const PICKUP_TIMES: Array[float] = [0.7, 1.95, 3.2, 4.45]
 const HANDLE_TIME := 0.70
 
 var play_festival_preview := true
 
-@onready var stage: Control = $DeskStage
+@onready var stage: DeskStage = $DeskStage
 @onready var festival: AudioStreamPlayer = $Festival
 @onready var coin: AudioStreamPlayer = $Coin
 
