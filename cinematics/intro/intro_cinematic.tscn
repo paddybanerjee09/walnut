@@ -1,8 +1,6 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/intro_cinematic.gd" id="1_intro"]
-[ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3" id="2_festival"]
-[ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/audio/ominoustonalambience.wav" id="3_ominous"]
 
 [node name="IntroCinematic" type="Control"]
 layout_mode = 3
@@ -15,9 +13,7 @@ mouse_filter = 2
 script = ExtResource("1_intro")
 
 [node name="Festival" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("2_festival")
 volume_db = -4.0
 
 [node name="Ominous" type="AudioStreamPlayer" parent="."]
-stream = ExtResource("3_ominous")
 volume_db = -32.0
