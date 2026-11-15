@@ -1,29 +1,11 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_08.gd" id="1"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png" id="2"]
+[ext_resource type="PackedScene" path="res://cinematics/intro/shots/village_stage.tscn" id="2"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/audio/ominoustonalambience.wav" id="3"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-08/08-hoot.wav" id="4"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-08/08-wings.wav" id="5"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-08/08-landing.wav" id="6"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-08/08-03-arrival.png" id="7"]
-
-[sub_resource type="Shader" id="Shader_owl"]
-code = "shader_type canvas_item;
-
-uniform sampler2D base_plate : source_color, filter_linear;
-
-void fragment() {
-	vec2 px = UV / TEXTURE_PIXEL_SIZE;
-	vec2 edge = min(px - vec2(1041.0, 591.0), vec2(1241.0, 897.0) - px);
-	float bounds = smoothstep(0.0, 8.0, min(edge.x, edge.y));
-	float difference = distance(COLOR.rgb, texture(base_plate, UV).rgb);
-	COLOR.a *= bounds * smoothstep(0.06, 0.23, difference);
-}"
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_owl"]
-resource_local_to_scene = true
-shader = SubResource("Shader_owl")
 
 [node name="Shot08" type="Control"]
 anchor_right = 1.0
@@ -43,30 +25,17 @@ offset_right = 1280.0
 offset_bottom = 720.0
 mouse_filter = 2
 
-[node name="Picture" type="TextureRect" parent="Frame"]
-offset_right = 1280.0
-offset_bottom = 720.0
-mouse_filter = 2
-texture = ExtResource("2")
-expand_mode = 1
-
-[node name="OwlLanding" type="TextureRect" parent="Frame"]
-visible = false
-material = SubResource("ShaderMaterial_owl")
-offset_top = -148.0
-offset_right = 1280.0
-offset_bottom = 572.0
-mouse_filter = 2
-texture = ExtResource("7")
-expand_mode = 1
+[node name="VillageStage" parent="Frame" instance=ExtResource("2")]
 
 [node name="Ambience" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3")
 volume_db = 4.0
 
-[node name="Hoot" type="AudioStreamPlayer" parent="."]
+[node name="Hoot" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(1170, 120)
 stream = ExtResource("4")
-volume_db = -20.0
+volume_db = -17.0
+attenuation = 0.55
 
 [node name="Wings" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("5")
@@ -74,4 +43,4 @@ volume_db = -13.0
 
 [node name="Landing" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("6")
-volume_db = -14.0
+volume_db = -12.0

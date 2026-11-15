@@ -1,0 +1,61 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://cinematics/intro/shots/village_stage.gd" id="1_stage"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png" id="2_village"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_Foreground"]
+atlas = ExtResource("2_village")
+region = Rect2(0, 857, 1672, 84)
+filter_clip = true
+
+[node name="VillageStage" type="Control"]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+script = ExtResource("1_stage")
+
+[node name="Foreground" type="TextureRect" parent="."]
+offset_top = 719.0
+offset_right = 1280.0
+offset_bottom = 784.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_Foreground")
+expand_mode = 1
+flip_v = true
+
+[node name="Village" type="TextureRect" parent="."]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("2_village")
+expand_mode = 1
+
+[node name="Shadows" type="Node2D" parent="."]
+
+[node name="Player" type="Node2D" parent="."]
+position = Vector2(512, 632)
+visible = false
+
+[node name="Body" type="Sprite2D" parent="Player"]
+position = Vector2(0, -114)
+scale = Vector2(1.2, 1.2)
+
+[node name="Expression" type="Node2D" parent="Player/Body"]
+position = Vector2(-128, -128)
+visible = false
+
+[node name="Owl" type="Node2D" parent="."]
+visible = false
+
+[node name="FarWing" type="Sprite2D" parent="Owl"]
+position = Vector2(22, -96)
+centered = false
+offset = Vector2(-7, -67)
+
+[node name="NearWing" type="Sprite2D" parent="Owl"]
+position = Vector2(-16, -94)
+centered = false
+offset = Vector2(-7, -67)
+
+[node name="Body" type="Polygon2D" parent="Owl"]
+antialiased = true
