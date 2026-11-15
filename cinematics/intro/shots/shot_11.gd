@@ -4,6 +4,14 @@ signal finished
 
 const FRAME_SIZE := Vector2(1280.0, 720.0)
 const DialogueWindow = preload("res://cinematics/intro/dialogue/dialogue_window.gd")
+const HEADS = {
+	&"neutral": preload("res://assets/staging/cinematics/intro/player-revision/head-neutral.svg"),
+	&"shocked": preload("res://assets/staging/cinematics/intro/player-revision/head-shocked.svg"),
+	&"worried": preload("res://assets/staging/cinematics/intro/player-revision/head-worried.svg"),
+	&"confused": preload("res://assets/staging/cinematics/intro/player-revision/head-confused.svg"),
+}
+const PACKING_HEAD := Rect2(535, 247, 198, 191)
+const TALKING_HEAD := Rect2(523, 209, 181, 181)
 
 const LINES: Array[Dictionary] = [
 	{"speaker": "Player", "text": "So what am I packing for?"},
@@ -31,6 +39,7 @@ const LINES: Array[Dictionary] = [
 ]
 
 @export var conversation_plate: Texture2D
+@export var conversation_outfit: Texture2D
 @export var player_portrait: Texture2D
 @export var player_shocked_portrait: Texture2D
 @export var player_confused_portrait: Texture2D
@@ -41,9 +50,12 @@ const LINES: Array[Dictionary] = [
 @onready var fade: ColorRect = $Fade
 @onready var dialogue: DialogueWindow = $DialogueWindow
 @onready var cloth: AudioStreamPlayer = $Cloth
-@onready var packing_effect: ShaderMaterial = picture.material as ShaderMaterial
+@onready var room_effect: ShaderMaterial = picture.material as ShaderMaterial
+@onready var head: TextureRect = $Frame/Picture/PlayerHead
+@onready var outfit: TextureRect = $Frame/Picture/PlayerOutfit
 
 var camera_tween: Tween
+var acting_tween: Tween
 
 
 func _ready() -> void:
@@ -51,8 +63,9 @@ func _ready() -> void:
 	_fit_frame()
 	dialogue.line_started.connect(_reframe_for_line)
 	dialogue.finished.connect(_finish_dialogue)
-	packing_effect.set_shader_parameter(&"conversation_plate", conversation_plate)
-	packing_effect.set_shader_parameter(&"amount", 0.0)
+	room_effect.set_shader_parameter(&"daylight_plate", picture.texture)
+	_place_head(PACKING_HEAD)
+	_act(&"worried", deg_to_rad(6.0), 1.0, 0.0)
 	cloth.playback_type = AudioServer.PLAYBACK_TYPE_STREAM
 	cloth.stream = _make_cloth_sound()
 	_move_camera(1.06, Vector2(-26.0, -22.0), 4.0)
@@ -70,18 +83,41 @@ func _ready() -> void:
 
 func _rustle_bag() -> void:
 	cloth.play()
-	var gesture := create_tween().set_trans(Tween.TRANS_SINE)
-	gesture.tween_method(_set_packing_motion, 0.0, 1.0, 0.35)
-	gesture.tween_method(_set_packing_motion, 1.0, 0.0, 0.35)
+	var motion := create_tween().set_trans(Tween.TRANS_SINE)
+	motion.tween_method(_set_gesture, 0.0, 1.0, 0.28)
+	motion.tween_method(_set_gesture, 1.0, 0.0, 0.35)
 
 
-func _set_packing_motion(amount: float) -> void:
-	packing_effect.set_shader_parameter(&"amount", amount)
+func _set_gesture(amount: float) -> void:
+	room_effect.set_shader_parameter(&"gesture", amount)
 
 
 func _turn_to_owl() -> void:
 	picture.texture = conversation_plate
-	packing_effect.set_shader_parameter(&"is_packing", false)
+	outfit.texture = conversation_outfit
+	room_effect.set_shader_parameter(&"packing", false)
+	_place_head(TALKING_HEAD)
+	_act(&"neutral", deg_to_rad(-5.0), 0.6, 0.25)
+
+
+func _place_head(rect: Rect2) -> void:
+	head.position = rect.position
+	head.size = rect.size
+	head.pivot_offset = rect.size * Vector2(0.61, 0.92)
+
+
+func _act(expression: StringName, angle: float, amount: float, duration: float = 0.35) -> void:
+	head.texture = HEADS[expression]
+	if acting_tween:
+		acting_tween.kill()
+	if is_zero_approx(duration):
+		head.rotation = angle
+		_set_gesture(amount)
+		return
+	acting_tween = create_tween().set_trans(Tween.TRANS_SINE).set_parallel()
+	acting_tween.tween_property(head, "rotation", angle, duration)
+	var starting_gesture := float(room_effect.get_shader_parameter(&"gesture"))
+	acting_tween.tween_method(_set_gesture, starting_gesture, amount, duration)
 
 
 func _start_dialogue() -> void:
@@ -98,20 +134,38 @@ func _start_dialogue() -> void:
 
 func _reframe_for_line(index: int, _line: Dictionary) -> void:
 	match index:
-		2:
+		0, 12:
+			_act(&"neutral", deg_to_rad(-3.0), 0.55)
+			_move_camera(1.08, Vector2(-47.0, -26.0), 2.6)
+		2, 4:
+			_act(&"confused", deg_to_rad(4.0), 1.0)
 			_move_camera(1.29, Vector2(-148.0, -52.0), 2.8)
 		5:
+			_act(&"worried", deg_to_rad(-6.0), 0.25)
 			_move_camera(1.43, Vector2(-467.0, -34.0), 3.7)
 		7:
+			_act(&"shocked", deg_to_rad(-8.0), -0.8, 0.22)
 			_move_camera(1.34, Vector2(-158.0, -51.0), 2.8)
-		8:
+		8, 10:
+			_act(&"worried", deg_to_rad(1.0), -0.2)
 			_move_camera(1.39, Vector2(-398.0, -34.0), 3.7)
-		12:
-			_move_camera(1.08, Vector2(-47.0, -26.0), 4.2)
-		18:
-			_move_camera(1.36, Vector2(-145.0, -59.0), 4.0)
+		13, 16:
+			_act(&"neutral", deg_to_rad(-5.0), 0.35)
+		14, 18:
+			_act(&"confused", deg_to_rad(6.0), 0.95)
+			_move_camera(1.36, Vector2(-145.0, -59.0), 3.0)
+		15, 17, 19:
+			_act(&"worried", deg_to_rad(-2.0), -0.35)
 		20:
-			_move_camera(1.52, Vector2(-590.0, -44.0), 4.0)
+			_move_camera(1.50, Vector2(-546.0, -44.0), 3.5)
+		21:
+			_act(&"confused", deg_to_rad(4.0), 0.15)
+			# Cut to Player on the line itself, then push toward their eyes.
+			if camera_tween:
+				camera_tween.kill()
+			picture.scale = Vector2.ONE * 1.86
+			picture.position = Vector2(-454.0, -223.0)
+			_move_camera(2.46, Vector2(-825.0, -395.0), 2.35)
 
 
 func _move_camera(zoom: float, offset: Vector2, duration: float) -> void:
@@ -123,7 +177,6 @@ func _move_camera(zoom: float, offset: Vector2, duration: float) -> void:
 
 
 func _finish_dialogue() -> void:
-	_move_camera(1.28, Vector2(-135.0, -52.0), 0.60)
 	var closing := create_tween()
 	closing.tween_interval(2.0)
 	closing.tween_property(fade, "modulate:a", 1.0, 1.0)

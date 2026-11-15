@@ -4,41 +4,20 @@
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png" id="2_packing"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png" id="3_conversation"]
 [ext_resource type="PackedScene" path="res://cinematics/intro/dialogue/dialogue_window.tscn" id="4_dialogue"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/player-default.png" id="5_player"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-neutral.svg" id="5_player"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/owl-default.png" id="6_owl"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/player-shocked.png" id="7_shocked"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/player-confused.png" id="8_confused"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-shocked.svg" id="7_shocked"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-confused.svg" id="8_confused"]
 
-[sub_resource type="Shader" id="Shader_packing"]
-code = "shader_type canvas_item;
-
-uniform sampler2D conversation_plate : source_color, filter_linear;
-uniform bool is_packing = true;
-uniform float amount = 0.0;
-
-float layer_weight(vec2 uv, vec2 center, vec2 radius) {
-	return 1.0 - smoothstep(0.12, 1.0, length((uv - center) / radius));
-}
-
-void fragment() {
-	if (is_packing) {
-		vec2 px = UV * vec2(1672.0, 941.0);
-		bool left_window = px.x < 300.0 && px.y > 65.0 && px.y < 590.0;
-		bool right_window = px.x > 1260.0 && px.x < 1550.0 && px.y > 95.0 && px.y < 290.0;
-		float packing = layer_weight(UV, vec2(0.563, 0.757), vec2(0.100, 0.166));
-		vec2 gesture = vec2(-0.004, 0.022) * amount * packing;
-		COLOR = left_window || right_window ? texture(conversation_plate, UV) : texture(TEXTURE, UV + gesture);
-	} else {
-		float player = layer_weight(UV, vec2(0.477, 0.582), vec2(0.075, 0.151));
-		float owl = layer_weight(UV, vec2(0.644, 0.242), vec2(0.044, 0.102));
-		float motion = 0.0035 * player * sin(TIME * 1.5) + 0.0020 * owl * sin(TIME * 1.2);
-		COLOR = texture(TEXTURE, UV + vec2(0.0, motion));
-	}
-}"
+[ext_resource type="Shader" path="res://cinematics/intro/shots/finale_room.gdshader" id="9_room"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-packing-outfit.svg" id="10_outfit_packing"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg" id="11_outfit_conversation"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_packing"]
 resource_local_to_scene = true
-shader = SubResource("Shader_packing")
+shader = ExtResource("9_room")
+shader_parameter/wood_shift = Vector3(-12, -3, -24)
+shader_parameter/sage_shift = Vector3(-40, -5, 15)
 
 [node name="Shot11" type="Control"]
 anchor_right = 1.0
@@ -46,6 +25,7 @@ anchor_bottom = 1.0
 mouse_filter = 2
 script = ExtResource("1_shot")
 conversation_plate = ExtResource("3_conversation")
+conversation_outfit = ExtResource("11_outfit_conversation")
 player_portrait = ExtResource("5_player")
 player_shocked_portrait = ExtResource("7_shocked")
 player_confused_portrait = ExtResource("8_confused")
@@ -71,6 +51,19 @@ mouse_filter = 2
 texture = ExtResource("2_packing")
 expand_mode = 1
 stretch_mode = 6
+
+[node name="PlayerHead" type="TextureRect" parent="Frame/Picture"]
+mouse_filter = 2
+expand_mode = 1
+
+[node name="PlayerOutfit" type="TextureRect" parent="Frame/Picture"]
+offset_left = 466.9856
+offset_top = 474.3889
+offset_right = 685.1674
+offset_bottom = 654.1977
+mouse_filter = 2
+texture = ExtResource("10_outfit_packing")
+expand_mode = 1
 
 [node name="DialogueWindow" parent="." instance=ExtResource("4_dialogue")]
 
