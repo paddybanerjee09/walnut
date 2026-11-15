@@ -52,6 +52,8 @@ Use [[Treehouse interior]], the original treehouse reference, and the approved c
 
 ## Asset review and handoff
 
+See [[Cinematic introduction handoff]] for the prompt history, shot changes, validation, and remaining work.
+
 `res://cinematics/intro/data/intro_manifest.json` records scene and asset progress. Shot 0 reuses the title assets. The earlier trial doorway image was superseded by the title valley zoom. Paddy delegated frame and shot approvals for Shots 8–11 to the reviewing agent.
 
 ### Dialogue duration

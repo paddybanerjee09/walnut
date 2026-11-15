@@ -1,0 +1,4 @@
+# Project decisions
+
+- [[Cinematic introduction handoff#User direction and resulting changes|Cinematic shot revisions]] records the title image reuse, silent dialogue and sigh, frozen festival, and omission of the descent.
+- [[Cinematic introduction handoff#Where to continue|Cinematic dialogue timing and audio]] records the timing formula, approval trail, and shared audio cues.
