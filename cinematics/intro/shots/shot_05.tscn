@@ -1,54 +1,24 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_05.gd" id="1_shot"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-04/04-03-question.png" id="2_opening"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-02-room.png" id="2_room"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png" id="3_village"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-11-left-knob.png" id="4_knob"]
+[ext_resource type="Shader" path="res://cinematics/intro/shots/shot_05_room.gdshader" id="4_room"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/wood-step.wav" id="5_step"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/door-creak.wav" id="6_door"]
 [ext_resource type="Shader" path="res://cinematics/intro/shots/frozen_festival.gdshader" id="7_festival"]
+[ext_resource type="PackedScene" path="res://cinematics/intro/shots/desk_stage.tscn" id="8_desk"]
 
-[sub_resource type="Shader" id="Shader_hood"]
-code = "shader_type canvas_item;
-
-uniform vec4 hood_bounds;
-uniform vec3 source_green;
-uniform vec3 hood_green;
-
-void fragment() {
-	vec2 pixel = UV / TEXTURE_PIXEL_SIZE;
-	if (all(greaterThanEqual(pixel, hood_bounds.xy)) && all(lessThan(pixel, hood_bounds.zw))) {
-		vec3 art = COLOR.rgb;
-		float tone = dot(art, vec3(0.2126, 0.7152, 0.0722));
-		float source_tone = dot(source_green, vec3(0.2126, 0.7152, 0.0722));
-		vec3 chroma = art - vec3(tone);
-		vec3 source_chroma = source_green - vec3(source_tone);
-		float fabric = 1.0 - smoothstep(0.095, 0.16, length(chroma - source_chroma));
-		fabric *= smoothstep(0.08, 0.22, tone);
-		fabric *= 1.0 - smoothstep(source_tone + 0.10, source_tone + 0.20, tone);
-		vec3 matched = hood_green * (tone / max(source_tone, 0.01));
-		COLOR.rgb = mix(art, matched, fabric);
-	}
-}"
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_hood"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_room"]
 resource_local_to_scene = true
-shader = SubResource("Shader_hood")
-
-[sub_resource type="Shader" id="Shader_knob"]
-code = "shader_type canvas_item;
-
-void fragment() {
-	vec2 pixel = UV * vec2(1672.0, 941.0);
-	vec2 edge = min(pixel - vec2(409.0, 306.0), vec2(505.0, 370.0) - pixel);
-	COLOR.a *= smoothstep(0.0, 4.0, min(edge.x, edge.y));
-}"
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_knob"]
-shader = SubResource("Shader_knob")
+shader = ExtResource("4_room")
+shader_parameter/wood_shift = Vector3(-13, -16, -38)
+shader_parameter/sage_shift = Vector3(-40, -20, -8)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_festival"]
 shader = ExtResource("7_festival")
+shader_parameter/wood_shift = Vector3(-13, -16, -38)
+shader_parameter/sage_shift = Vector3(-22, -8, -2)
 
 [node name="Shot05" type="Control"]
 anchor_right = 1.0
@@ -69,21 +39,11 @@ offset_bottom = 720.0
 mouse_filter = 2
 
 [node name="Room" type="TextureRect" parent="Frame"]
-material = SubResource("ShaderMaterial_hood")
+material = SubResource("ShaderMaterial_room")
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
-texture = ExtResource("2_opening")
-expand_mode = 1
-stretch_mode = 6
-
-[node name="Knob" type="TextureRect" parent="Frame"]
-visible = false
-material = SubResource("ShaderMaterial_knob")
-anchor_right = 1.0
-anchor_bottom = 1.0
-mouse_filter = 2
-texture = ExtResource("4_knob")
+texture = ExtResource("2_room")
 expand_mode = 1
 stretch_mode = 6
 
@@ -105,6 +65,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
+
+[node name="SeatedDesk" parent="." instance=ExtResource("8_desk")]
 
 [node name="Footstep" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("5_step")
