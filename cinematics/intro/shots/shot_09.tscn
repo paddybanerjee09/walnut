@@ -3,21 +3,39 @@
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_09.gd" id="1_shot"]
 [ext_resource type="PackedScene" path="res://cinematics/intro/shots/village_stage.tscn" id="2_stage"]
 [ext_resource type="PackedScene" path="res://cinematics/intro/dialogue/dialogue_window.tscn" id="3_dialogue"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-neutral.svg" id="4_player"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/owl-default.png" id="5_owl"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/player-portraits.png" id="4_player"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/owl-portraits.png" id="5_owl"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/audio/ominoustonalambience.wav" id="6_ambience"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-shocked.svg" id="7_shocked"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/owl-perplexed.png" id="8_perplexed"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_player"]
+atlas = ExtResource("4_player")
+region = Rect2(0, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shocked"]
+atlas = ExtResource("4_player")
+region = Rect2(384, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owl"]
+atlas = ExtResource("5_owl")
+region = Rect2(0, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_perplexed"]
+atlas = ExtResource("5_owl")
+region = Rect2(384, 0, 384, 384)
+filter_clip = true
 
 [node name="Shot09" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
 script = ExtResource("1_shot")
-player_portrait = ExtResource("4_player")
-player_shocked_portrait = ExtResource("7_shocked")
-owl_portrait = ExtResource("5_owl")
-owl_perplexed_portrait = ExtResource("8_perplexed")
+player_portrait = SubResource("AtlasTexture_player")
+player_shocked_portrait = SubResource("AtlasTexture_shocked")
+owl_portrait = SubResource("AtlasTexture_owl")
+owl_perplexed_portrait = SubResource("AtlasTexture_perplexed")
 
 [node name="Matte" type="ColorRect" parent="."]
 anchor_right = 1.0

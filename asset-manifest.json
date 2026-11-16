@@ -1,13 +1,76 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/continuity/treehouse-room.png",
+      "original_url": null,
+      "reference": "shot-05/05-02-room.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Fixed interior background for Shots 1, 2, 4 and 5 with the tabletop clear for the staged coins."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/seated-poses.png",
+      "original_url": null,
+      "reference": "shot-02/02-01-pause-v7.png, shot-02/02-02-glance-v2.png, shot-02/02-03-sigh-v2.png, shot-02/02-04-resume-v2.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Six isolated seated Player cels for desk play, including the drawn coin-placement pose."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/standing-poses.png",
+      "original_url": null,
+      "reference": "shot-05/05-03-rise-v2.png, shot-05/05-04-window.png, shot-05/05-05-reaction.png, shot-05/05-07-walk-window.png through 05-10-threshold.png, shot-05/05-12-approach-door.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Character-only cels for rising, walking, looking out the window and stepping through the doorway."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/packing-stow.png",
+      "original_url": null,
+      "reference": "shot-11/11-01-treehouse-packing.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Held packing cel with the booklet lowered into the bag and the painted arm contours and bag retained."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/finale-expressions.png",
+      "original_url": null,
+      "reference": "shot-11/11-02-treehouse-conversation.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Shot 11 mouth poses drawn over the original face with the painted brow and lash contours."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/player-portraits.png",
+      "original_url": null,
+      "reference": "shot-11/11-02-treehouse-conversation.png, continuity/finale-expressions.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Dialogue portraits extracted from the current Player painting and its expression cels."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/owl-portraits.png",
+      "original_url": null,
+      "reference": "shot-08/08-03-arrival.png",
+      "creator": "Codex, hand-traced and painted from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Owl dialogue portraits cropped from the Owl painting used on the village stage."
+    },
+    {
       "path": "assets/staging/cinematics/intro/animation/desk-arm-plate.png",
       "original_url": null,
       "reference": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
       "creator": "Codex, hand-authored artwork derived from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Restores the tabletop and room behind the drawn reaching arm in Shot 1."
+      "usage": "Archived. Restores the tabletop and room behind the drawn reaching arm in Shot 1."
     },
     {
       "path": "assets/staging/cinematics/intro/animation/desk-coin-poses.svg",
@@ -16,7 +79,7 @@
       "creator": "Codex, hand-authored artwork derived from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Twenty-eight drawn reach, lift, carry, and placement frames for four coin pickups."
+      "usage": "Archived. Twenty-eight drawn reach, lift, carry, and placement frames for four coin pickups."
     },
     {
       "path": "assets/staging/cinematics/intro/animation/desk-startle.png",
@@ -25,7 +88,7 @@
       "creator": "Codex, hand-authored artwork derived from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Full seated Player illustration with a redrawn startle for Shot 4."
+      "usage": "Archived. Earlier full seated Player illustration with a redrawn startle for Shot 4."
     },
     {
       "path": "assets/staging/cinematics/intro/animation/finale-conversation-poses.png",
@@ -34,7 +97,7 @@
       "creator": "Codex, hand-authored artwork derived from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Complete registered character poses with shocked, worried, and confused expressions in Shot 11."
+      "usage": "Archived. Complete registered character poses with shocked, worried, and confused expressions in Shot 11."
     },
     {
       "path": "assets/staging/cinematics/intro/animation/owl-flight-poses.svg",
@@ -52,7 +115,7 @@
       "creator": "Codex, hand-authored artwork derived from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Four hand-drawn packing poses registered to a stationary backpack."
+      "usage": "Archived. Four hand-drawn packing poses registered to a stationary backpack."
     },
     {
       "path": "assets/staging/cinematics/intro/animation/village-startle.png",
@@ -97,7 +160,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared neutral Player dialogue portrait"
+      "usage": "Archived. Shared neutral Player dialogue portrait"
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/head-shocked.svg",
@@ -115,7 +178,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared shocked Player dialogue portrait"
+      "usage": "Archived. Shared shocked Player dialogue portrait"
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/head-confused.svg",
@@ -133,7 +196,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared confused Player dialogue portrait"
+      "usage": "Archived. Shared confused Player dialogue portrait"
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/head-worried.svg",
@@ -232,7 +295,7 @@
       "creator": "OpenAI image generation (Codex built-in tool)",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Owl perplexed dialogue portrait"
+      "usage": "Archived. Owl perplexed dialogue portrait"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-09/09-01-encounter.png",
@@ -259,7 +322,7 @@
       "creator": "Crop of approved Walnut cinematic artwork",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Shared dialogue portrait for Shots 9 and 11"
+      "usage": "Archived. Shared dialogue portrait for Shots 9 and 11"
     },
     {
       "path": "assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",

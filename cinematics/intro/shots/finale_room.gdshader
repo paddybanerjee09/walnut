@@ -16,9 +16,9 @@ void fragment() {
 	const vec2 art_size = vec2(1672.0, 941.0);
 	vec2 px = UV * art_size;
 	vec4 art = texture(TEXTURE, UV);
-	// Each cell contains the complete painted Player and the unchanged art around it.
-	vec2 cel_size = vec2(469.0, 618.0);
-	vec2 cel_pixel = px - vec2(566.0, 263.0);
+	// The expressions share the original hood, brows and ink contours.
+	vec2 cel_size = vec2(110.0, 98.0);
+	vec2 cel_pixel = px - vec2(764.0, 337.0);
 	if (conversation_pose >= 0 && all(greaterThanEqual(cel_pixel, vec2(0.0)))
 			&& all(lessThan(cel_pixel, cel_size))) {
 		cel_pixel = clamp(cel_pixel, vec2(0.5), cel_size - vec2(0.5));

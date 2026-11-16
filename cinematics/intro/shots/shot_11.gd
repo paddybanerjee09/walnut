@@ -4,10 +4,7 @@ signal finished
 
 const FRAME_SIZE := Vector2(1280.0, 720.0)
 const DialogueWindow = preload("res://cinematics/intro/dialogue/dialogue_window.gd")
-const PACKING_POSES := preload("res://assets/staging/cinematics/intro/animation/packing-poses.png")
-const PACKING_CELL := Vector2(442, 318)
-const STOW_ITEM: Array[int] = [1, 2]
-const SETTLE_ITEM: Array[int] = [3, 1, 2]
+const STOW_POSE := preload("res://assets/staging/cinematics/intro/continuity/packing-stow.png")
 enum ConversationPose { NEUTRAL = -1, SHOCKED = 0, WORRIED = 1, CONFUSED = 2 }
 
 const LINES: Array[Dictionary] = [
@@ -48,7 +45,6 @@ const LINES: Array[Dictionary] = [
 @onready var dialogue: DialogueWindow = $DialogueWindow
 @onready var cloth: AudioStreamPlayer = $Cloth
 @onready var room_effect: ShaderMaterial = picture.material as ShaderMaterial
-@onready var packing_pose: Sprite2D = $Frame/Picture/PackingPose
 @onready var outfit: TextureRect = $Frame/Picture/PlayerOutfit
 
 var camera_tween: Tween
@@ -60,38 +56,24 @@ func _ready() -> void:
 	dialogue.line_started.connect(_reframe_for_line)
 	dialogue.finished.connect(_finish_dialogue)
 	room_effect.set_shader_parameter(&"daylight_plate", picture.texture)
-	packing_pose.texture = PACKING_POSES
-	_show_packing_pose(0)
 	cloth.playback_type = AudioServer.PLAYBACK_TYPE_STREAM
 	cloth.stream = _make_cloth_sound()
-	_move_camera(1.06, Vector2(-26.0, -22.0), 4.0)
 	var opening := create_tween()
 	opening.tween_property(fade, "modulate:a", 0.0, 0.5)
 	opening.tween_interval(0.5)
-	opening.tween_callback(_pack.bind(STOW_ITEM))
-	opening.tween_interval(1.55)
-	opening.tween_callback(_pack.bind(SETTLE_ITEM))
-	opening.tween_interval(1.45)
+	opening.tween_callback(_stow_item)
+	opening.tween_interval(3.0)
 	opening.tween_callback(_turn_to_owl)
 	opening.tween_interval(1.0)
 	opening.tween_callback(_start_dialogue)
 
 
-func _pack(poses: Array[int]) -> void:
+func _stow_item() -> void:
+	picture.texture = STOW_POSE
 	cloth.play()
-	var motion := create_tween()
-	for pose: int in poses:
-		motion.tween_callback(_show_packing_pose.bind(pose))
-		motion.tween_interval(0.15)
-
-
-func _show_packing_pose(pose: int) -> void:
-	packing_pose.region_rect = Rect2(Vector2(pose, 0) * PACKING_CELL, PACKING_CELL)
-	packing_pose.show()
 
 
 func _turn_to_owl() -> void:
-	packing_pose.hide()
 	picture.texture = conversation_plate
 	outfit.texture = conversation_outfit
 	room_effect.set_shader_parameter(&"packing", false)

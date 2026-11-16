@@ -2,6 +2,8 @@
 
 The frame revision follows the staging in [[Cinematic introduction continuity revision]]. The shared desk view keeps the backpack on the floor beside the chair. The character poses preserve the hood, ears, fringe, leaf circlet, and cloak clasp from the existing art.
 
+[[Cinematic intro room and poses]] records the later changes to the room, held poses, and dialogue portraits.
+
 | Shots | Artwork and playback |
 | --- | --- |
 | 1–2 | Each of four coin pickups uses seven drawn arm poses. The coin follows the registered grip from pickup through contact, and the clink plays on the placement frame. The completed stack holds through the glance, sigh, and return, which use complete seated character illustrations. |

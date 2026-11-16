@@ -4,15 +4,13 @@
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png" id="2_packing"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png" id="3_conversation"]
 [ext_resource type="PackedScene" path="res://cinematics/intro/dialogue/dialogue_window.tscn" id="4_dialogue"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-neutral.svg" id="5_player"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/portraits/owl-default.png" id="6_owl"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-shocked.svg" id="7_shocked"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/player-confused.svg" id="8_confused"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/player-portraits.png" id="5_player"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/owl-portraits.png" id="6_owl"]
 
 [ext_resource type="Shader" path="res://cinematics/intro/shots/finale_room.gdshader" id="9_room"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-packing-outfit.svg" id="10_outfit_packing"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg" id="11_outfit_conversation"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/animation/finale-conversation-poses.png" id="12_conversation_poses"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/finale-expressions.png" id="12_conversation_poses"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_packing"]
 resource_local_to_scene = true
@@ -21,6 +19,26 @@ shader_parameter/wood_shift = Vector3(-12, -3, -24)
 shader_parameter/sage_shift = Vector3(-40, -5, 15)
 shader_parameter/conversation_poses = ExtResource("12_conversation_poses")
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_player"]
+atlas = ExtResource("5_player")
+region = Rect2(0, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_shocked"]
+atlas = ExtResource("5_player")
+region = Rect2(384, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_owl"]
+atlas = ExtResource("6_owl")
+region = Rect2(0, 0, 384, 384)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_confused"]
+atlas = ExtResource("5_player")
+region = Rect2(1152, 0, 384, 384)
+filter_clip = true
+
 [node name="Shot11" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -28,10 +46,10 @@ mouse_filter = 2
 script = ExtResource("1_shot")
 conversation_plate = ExtResource("3_conversation")
 conversation_outfit = ExtResource("11_outfit_conversation")
-player_portrait = ExtResource("5_player")
-player_shocked_portrait = ExtResource("7_shocked")
-player_confused_portrait = ExtResource("8_confused")
-owl_portrait = ExtResource("6_owl")
+player_portrait = SubResource("AtlasTexture_player")
+player_shocked_portrait = SubResource("AtlasTexture_shocked")
+player_confused_portrait = SubResource("AtlasTexture_confused")
+owl_portrait = SubResource("AtlasTexture_owl")
 
 [node name="Matte" type="ColorRect" parent="."]
 anchor_right = 1.0
@@ -53,14 +71,6 @@ mouse_filter = 2
 texture = ExtResource("2_packing")
 expand_mode = 1
 stretch_mode = 6
-
-[node name="PackingPose" type="Sprite2D" parent="Frame/Picture"]
-visible = false
-position = Vector2(605, 461)
-scale = Vector2(0.5, 0.5)
-centered = false
-region_enabled = true
-region_filter_clip_enabled = true
 
 [node name="PlayerOutfit" type="TextureRect" parent="Frame/Picture"]
 offset_left = 466.9856
