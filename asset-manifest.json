@@ -1,6 +1,69 @@
 {
   "assets": [
     {
+      "path": "assets/staging/cinematics/intro/animation/desk-arm-plate.png",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Restores the tabletop and room behind the drawn reaching arm in Shot 1."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/desk-coin-poses.svg",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png, assets/staging/cinematics/intro/shot-01/01-02-reach-v2.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Twenty-eight drawn reach, lift, carry, and placement frames for four coin pickups."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/desk-startle.png",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Full seated Player illustration with a redrawn startle for Shot 4."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/finale-conversation-poses.png",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Complete registered character poses with shocked, worried, and confused expressions in Shot 11."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/owl-flight-poses.svg",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-08/08-wing.svg, assets/staging/cinematics/intro/shot-08/08-03-arrival.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Four drawn wingbeat silhouettes and a landing fold for Shot 8."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/packing-poses.png",
+      "original_url": null,
+      "reference": "assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Four hand-drawn packing poses registered to a stationary backpack."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/animation/village-startle.png",
+      "original_url": null,
+      "reference": "assets/staging/player/main-character-spritesheet.png",
+      "creator": "Codex, hand-authored artwork derived from Walnut staging art",
+      "license": "Original Walnut project placeholder",
+      "attribution": "None. Preserve reference provenance.",
+      "usage": "Full southeast Player sprite with a redrawn startle for Shot 9."
+    },
+    {
       "path": "assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg",
       "original_url": null,
       "reference": "C:/Users/paddy/Downloads/PlayerRefImage.png, assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
@@ -25,7 +88,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared neutral Player head layer in the cinematic treehouse"
+      "usage": "Archived standalone head study from the earlier cinematic revision."
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/player-neutral.svg",
@@ -43,7 +106,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared shocked Player head layer in the cinematic treehouse"
+      "usage": "Archived standalone head study from the earlier cinematic revision."
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/player-shocked.svg",
@@ -61,7 +124,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared confused Player head layer in the cinematic treehouse"
+      "usage": "Archived standalone head study from the earlier cinematic revision."
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/player-confused.svg",
@@ -79,7 +142,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Shared worried Player head layer in the cinematic treehouse"
+      "usage": "Archived standalone head study from the earlier cinematic revision."
     },
     {
       "path": "assets/staging/cinematics/intro/player-revision/player-worried.svg",
@@ -115,7 +178,7 @@
       "creator": "Codex, hand-authored vector for Walnut",
       "license": "Original Walnut project placeholder",
       "attribution": "None. Preserve reference provenance.",
-      "usage": "Drawn once and reused for the two wing sprites during Owl's descent in Shot 8"
+      "usage": "Archived single wing illustration used as the drawing reference for the wingbeat poses."
     },
     {
       "path": "assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",

@@ -40,22 +40,14 @@ visible = false
 position = Vector2(0, -114)
 scale = Vector2(1.2, 1.2)
 
-[node name="Expression" type="Node2D" parent="Player/Body"]
-position = Vector2(-128, -128)
-visible = false
-
 [node name="Owl" type="Node2D" parent="."]
 visible = false
 
-[node name="FarWing" type="Sprite2D" parent="Owl"]
-position = Vector2(22, -96)
+[node name="WingPose" type="Sprite2D" parent="Owl"]
+position = Vector2(-173, -207)
 centered = false
-offset = Vector2(-7, -67)
-
-[node name="NearWing" type="Sprite2D" parent="Owl"]
-position = Vector2(-16, -94)
-centered = false
-offset = Vector2(-7, -67)
+region_enabled = true
+region_filter_clip_enabled = true
 
 [node name="Body" type="Polygon2D" parent="Owl"]
 antialiased = true

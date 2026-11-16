@@ -12,12 +12,14 @@
 [ext_resource type="Shader" path="res://cinematics/intro/shots/finale_room.gdshader" id="9_room"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-packing-outfit.svg" id="10_outfit_packing"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg" id="11_outfit_conversation"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/animation/finale-conversation-poses.png" id="12_conversation_poses"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_packing"]
 resource_local_to_scene = true
 shader = ExtResource("9_room")
 shader_parameter/wood_shift = Vector3(-12, -3, -24)
 shader_parameter/sage_shift = Vector3(-40, -5, 15)
+shader_parameter/conversation_poses = ExtResource("12_conversation_poses")
 
 [node name="Shot11" type="Control"]
 anchor_right = 1.0
@@ -52,9 +54,13 @@ texture = ExtResource("2_packing")
 expand_mode = 1
 stretch_mode = 6
 
-[node name="PlayerHead" type="TextureRect" parent="Frame/Picture"]
-mouse_filter = 2
-expand_mode = 1
+[node name="PackingPose" type="Sprite2D" parent="Frame/Picture"]
+visible = false
+position = Vector2(605, 461)
+scale = Vector2(0.5, 0.5)
+centered = false
+region_enabled = true
+region_filter_clip_enabled = true
 
 [node name="PlayerOutfit" type="TextureRect" parent="Frame/Picture"]
 offset_left = 466.9856

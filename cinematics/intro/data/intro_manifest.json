@@ -43,12 +43,16 @@
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_01.tscn",
       "approval_status": "approved",
-      "notes": "Six seconds. The fixed room uses Shot 4's desk placement and the first original Shot 1 image as its color reference. Seven separate coins maintain their scale. Short synthesized clinks align with each placement.",
+      "notes": "Six seconds. The fixed room uses Shot 4's desk placement and the first original Shot 1 image as its color reference. Seven separate coins maintain their scale. Short synthesized clinks align with each placement. Each pickup plays seven drawn arm poses and carries the coin with those poses.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
-        "res://assets/staging/cinematics/intro/shot-05/05-02-room.png",
-        "res://assets/staging/cinematics/intro/player-revision/head-neutral.svg",
-        "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3"
+        "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3",
+        "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
+        "res://assets/staging/cinematics/intro/animation/desk-startle.png",
+        "res://assets/staging/cinematics/intro/animation/desk-arm-plate.png",
+        "res://assets/staging/cinematics/intro/animation/desk-coin-poses.svg"
       ],
       "assets": [
         {
@@ -171,13 +175,16 @@
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_02.tscn",
       "approval_status": "approved",
-      "notes": "Three and a half seconds. The same room, desk, backpack, and finished coin stack carry through from Shot 1. Player glances, sighs silently, and turns back as festival ambience continues.",
+      "notes": "Three and a half seconds. The same room, desk, backpack, and finished coin stack carry through from Shot 1. Player glances, sighs silently, and turns back as festival ambience continues. The glance, sigh, and return use full painted Player poses.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
-        "res://assets/staging/cinematics/intro/shot-05/05-02-room.png",
-        "res://assets/staging/cinematics/intro/player-revision/head-neutral.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-worried.svg",
-        "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3"
+        "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3",
+        "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
+        "res://assets/staging/cinematics/intro/animation/desk-startle.png",
+        "res://assets/staging/cinematics/intro/animation/desk-arm-plate.png",
+        "res://assets/staging/cinematics/intro/animation/desk-coin-poses.svg"
       ],
       "assets": [
         {
@@ -220,7 +227,7 @@
           "revision": 2,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
-          "implementation_status": "superseded"
+          "implementation_status": "implemented"
         },
         {
           "subshot": null,
@@ -240,7 +247,7 @@
           "revision": 2,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
-          "implementation_status": "superseded"
+          "implementation_status": "implemented"
         },
         {
           "subshot": null,
@@ -260,7 +267,7 @@
           "revision": 2,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
-          "implementation_status": "superseded"
+          "implementation_status": "implemented"
         }
       ]
     },
@@ -332,13 +339,15 @@
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_04.tscn",
       "approval_status": "approved",
-      "notes": "Four seconds. The same seven coins scatter from their finished stack. The festival ambience cuts on entry. A synthesized mystical tone, a low rumble, and brief coin taps accompany the collapse.",
+      "notes": "Four seconds. The same seven coins scatter from their finished stack. The festival ambience cuts on entry. A synthesized mystical tone, a low rumble, and brief coin taps accompany the collapse. A full seated startle pose gives way to the sigh pose shared by the next shot.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png",
-        "res://assets/staging/cinematics/intro/shot-05/05-02-room.png",
-        "res://assets/staging/cinematics/intro/player-revision/head-neutral.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-shocked.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-worried.svg"
+        "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
+        "res://assets/staging/cinematics/intro/animation/desk-startle.png",
+        "res://assets/staging/cinematics/intro/animation/desk-arm-plate.png",
+        "res://assets/staging/cinematics/intro/animation/desk-coin-poses.svg"
       ],
       "assets": [
         {
@@ -408,7 +417,7 @@
       "title": "The Frozen Festival",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_05.tscn",
-      "notes": "Eleven seconds. The opening carries over the seated pose and scattered coins from Shot 4. One room plate anchors the doorframe, desk, and daylight windows during the walk. Player keeps a consistent indoor scale. The doorway reveals the overcast sky used at the start of Shot 7.",
+      "notes": "Eleven seconds. The opening carries over the seated pose and scattered coins from Shot 4. One room plate anchors the doorframe, desk, and daylight windows during the walk. Player keeps a consistent indoor scale. The doorway reveals the overcast sky used at the start of Shot 7. Rise, window reaction, and doorway footfalls use intact Player illustrations.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png",
         "res://assets/staging/cinematics/intro/shot-05/05-02-room.png",
@@ -427,9 +436,12 @@
         "res://assets/staging/cinematics/intro/shot-05/door-creak.wav",
         "res://assets/staging/cinematics/intro/shot-05/wood-step.wav",
         "res://assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
-        "res://assets/staging/cinematics/intro/player-revision/head-neutral.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-shocked.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-worried.svg"
+        "res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png",
+        "res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png",
+        "res://assets/staging/cinematics/intro/animation/desk-startle.png",
+        "res://assets/staging/cinematics/intro/animation/desk-arm-plate.png",
+        "res://assets/staging/cinematics/intro/animation/desk-coin-poses.svg"
       ],
       "assets": [
         {
@@ -787,7 +799,7 @@
         "res://assets/staging/cinematics/intro/shot-06/06-01-overcast-sky.png",
         "res://assets/staging/cinematics/intro/shot-07/07-02-withered-crops.png",
         "res://assets/staging/cinematics/intro/shot-07/07-03-broken-cup.png",
-        "res://assets/staging/cinematics/intro/player-revision/player-worried.svg",
+        "res://assets/staging/cinematics/intro/shot-07/07-04-player-reaction.png",
         "res://assets/staging/cinematics/intro/audio/ominoustonalambience.wav"
       ],
       "assets": [
@@ -865,7 +877,7 @@
           "revision": 1,
           "approval_status": "approved",
           "approval_evidence": "Approved by the user-authorized frame reviewer.",
-          "implementation_status": "superseded"
+          "implementation_status": "implemented"
         }
       ]
     },
@@ -874,12 +886,12 @@
       "title": "The Frozen Village",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_08.tscn",
-      "notes": "Only 8A and 8D play. The camera cuts behind the standing Player. A distant hoot precedes visible wingbeats during descent. Owl lands behind Player on the shared village stage.",
+      "notes": "Only 8A and 8D play. The camera cuts behind the standing Player. A distant hoot precedes visible wingbeats during descent. Owl lands behind Player on the shared village stage. Drawn wing silhouettes cycle during flight, followed by a folded landing pose.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",
         "res://assets/staging/cinematics/intro/shot-08/08-03-arrival.png",
         "res://assets/staging/cinematics/intro/audio/ominoustonalambience.wav",
-        "res://assets/staging/cinematics/intro/shot-08/08-wing.svg",
+        "res://assets/staging/cinematics/intro/animation/owl-flight-poses.svg",
         "res://assets/staging/cinematics/intro/shot-08/08-hoot.wav",
         "res://assets/staging/cinematics/intro/shot-08/08-wings.wav",
         "res://assets/staging/cinematics/intro/shot-08/08-landing.wav",
@@ -963,7 +975,7 @@
       "title": "The Encounter",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_09.tscn",
-      "notes": "Owl opens with Be not afraid. Player turns in shock on the fourth line and faces Owl for the rest of the exchange. All eight lines use the shared dialogue UI.",
+      "notes": "Owl opens with Be not afraid. Player turns in shock on the fourth line and faces Owl for the rest of the exchange. All eight lines use the shared dialogue UI. The turn uses complete directional poses and a painted southeast startle.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-08/08-01-frozen-village.png",
         "res://assets/staging/cinematics/intro/shot-08/08-03-arrival.png",
@@ -972,7 +984,8 @@
         "res://assets/staging/cinematics/intro/player-revision/player-shocked.svg",
         "res://assets/staging/cinematics/intro/portraits/owl-default.png",
         "res://assets/staging/cinematics/intro/portraits/owl-perplexed.png",
-        "res://assets/staging/player/main-character-frames.tres"
+        "res://assets/staging/player/main-character-frames.tres",
+        "res://assets/staging/cinematics/intro/animation/village-startle.png"
       ],
       "assets": [
         {
@@ -1033,20 +1046,18 @@
       "title": "The Explanation",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_11.tscn",
-      "notes": "Player packs without stretching the backpack. The twenty-two lines use varied poses, expressions, and framing. Except you cuts to Player's confused face and zooms toward it before the closing hold and fade.",
+      "notes": "Four drawn packing poses show the item being tucked into the stationary backpack. The twenty-two lines use complete Player poses with neutral, worried, shocked, and confused expressions. Except you cuts to the confused pose and pushes in before the closing hold and fade.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/shot-11/11-01-treehouse-packing.png",
         "res://assets/staging/cinematics/intro/shot-11/11-02-treehouse-conversation.png",
         "res://assets/staging/cinematics/intro/player-revision/finale-packing-outfit.svg",
         "res://assets/staging/cinematics/intro/player-revision/finale-conversation-outfit.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-neutral.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-shocked.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-worried.svg",
-        "res://assets/staging/cinematics/intro/player-revision/head-confused.svg",
         "res://assets/staging/cinematics/intro/player-revision/player-neutral.svg",
         "res://assets/staging/cinematics/intro/player-revision/player-shocked.svg",
         "res://assets/staging/cinematics/intro/player-revision/player-confused.svg",
-        "res://assets/staging/cinematics/intro/portraits/owl-default.png"
+        "res://assets/staging/cinematics/intro/portraits/owl-default.png",
+        "res://assets/staging/cinematics/intro/animation/packing-poses.png",
+        "res://assets/staging/cinematics/intro/animation/finale-conversation-poses.png"
       ],
       "assets": [
         {

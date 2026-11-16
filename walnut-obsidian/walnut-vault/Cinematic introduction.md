@@ -2,7 +2,7 @@
 
 The approved storyboard runs from the valley title into Player's treehouse, the festival and its disappearance, the Owl encounter, and a return to the treehouse. Follow [[08-art-bible]] and use the supplied Treehouse, Player, Owl, and dialogue UI references. Keep the cinematic scenes isolated from [[Treehouse interior]].
 
-See [[Cinematic introduction continuity revision]] for the updated implementation of Shots 1–5 and 7–11. [[Cinematic introduction handoff]] preserves the original production and approval history.
+See [[Cinematic introduction continuity revision]] for staging and [[Cinematic introduction animation frames]] for the current motion and poses. [[Cinematic introduction handoff]] preserves the original production and approval history.
 
 ## Shot 0
 

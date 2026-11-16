@@ -2,7 +2,10 @@ extends Control
 
 const PLAYER_FRAMES := preload("res://assets/staging/player/main-character-frames.tres")
 const OWL_ART := preload("res://assets/staging/cinematics/intro/shot-08/08-03-arrival.png")
-const OWL_WING := preload("res://assets/staging/cinematics/intro/shot-08/08-wing.svg")
+const OWL_WING_POSES := preload("res://assets/staging/cinematics/intro/animation/owl-flight-poses.svg")
+const PLAYER_STARTLE := preload("res://assets/staging/cinematics/intro/animation/village-startle.png")
+const WING_CELL := Vector2(336, 208)
+const WINGBEAT := [0, 1, 2, 3, 2, 1]
 const OWL_SHADER := preload("res://cinematics/intro/shots/village_owl.gdshader")
 const OWL_FLOOR := Vector2(806.0, 685.0)
 const OWL_HEAD := Vector2(812.0, 554.0)
@@ -43,11 +46,9 @@ const OWL_CONTOUR := [
 @onready var shadows: Node2D = $Shadows
 @onready var player: Node2D = $Player
 @onready var player_body: Sprite2D = $Player/Body
-@onready var expression: Node2D = $Player/Body/Expression
 @onready var owl: Node2D = $Owl
 @onready var owl_body: Polygon2D = $Owl/Body
-@onready var near_wing: Sprite2D = $Owl/NearWing
-@onready var far_wing: Sprite2D = $Owl/FarWing
+@onready var wing_pose: Sprite2D = $Owl/WingPose
 
 var owl_shadow_strength := 0.0
 var player_pose: Tween
@@ -55,7 +56,6 @@ var player_pose: Tween
 
 func _ready() -> void:
 	shadows.draw.connect(_draw_shadows)
-	expression.draw.connect(_draw_startle)
 	_set_direction(&"idle_n")
 	_build_owl()
 
@@ -72,17 +72,10 @@ func set_owl_flight(progress: float) -> void:
 	owl.position = start.bezier_interpolate(Vector2(1310, 135), Vector2(920, 560), OWL_FLOOR, progress)
 	owl.scale = Vector2.ONE * lerpf(0.73, 1.0, progress)
 	owl.rotation = lerpf(-0.17, 0.0, progress)
-	var beat := cos(progress * TAU * 3.8)
-	var extension := lerpf(0.82, 1.0, (beat + 1.0) * 0.5)
-	var fold := smoothstep(0.83, 1.0, progress)
-	near_wing.rotation = lerpf(0.82 * beat - 0.15, -1.24, fold)
-	far_wing.rotation = lerpf(-0.76 * beat + 0.08, 1.24, fold)
-	near_wing.scale = Vector2(-0.85, 0.82) * extension * lerpf(1.0, 0.56, fold)
-	far_wing.scale = Vector2(0.76, 0.74) * extension * lerpf(1.0, 0.56, fold)
-	near_wing.modulate.a = 1.0 - fold
-	far_wing.modulate.a = 1.0 - fold
-	near_wing.show()
-	far_wing.show()
+	var beat := int(progress * 24.0) % WINGBEAT.size()
+	var cel: int = 4 if progress >= 0.91 else WINGBEAT[beat]
+	wing_pose.region_rect = Rect2(Vector2(0, cel) * WING_CELL, WING_CELL)
+	wing_pose.show()
 	owl_shadow_strength = lerpf(0.05, 1.0, smoothstep(0.30, 1.0, progress))
 	shadows.queue_redraw()
 
@@ -92,8 +85,7 @@ func land_owl() -> void:
 	owl.position = OWL_FLOOR
 	owl.scale = Vector2.ONE
 	owl.rotation = 0.0
-	near_wing.hide()
-	far_wing.hide()
+	wing_pose.hide()
 	owl_shadow_strength = 1.0
 	shadows.queue_redraw()
 
@@ -111,19 +103,14 @@ func turn_player(startled: bool) -> void:
 	player_pose.tween_callback(_set_direction.bind(&"idle_e"))
 	player_pose.tween_interval(0.07)
 	player_pose.tween_callback(_show_startle)
-	player_pose.tween_property(player, "rotation_degrees", -6.0, 0.11).set_trans(Tween.TRANS_QUAD)
-	player_pose.tween_property(player, "rotation_degrees", -1.0, 0.28).set_trans(Tween.TRANS_SINE)
 
 
 func _show_startle() -> void:
-	_set_direction(&"idle_se")
-	expression.show()
+	player_body.texture = PLAYER_STARTLE
 
 
 func _finish_turn() -> void:
 	_set_direction(&"idle_se")
-	expression.hide()
-	player.rotation_degrees = 0.0
 
 
 func _set_direction(direction: StringName) -> void:
@@ -144,8 +131,7 @@ func _build_owl() -> void:
 	material.shader = OWL_SHADER
 	material.set_shader_parameter(&"village_plate", village.texture)
 	owl_body.material = material
-	near_wing.texture = OWL_WING
-	far_wing.texture = OWL_WING
+	wing_pose.texture = OWL_WING_POSES
 
 
 func _draw_shadows() -> void:
@@ -163,18 +149,3 @@ func _draw_contact_shadow(center: Vector2, radii: Vector2, alpha: float) -> void
 		for index in range(32):
 			points.append(center + Vector2.from_angle(TAU * index / 32.0) * layer_radii)
 		shadows.draw_colored_polygon(points, Color(0.23, 0.12, 0.06, alpha / 8.0))
-
-
-func _draw_startle() -> void:
-	# Local facial marks in the southeast sprite's 256 px coordinates.
-	var skin := Color("f3bf8d")
-	var outline := Color("422b20")
-	expression.draw_colored_polygon(PackedVector2Array([
-		Vector2(139, 103), Vector2(147, 103), Vector2(150, 105), Vector2(148, 109),
-		Vector2(144, 110), Vector2(140, 109),
-	]), skin)
-	expression.draw_set_transform(Vector2(144.5, 106.5), -0.20, Vector2(1.3, 0.82))
-	expression.draw_circle(Vector2.ZERO, 2.1, outline, true, -1.0, true)
-	expression.draw_set_transform(Vector2.ZERO)
-	expression.draw_polyline(PackedVector2Array([Vector2(132, 94), Vector2(135, 91.5), Vector2(139, 91)]), outline, 1.2, true)
-	expression.draw_polyline(PackedVector2Array([Vector2(149, 89), Vector2(152, 86), Vector2(155, 86)]), outline, 1.2, true)

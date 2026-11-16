@@ -2,6 +2,8 @@
 
 This revision follows the user's shot-by-shot review of [[Cinematic introduction]]. `cinematics/intro/data/intro_manifest.json` tracks the active assets and previous artwork. `asset-manifest.json` records provenance. Player artwork uses the supplied `PlayerRefImage.png` and [[08-art-bible]].
 
+[[Cinematic introduction animation frames]] records the subsequent revision to the Player’s poses and the Owl’s wingbeats.
+
 | Shots | Revision |
 | --- | --- |
 | 1–2 | A shared room plate keeps the desk in the front-right corner and the backpack on the open floor beside the chair. The treehouse grade uses the first original Shot 1 image as its color target. Seven individual coins retain their shape and size as Player moves them onto the stack. Short synthesized clinks mark placement. |
