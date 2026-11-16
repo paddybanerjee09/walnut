@@ -1,17 +1,16 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/desk_stage.gd" id="1_stage"]
-[ext_resource type="Shader" path="res://cinematics/intro/shots/desk_stage.gdshader" id="2_grade"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png" id="3_room"]
+[ext_resource type="Shader" path="res://cinematics/intro/shots/shot_05_room.gdshader" id="2_grade"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/treehouse-room.png" id="3_room"]
 [ext_resource type="Script" path="res://cinematics/intro/shots/desk_coins.gd" id="4_coins"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/animation/desk-arm-plate.png" id="5_arm"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/seated-poses.png" id="5_player"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_room"]
 resource_local_to_scene = true
 shader = ExtResource("2_grade")
-shader_parameter/wood_shift = Vector3(-13, -10, -28)
-shader_parameter/sage_shift = Vector3(-22, -8, -2)
-shader_parameter/arm_plate = ExtResource("5_arm")
+shader_parameter/wood_shift = Vector3(-13, -16, -38)
+shader_parameter/sage_shift = Vector3(-40, -20, -8)
 
 [node name="DeskStage" type="Control"]
 anchor_right = 1.0
@@ -38,15 +37,14 @@ anchor_bottom = 1.0
 mouse_filter = 2
 texture = ExtResource("3_room")
 expand_mode = 1
-stretch_mode = 6
 
-[node name="CoinPose" type="Sprite2D" parent="Frame"]
-visible = false
-position = Vector2(975, 394)
+[node name="PlayerPose" type="Sprite2D" parent="Frame"]
+position = Vector2(874, 188)
+texture = ExtResource("5_player")
 centered = false
 region_enabled = true
+region_rect = Rect2(0, 0, 232, 513)
 region_filter_clip_enabled = true
-scale = Vector2(0.5, 0.5)
 
 [node name="Coins" type="Control" parent="Frame"]
 mouse_filter = 2

@@ -1,19 +1,12 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_05.gd" id="1_shot"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-02-room.png" id="2_room"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/standing-poses.png" id="2_poses"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png" id="3_village"]
-[ext_resource type="Shader" path="res://cinematics/intro/shots/shot_05_room.gdshader" id="4_room"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/wood-step.wav" id="5_step"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/door-creak.wav" id="6_door"]
 [ext_resource type="Shader" path="res://cinematics/intro/shots/frozen_festival.gdshader" id="7_festival"]
 [ext_resource type="PackedScene" path="res://cinematics/intro/shots/desk_stage.tscn" id="8_desk"]
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_room"]
-resource_local_to_scene = true
-shader = ExtResource("4_room")
-shader_parameter/wood_shift = Vector3(-13, -16, -38)
-shader_parameter/sage_shift = Vector3(-40, -20, -8)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_festival"]
 shader = ExtResource("7_festival")
@@ -26,11 +19,7 @@ anchor_bottom = 1.0
 mouse_filter = 2
 script = ExtResource("1_shot")
 
-[node name="Matte" type="ColorRect" parent="."]
-anchor_right = 1.0
-anchor_bottom = 1.0
-mouse_filter = 2
-color = Color(0, 0, 0, 1)
+[node name="DeskStage" parent="." instance=ExtResource("8_desk")]
 
 [node name="Frame" type="Control" parent="."]
 clip_contents = true
@@ -38,14 +27,13 @@ offset_right = 1280.0
 offset_bottom = 720.0
 mouse_filter = 2
 
-[node name="Room" type="TextureRect" parent="Frame"]
-material = SubResource("ShaderMaterial_room")
-anchor_right = 1.0
-anchor_bottom = 1.0
-mouse_filter = 2
-texture = ExtResource("2_room")
-expand_mode = 1
-stretch_mode = 6
+[node name="WalkPose" type="Sprite2D" parent="Frame"]
+visible = false
+texture = ExtResource("2_poses")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 348, 470)
+region_filter_clip_enabled = true
 
 [node name="FrozenFestival" type="TextureRect" parent="Frame"]
 visible = false
@@ -65,8 +53,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
 color = Color(0, 0, 0, 1)
-
-[node name="SeatedDesk" parent="." instance=ExtResource("8_desk")]
 
 [node name="Footstep" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("5_step")

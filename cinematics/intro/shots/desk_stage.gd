@@ -1,55 +1,47 @@
 extends Control
 
+signal coin_placed
+
+enum Pose { REST, GLANCE, SIGH, REACH, STARTLE, PLACE }
+
 const FRAME_SIZE := Vector2(1280, 720)
 const DeskCoins = preload("res://cinematics/intro/shots/desk_coins.gd")
-const WINDOW := preload("res://assets/staging/cinematics/intro/shot-02/02-02-glance-v2.png")
-const SIGH := preload("res://assets/staging/cinematics/intro/shot-02/02-03-sigh-v2.png")
-const FOCUS := preload("res://assets/staging/cinematics/intro/shot-02/02-04-resume-v2.png")
-const STARTLE := preload("res://assets/staging/cinematics/intro/animation/desk-startle.png")
-const COIN_POSES := preload("res://assets/staging/cinematics/intro/animation/desk-coin-poses.svg")
-const CELL := Vector2(266, 218)
-const POSE_COUNT := 7
-const PLACEMENT_POSE := POSE_COUNT - 1
+const CEL := Vector2(232, 513)
 
-@onready var room: TextureRect = $Frame/Room
-@onready var plate: ShaderMaterial = room.material as ShaderMaterial
+@onready var frame: Control = $Frame
+@onready var room_art: ShaderMaterial = $Frame/Room.material as ShaderMaterial
 @onready var coins: DeskCoins = $Frame/Coins
-@onready var coin_pose: Sprite2D = $Frame/CoinPose
+@onready var player_pose: Sprite2D = $Frame/PlayerPose
 
 
 func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
-	coin_pose.texture = COIN_POSES
+	show_pose(Pose.REST)
 
 
-func show_pose(pose: Texture2D) -> void:
-	room.texture = pose
+func show_pose(pose: Pose) -> void:
+	player_pose.region_rect = Rect2(Vector2(pose * CEL.x, 0.0), CEL)
+	player_pose.show()
 
 
 func reach_for_coin(duration: float) -> void:
-	var index := coins.stacked
-	plate.set_shader_parameter(&"animating_pickup", true)
+	show_pose(Pose.REACH)
+	coins.lift_next()
 	var motion := create_tween()
-	for pose in range(POSE_COUNT):
-		motion.tween_callback(_show_coin_pose.bind(index, pose))
-		motion.tween_interval(duration / POSE_COUNT)
-	motion.tween_callback(_finish_coin)
+	motion.tween_interval(duration * 0.45)
+	motion.tween_callback(_place_coin)
+	motion.tween_interval(duration * 0.55)
+	motion.tween_callback(show_pose.bind(Pose.REST))
 
 
-func _show_coin_pose(index: int, pose: int) -> void:
-	coin_pose.region_rect = Rect2(Vector2(index, pose) * CELL, CELL)
-	coin_pose.show()
-	coins.show_pickup_pose(pose)
-
-
-func _finish_coin() -> void:
-	coin_pose.hide()
-	plate.set_shader_parameter(&"animating_pickup", false)
+func _place_coin() -> void:
+	show_pose(Pose.PLACE)
 	coins.finish_pickup()
+	coin_placed.emit()
 
 
 func _fit_frame() -> void:
 	var fit := minf(size.x / FRAME_SIZE.x, size.y / FRAME_SIZE.y)
-	$Frame.scale = Vector2.ONE * fit
-	$Frame.position = (size - FRAME_SIZE * fit) * 0.5
+	frame.scale = Vector2.ONE * fit
+	frame.position = (size - FRAME_SIZE * fit) * 0.5

@@ -16,19 +16,17 @@ var play_festival_preview := true
 
 func _ready() -> void:
 	coin.stream = DeskAudio.clink()
+	stage.coin_placed.connect(_clink)
 	if play_festival_preview:
 		festival.play(8.0)
 	var shot := create_tween().set_parallel()
-	var contact_time := HANDLE_TIME * DeskStage.PLACEMENT_POSE / DeskStage.POSE_COUNT
-	for index in range(PICKUP_TIMES.size()):
-		var time := PICKUP_TIMES[index]
+	for time in PICKUP_TIMES:
 		shot.tween_callback(stage.reach_for_coin.bind(HANDLE_TIME)).set_delay(time)
-		shot.tween_callback(_clink.bind(index)).set_delay(time + contact_time)
 	shot.tween_callback(_finish).set_delay(6.0)
 
 
-func _clink(index: int) -> void:
-	coin.pitch_scale = 0.96 + index * 0.035
+func _clink() -> void:
+	coin.pitch_scale = 0.96 + (stage.coins.stacked - 1) * 0.035
 	coin.play()
 
 

@@ -2,21 +2,11 @@ shader_type canvas_item;
 
 #include "res://cinematics/intro/shots/treehouse_grade.gdshaderinc"
 
-uniform sampler2D pose_plate : source_color, filter_linear, repeat_disable;
-uniform sampler2D pose_mask : filter_linear, repeat_disable;
 uniform sampler2D open_door_plate : source_color, filter_linear, repeat_disable;
 uniform sampler2D storm_sky : source_color, filter_linear, repeat_disable;
-uniform vec4 pose_bounds;
-uniform vec4 hood_bounds;
-uniform vec3 source_green;
-uniform vec2 source_foot;
-uniform vec2 screen_foot;
-uniform float pose_scale = 1.0;
-uniform bool use_cutout = false;
 uniform bool door_open = false;
 
 const vec2 PLATE_SIZE = vec2(1672.0, 941.0);
-const vec3 PLAYER_HOOD = vec3(71.0, 112.0, 67.0) / 255.0;
 const vec3 LUMA = vec3(0.2126, 0.7152, 0.0722);
 
 float box_mask(vec2 pixel, vec4 bounds, float feather) {
@@ -48,37 +38,11 @@ vec3 opened_door(vec3 room, vec2 pixel) {
 	return mix(room, leaf, leaf_shape);
 }
 
-vec3 match_hood(vec3 art, vec2 pixel) {
-	float hood = box_mask(pixel, hood_bounds, 3.0);
-	float tone = dot(art, LUMA);
-	float source_tone = dot(source_green, LUMA);
-	vec3 chroma = art - vec3(tone);
-	vec3 source_chroma = source_green - vec3(source_tone);
-	float fabric = 1.0 - smoothstep(0.095, 0.16, length(chroma - source_chroma));
-	fabric *= smoothstep(0.08, 0.22, tone);
-	fabric *= 1.0 - smoothstep(source_tone + 0.10, source_tone + 0.20, tone);
-	vec3 matched = PLAYER_HOOD * (tone / max(source_tone, 0.01));
-	return mix(art, matched, fabric * hood);
-}
-
 void fragment() {
 	vec2 pixel = UV * PLATE_SIZE;
 	vec3 art = COLOR.rgb;
 	if (door_open) {
 		art = opened_door(art, pixel);
-	}
-	vec2 pose_pixel = (pixel - screen_foot) / pose_scale + source_foot;
-	float pose_alpha = box_mask(pose_pixel, pose_bounds, 12.0);
-	if (pose_alpha > 0.0) {
-		vec2 pose_uv = pose_pixel / PLATE_SIZE;
-		vec3 pose = texture(pose_plate, pose_uv).rgb;
-		if (use_cutout) {
-			vec2 mask_uv = (pose_pixel - pose_bounds.xy) / (pose_bounds.zw - pose_bounds.xy);
-			pose_alpha = texture(pose_mask, mask_uv).a;
-			// Exclude a sliver of blue sky beside the cape in the source threshold art.
-			pose_alpha *= 1.0 - smoothstep(0.13, 0.24, pose.b - pose.r);
-		}
-		art = mix(art, match_hood(pose, pose_pixel), pose_alpha);
 	}
 	COLOR.rgb = grade_treehouse(art);
 }
