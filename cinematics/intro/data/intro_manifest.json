@@ -51,7 +51,7 @@
       "notes": "Six seconds. The desk stage uses one fixed room painting. Four pickups cut between reach, place and rest cels. Clinks cue on placement.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/continuity/treehouse-room.png",
-        "res://assets/staging/cinematics/intro/continuity/seated-poses.png",
+        "res://assets/staging/cinematics/intro/continuity/seated-poses-redraw.png",
         "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3"
       ],
       "assets": [
@@ -178,7 +178,7 @@
       "notes": "Three and a half seconds. The room and the finished stack carry through from Shot 1. A glance, sigh and return use isolated Player cels.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/continuity/treehouse-room.png",
-        "res://assets/staging/cinematics/intro/continuity/seated-poses.png",
+        "res://assets/staging/cinematics/intro/continuity/seated-poses-redraw.png",
         "res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3"
       ],
       "assets": [
@@ -337,7 +337,7 @@
       "notes": "Four seconds. The same seven coins scatter from the stack as festival ambience cuts. A full seated startle gives way to the window look shared by Shot 5.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/continuity/treehouse-room.png",
-        "res://assets/staging/cinematics/intro/continuity/seated-poses.png"
+        "res://assets/staging/cinematics/intro/continuity/seated-poses-redraw.png"
       ],
       "assets": [
         {
@@ -410,8 +410,8 @@
       "notes": "Eleven seconds. The seated handoff, rise and doorway steps use the same room and coins. Character-only cels keep the walls and floor fixed. The doorway opens to the sky used in Shot 7.",
       "runtime_assets": [
         "res://assets/staging/cinematics/intro/continuity/treehouse-room.png",
-        "res://assets/staging/cinematics/intro/continuity/seated-poses.png",
-        "res://assets/staging/cinematics/intro/continuity/standing-poses.png",
+        "res://assets/staging/cinematics/intro/continuity/seated-poses-redraw.png",
+        "res://assets/staging/cinematics/intro/continuity/standing-poses-redraw.png",
         "res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png",
         "res://assets/staging/cinematics/intro/shot-05/05-11-left-knob.png",
         "res://assets/staging/cinematics/intro/shot-05/door-creak.wav",

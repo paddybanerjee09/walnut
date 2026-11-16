@@ -16,7 +16,7 @@
       "creator": "Codex, hand-traced and painted from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "Preserve reference provenance.",
-      "usage": "Six isolated seated Player cels for desk play, including the drawn coin-placement pose."
+      "usage": "Previous seated Player atlas, retained as drawing reference for the replacement cels."
     },
     {
       "path": "assets/staging/cinematics/intro/continuity/standing-poses.png",
@@ -25,7 +25,25 @@
       "creator": "Codex, hand-traced and painted from Walnut staging art",
       "license": "Original Walnut project placeholder",
       "attribution": "Preserve reference provenance.",
-      "usage": "Character-only cels for rising, walking, looking out the window and stepping through the doorway."
+      "usage": "Previous standing Player atlas, retained as drawing reference for the replacement cels."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/seated-poses-redraw.png",
+      "original_url": null,
+      "reference": "PlayerRefImage.png and assets/staging/cinematics/intro/continuity/seated-poses.png",
+      "creator": "Codex",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Six registered, transparent Player cels for Shots 1, 2, 4 and the opening of Shot 5."
+    },
+    {
+      "path": "assets/staging/cinematics/intro/continuity/standing-poses-redraw.png",
+      "original_url": null,
+      "reference": "PlayerRefImage.png and assets/staging/cinematics/intro/continuity/standing-poses.png",
+      "creator": "Codex",
+      "license": "Original Walnut project placeholder",
+      "attribution": "Preserve reference provenance.",
+      "usage": "Eight registered, transparent Player cels for the rise, walk, window reaction and doorway steps in Shot 5."
     },
     {
       "path": "assets/staging/cinematics/intro/continuity/packing-stow.png",

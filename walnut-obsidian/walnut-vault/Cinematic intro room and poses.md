@@ -9,3 +9,5 @@ Shot 11 holds the illustrated packing pose, cuts to the booklet lowered inside t
 The derivatives live in `assets/staging/cinematics/intro/continuity/`. The asset manifest records the drawing references and the intro manifest lists the active resources by shot.
 
 Desktop renders confirmed pixel-identical samples of the upper wall and lower-left floor throughout the interior pose changes. The full Play sequence passed through both dialogue scenes and returned to gameplay. Mobile and browser exports were outside this check.
+
+[[Cinematic intro Player redraw]] records the replacement character cels for Shots 1–5.

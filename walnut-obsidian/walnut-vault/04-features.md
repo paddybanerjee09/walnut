@@ -24,3 +24,4 @@
 - [[Cinematic introduction continuity revision]] records the revised treehouse staging, Player design, Owl encounter, and Play loading behavior.
 - [[Cinematic introduction animation frames]] records the drawn coin, packing, reaction, doorway, and Owl poses used during playback.
 - [[Cinematic intro room and poses]] records the shared treehouse background, held poses, and dialogue portraits.
+- [[Cinematic intro Player redraw]] records the character cels and continuity across Shots 1–5.

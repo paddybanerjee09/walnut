@@ -1,7 +1,7 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://cinematics/intro/shots/shot_05.gd" id="1_shot"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/standing-poses.png" id="2_poses"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/standing-poses-redraw.png" id="2_poses"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-01-frozen-festival-v2.png" id="3_village"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/wood-step.wav" id="5_step"]
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/door-creak.wav" id="6_door"]

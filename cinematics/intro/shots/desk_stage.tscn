@@ -4,7 +4,7 @@
 [ext_resource type="Shader" path="res://cinematics/intro/shots/shot_05_room.gdshader" id="2_grade"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/treehouse-room.png" id="3_room"]
 [ext_resource type="Script" path="res://cinematics/intro/shots/desk_coins.gd" id="4_coins"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/seated-poses.png" id="5_player"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/continuity/seated-poses-redraw.png" id="5_player"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_room"]
 resource_local_to_scene = true
