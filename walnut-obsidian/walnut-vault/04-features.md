@@ -11,6 +11,7 @@
 
 - [[Player character placeholder]] records the staged eight-direction idle and walk atlas, camera, and Godot animation resource.
 - [[Treehouse player movement]] records the playable character, WASD and touch controls, collisions, and wooden footsteps after the intro.
+- [[South-facing player sprites]] records the proportion and fabric revision for the south idle and walk loops.
 
 ## Treehouse
 
