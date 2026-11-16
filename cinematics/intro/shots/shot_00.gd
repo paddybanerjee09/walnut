@@ -12,11 +12,14 @@ const PUSH_DURATION := 1.8
 const END_ZOOM := 3.2
 const OFFSCREEN_MARGIN := 16.0
 
+var title_music_position := -1.0
+
 @onready var frame: Control = $Frame
 @onready var background: TextureRect = $Frame/TitleScreen/Background
 @onready var menu: VBoxContainer = $Frame/TitleScreen/Menu
 @onready var wordmark: TextureRect = $Frame/TitleScreen/Menu/Wordmark
 @onready var play_button: Button = $Frame/TitleScreen/Menu/PlayButton
+@onready var music: AudioStreamPlayer = $Frame/TitleScreen/Music
 
 
 func _ready() -> void:
@@ -24,6 +27,11 @@ func _ready() -> void:
 	_fit_frame()
 	play_button.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	play_button.focus_mode = Control.FOCUS_NONE
+	if title_music_position >= 0.0:
+		music.play(title_music_position)
+		var fade := create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+		fade.tween_property(music, "volume_linear", 0.0, TITLE_HOLD + SLIDE_DURATION + PUSH_DURATION)
+		fade.tween_callback(music.stop)
 
 	# Let the title's container finish its normal layout before moving its children.
 	await get_tree().process_frame

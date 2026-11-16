@@ -5,7 +5,12 @@
       "title": "The Beginning",
       "implementation_status": "implemented",
       "scene": "res://cinematics/intro/shots/shot_00.tscn",
-      "notes": "Play loads the opening shot immediately, then queues the remaining shot scenes and gameplay in the background during playback. The opening is silent. Save integration remains pending.",
+      "notes": "Play loads the opening shot immediately and resumes the title track at its current position. The track fades out over the three-second doorway transition. The remaining shot scenes and gameplay load in the background during playback. Save integration remains pending.",
+      "runtime_assets": [
+        "res://assets/title-screen/valley.png",
+        "res://assets/title-screen/walnut-wordmark-medieval.png",
+        "res://assets/title-screen/titlescreen_music.ogg"
+      ],
       "assets": [
         {
           "subshot": null,

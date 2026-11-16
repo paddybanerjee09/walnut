@@ -18,6 +18,8 @@ const OWL_GAZE_INDEX := 8
 const TREEHOUSE := "res://scenes/treehouse.tscn"
 const TITLE := "res://scenes/titlescreen.tscn"
 
+var title_music_position := -1.0
+
 @onready var festival: AudioStreamPlayer = $Festival
 @onready var ominous: AudioStreamPlayer = $Ominous
 
@@ -33,6 +35,8 @@ func _play_shot(index: int, scene: PackedScene) -> void:
 	var next_path := SHOTS[next_index] if next_index < SHOTS.size() else TREEHOUSE
 	var requested := ResourceLoader.load_threaded_request(next_path, "PackedScene")
 	var shot := scene.instantiate() as Control
+	if index == -1:
+		shot.title_music_position = title_music_position
 	if index == 0:
 		festival.stream = (shot.get_node(^"Festival") as AudioStreamPlayer).stream
 		festival.play(8.0)

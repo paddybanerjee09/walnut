@@ -8,7 +8,9 @@ See [[Cinematic introduction continuity revision]] for staging and [[Cinematic i
 
 Run the project with F5 and click Play to start Shot 0. For standalone preview, open `res://cinematics/intro/shots/shot_00.tscn` and press F6. The scene uses the existing title layout and valley texture. The wordmark and Play slide in opposite directions from 0.2 to 1.2 seconds while the background holds. Both controls clear the frame before the valley pushes to the doorway. At 3 seconds the intro cuts to the approved Shot 1. In a standalone preview Shot 0 holds its final framing.
 
-Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Shot 0 is silent. Persistent save completion and existing-save bypass remain pending.
+Play resumes the title music at its current playback position and fades it out over the three-second transition. The standalone Shot 0 preview is silent.
+
+Validated the live Play button and doorway framing in Godot 4.7 on desktop with Godot AI MCP. A fixed-step check verified the opening layout, slide order, camera target, and single completion signal at 1280 × 720, 960 × 720, 1560 × 720, and 390 × 844. Native phone and browser exports have yet to be tested. Persistent save completion and existing-save bypass remain pending.
 
 ## Shot 1
 
