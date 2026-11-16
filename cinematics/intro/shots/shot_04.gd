@@ -11,6 +11,7 @@ const DeskStage = preload("res://cinematics/intro/shots/desk_stage.gd")
 
 
 func _ready() -> void:
+	stage.show_pose(DeskStage.FOCUS)
 	stage.coins.hold_stack(4)
 	coin.stream = DeskAudio.clink()
 	curse.stream = DeskAudio.curse()
@@ -19,12 +20,12 @@ func _ready() -> void:
 	shot.tween_callback(_tap.bind(0.89)).set_delay(0.24)
 	shot.tween_callback(_tap.bind(1.05)).set_delay(0.37)
 	shot.tween_callback(_tap.bind(0.94)).set_delay(0.55)
-	shot.tween_callback(stage.show_head.bind(&"worried", true, -4.0)).set_delay(1.3)
+	shot.tween_callback(stage.show_pose.bind(DeskStage.SIGH)).set_delay(1.3)
 	shot.tween_callback(finished.emit).set_delay(4.0)
 
 
 func _collapse() -> void:
-	stage.show_head(&"shocked", false, 7.0)
+	stage.show_pose(DeskStage.STARTLE)
 	stage.coins.scatter(0.65)
 	curse.play()
 

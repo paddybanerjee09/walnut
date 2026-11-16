@@ -6,18 +6,14 @@ uniform sampler2D pose_plate : source_color, filter_linear, repeat_disable;
 uniform sampler2D pose_mask : filter_linear, repeat_disable;
 uniform sampler2D open_door_plate : source_color, filter_linear, repeat_disable;
 uniform sampler2D storm_sky : source_color, filter_linear, repeat_disable;
-uniform sampler2D player_head : source_color, filter_linear, repeat_disable;
 uniform vec4 pose_bounds;
 uniform vec4 hood_bounds;
-uniform vec4 head_bounds;
-uniform vec4 old_head_bounds;
 uniform vec3 source_green;
 uniform vec2 source_foot;
 uniform vec2 screen_foot;
 uniform float pose_scale = 1.0;
 uniform bool use_cutout = false;
 uniform bool door_open = false;
-uniform bool head_flipped = false;
 
 const vec2 PLATE_SIZE = vec2(1672.0, 941.0);
 const vec3 PLAYER_HOOD = vec3(71.0, 112.0, 67.0) / 255.0;
@@ -82,16 +78,7 @@ void fragment() {
 			// Exclude a sliver of blue sky beside the cape in the source threshold art.
 			pose_alpha *= 1.0 - smoothstep(0.13, 0.24, pose.b - pose.r);
 		}
-		pose_alpha *= 1.0 - box_mask(pixel, old_head_bounds, 2.0);
 		art = mix(art, match_hood(pose, pose_pixel), pose_alpha);
-	}
-	if (box_mask(pixel, head_bounds, 1.0) > 0.0) {
-		vec2 head_uv = (pixel - head_bounds.xy) / (head_bounds.zw - head_bounds.xy);
-		if (head_flipped) {
-			head_uv.x = 1.0 - head_uv.x;
-		}
-		vec4 head = texture(player_head, head_uv);
-		art = mix(art, head.rgb, head.a);
 	}
 	COLOR.rgb = grade_treehouse(art);
 }

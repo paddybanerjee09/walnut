@@ -6,7 +6,12 @@ const LOOSE := [Vector2(994, 490), Vector2(1023, 479), Vector2(1046, 495),
 const SCATTERED := [Vector2(990, 493), Vector2(1023, 481), Vector2(1039, 494),
 	Vector2(1076, 492), Vector2(1116, 483), Vector2(1149, 466), Vector2(1153, 494)]
 const STACK := Vector2(1087, 491)
-const RIM := Color("633211")
+# Register the loose, lifted, carried and placed coins against the drawn hands.
+const CARRY_OFFSETS: Array[Vector2] = [
+	Vector2.ZERO, Vector2.ZERO, Vector2.ZERO, Vector2(6, -23),
+	Vector2(0, -27), Vector2(0, -11), Vector2.ZERO,
+]
+const RIM := Color("382516")
 const FACE := Color("f6c64a")
 const EDGE := Color("b87317")
 const SHINE := Color("ffdf81")
@@ -18,12 +23,22 @@ var scatter_started := false
 var scatter_progress := 0.0
 
 
-func stack_next(duration: float) -> void:
+func show_pickup_pose(pose: int) -> void:
+	if pose < 2:
+		return
 	carried = stacked
-	_carry(0.0)
-	var movement := create_tween()
-	movement.tween_method(_carry, 0.0, 1.0, duration)
-	await movement.finished
+	var destination := STACK - Vector2(0, stacked * 3.5)
+	match pose:
+		2, 3:
+			carry_position = LOOSE[carried] + CARRY_OFFSETS[pose]
+		4:
+			carry_position = (LOOSE[carried] + destination) * 0.5 + CARRY_OFFSETS[pose]
+		5, 6:
+			carry_position = destination + CARRY_OFFSETS[pose]
+	queue_redraw()
+
+
+func finish_pickup() -> void:
 	stacked += 1
 	carried = -1
 	queue_redraw()
@@ -42,13 +57,6 @@ func scatter(duration: float) -> void:
 func hold_scattered() -> void:
 	scatter_started = true
 	_scatter(1.0)
-
-
-func _carry(progress: float) -> void:
-	var destination := STACK - Vector2(0, stacked * 3.5)
-	carry_position = LOOSE[carried].lerp(destination, smoothstep(0.0, 1.0, progress))
-	carry_position.y -= sin(progress * PI) * 22.0
-	queue_redraw()
 
 
 func _scatter(progress: float) -> void:

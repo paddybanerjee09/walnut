@@ -4,14 +4,14 @@
 [ext_resource type="Shader" path="res://cinematics/intro/shots/desk_stage.gdshader" id="2_grade"]
 [ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-02/02-01-pause-v7.png" id="3_room"]
 [ext_resource type="Script" path="res://cinematics/intro/shots/desk_coins.gd" id="4_coins"]
-[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/shot-05/05-02-room.png" id="5_empty"]
+[ext_resource type="Texture2D" path="res://assets/staging/cinematics/intro/animation/desk-arm-plate.png" id="5_arm"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_room"]
 resource_local_to_scene = true
 shader = ExtResource("2_grade")
 shader_parameter/wood_shift = Vector3(-13, -10, -28)
 shader_parameter/sage_shift = Vector3(-22, -8, -2)
-shader_parameter/empty_room = ExtResource("5_empty")
+shader_parameter/arm_plate = ExtResource("5_arm")
 
 [node name="DeskStage" type="Control"]
 anchor_right = 1.0
@@ -40,10 +40,14 @@ texture = ExtResource("3_room")
 expand_mode = 1
 stretch_mode = 6
 
+[node name="CoinPose" type="Sprite2D" parent="Frame"]
+visible = false
+position = Vector2(975, 394)
+centered = false
+region_enabled = true
+region_filter_clip_enabled = true
+scale = Vector2(0.5, 0.5)
+
 [node name="Coins" type="Control" parent="Frame"]
 mouse_filter = 2
 script = ExtResource("4_coins")
-
-[node name="Head" type="TextureRect" parent="Frame"]
-mouse_filter = 2
-expand_mode = 1

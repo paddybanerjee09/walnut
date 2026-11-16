@@ -19,10 +19,11 @@ func _ready() -> void:
 	if play_festival_preview:
 		festival.play(8.0)
 	var shot := create_tween().set_parallel()
+	var contact_time := HANDLE_TIME * DeskStage.PLACEMENT_POSE / DeskStage.POSE_COUNT
 	for index in range(PICKUP_TIMES.size()):
 		var time := PICKUP_TIMES[index]
 		shot.tween_callback(stage.reach_for_coin.bind(HANDLE_TIME)).set_delay(time)
-		shot.tween_callback(_clink.bind(index)).set_delay(time + HANDLE_TIME)
+		shot.tween_callback(_clink.bind(index)).set_delay(time + contact_time)
 	shot.tween_callback(_finish).set_delay(6.0)
 
 
