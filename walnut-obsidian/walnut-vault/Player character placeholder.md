@@ -8,4 +8,4 @@ Rows from top to bottom are S, SW, W, NW, N, NE, E, and SE. Columns 1–4 are id
 
 The adjacent `main-character-frames.tres` can be loaded into an `AnimatedSprite2D`. It contains the loops `idle_<direction>` at 4 FPS and `walk_<direction>` at 10 FPS, with lowercase compass abbreviations.
 
-The atlas is a placeholder for animation review. Movement, collision, camera behavior, and animation transitions will be exercised when a player scene consumes the resource. The generation prompts and source plate identifiers are in `asset-manifest.json`.
+The placeholder atlas is now used by the playable treehouse character. See [[Treehouse player movement]] for controls and animation behavior. The generation prompts and source plate identifiers are in `asset-manifest.json`.

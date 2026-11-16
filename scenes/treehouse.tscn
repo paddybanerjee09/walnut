@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/desk.png" id="3_desk"]
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/chair.png" id="4_chair"]
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/front-wall.png" id="5_front_wall"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="6_player"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_horizontal_wall"]
 size = Vector2(1108, 24)
@@ -93,6 +94,9 @@ offset = Vector2(-887, -798)
 [node name="Footprint" type="CollisionShape2D" parent="Desk"]
 position = Vector2(0, -25)
 shape = SubResource("RectangleShape2D_desk")
+
+[node name="Player" parent="." instance=ExtResource("6_player")]
+position = Vector2(790, 410)
 
 [node name="FrontWall" type="Sprite2D" parent="."]
 modulate = Color(1, 1, 1, 0.48)
