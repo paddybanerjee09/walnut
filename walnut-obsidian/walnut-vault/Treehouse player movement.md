@@ -2,7 +2,7 @@
 
 The final shot of the [[Cinematic introduction]] loads the playable [[Treehouse interior]]. Play from the title screen to see the handoff, or run `res://scenes/treehouse.tscn` directly with F6.
 
-The player starts facing south on the open floor. WASD moves in eight directions, and touchscreens show a thumbstick in the lower left. The Input Map and thumbstick both feed the same movement logic. Cardinal and diagonal movement travel at 160 pixels per second on open floor.
+The player starts facing south on the open floor. WASD moves in eight directions, and touchscreens show a thumbstick in the lower left. The Input Map and thumbstick both feed the same movement logic. Cardinal and diagonal movement travel at 320 pixels per second on open floor.
 
 The reusable scene at `res://scenes/player/player.tscn` uses the existing [[Player character placeholder]] loops. The idle loop faces the most recent input direction. The character's feet define its collision footprint and its sorting position relative to furniture.
 

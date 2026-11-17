@@ -5,7 +5,7 @@ const DIRECTION_ANGLE := TAU / 8.0
 const DIRECTIONS := ["e", "se", "s", "sw", "w", "nw", "n", "ne"]
 const FOOTSTEP_FRAMES := [1, 5]
 
-@export var walk_speed: float = 160.0
+@export var walk_speed: float = 320.0
 
 @onready var sprite: AnimatedSprite2D = $Sprite
 @onready var footsteps: AudioStreamPlayer2D = $Footsteps
