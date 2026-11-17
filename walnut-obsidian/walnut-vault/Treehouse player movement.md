@@ -6,4 +6,6 @@ The player starts facing south on the open floor. WASD moves in eight directions
 
 The reusable scene at `res://scenes/player/player.tscn` uses the existing [[Player character placeholder]] loops. The idle loop faces the most recent input direction. The character's feet define its collision footprint and its sorting position relative to furniture.
 
+The playable sprite uses its full frame size, twice its original width and height, with a 24-pixel collision radius centered at its feet.
+
 The existing CC0 wooden step from Shot 5 plays twice per walk cycle with subtle pitch variation. Turning while walking preserves the walk cycle, and coming to a stop or pushing into an obstacle stops new steps from playing. Provenance is recorded in `asset-manifest.json`.
