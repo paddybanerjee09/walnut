@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-index.md",
+                "file": "Cinematic introduction handoff.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-index"
+              "title": "Cinematic introduction handoff"
             }
           }
         ]
@@ -190,15 +190,22 @@
   },
   "active": "036d9ed239853405",
   "lastOpenFiles": [
-    "08-art-bible.md",
     "07-handoffs.md",
-    "04-features.md",
+    "08-art-bible.md",
+    "Cinematic introduction animation frames.md",
+    "Cinematic introduction continuity revision.md",
+    "Treehouse player movement.md",
+    "Treehouse interior.md",
+    "03-levels.md",
+    "02-architecture.md",
     "01-game-design.md",
     "00-index.md",
+    "04-features.md.tmp.165863.3b53fbaba2b3",
+    "Title screen ambience.md",
+    "Title screen ambience.md.tmp.165863.2bf1ff6e4033",
+    "04-features.md",
     "Untitled",
     "06-bugs.md",
-    "05-decisions.md",
-    "02-architecture.md",
-    "03-levels.md"
+    "05-decisions.md"
   ]
 }

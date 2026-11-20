@@ -4,7 +4,7 @@
 [ext_resource type="Shader" uid="uid://3laahcyerfi3" path="res://scenes/titlescreen_valley.gdshader" id="2_rpvs4"]
 [ext_resource type="Texture2D" uid="uid://c0kybxtnk8bwg" path="res://assets/title-screen/walnut-wordmark-medieval.png" id="2_wordmark"]
 [ext_resource type="Script" uid="uid://cx20x4nti0db0" path="res://scenes/titlescreen_ambience.gd" id="4_84han"]
-[ext_resource type="AudioStream" uid="uid://bpkdg07qgo17d" path="res://assets/title-screen/titlescreen_music.ogg" id="3_music"]
+[ext_resource type="AudioStream" uid="uid://bu8ixcjke24ug" path="res://assets/title-screen/WalnutProjectSongProto1.mp3" id="4_t7v6v"]
 [ext_resource type="Script" uid="uid://b7xer4w2mjehh" path="res://scenes/titlescreen.gd" id="4_title"]
 [ext_resource type="Shader" uid="uid://demao5fh4fr8i" path="res://scenes/titlescreen_wordmark.gdshader" id="5_6ejck"]
 
@@ -148,7 +148,7 @@ theme_override_styles/focus = SubResource("StyleBoxFlat_focus")
 text = "Play"
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1926120964]
-stream = ExtResource("3_music")
+stream = ExtResource("4_t7v6v")
 autoplay = true
 
 [connection signal="pressed" from="Menu/PlayButton" to="." method="_on_play_pressed"]
