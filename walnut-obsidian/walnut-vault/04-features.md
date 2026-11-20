@@ -5,7 +5,8 @@
 - Status: Play starts the opening shot of the [[Cinematic introduction]].
 - Startup scene: `res://scenes/titlescreen.tscn`. The title layout targets the project's 1280 × 720 viewport.
 - Art: The valley follows the supplied treehouse reference, with the original lettering omitted. The title scene frames the top 1536 × 864 pixels of the original valley image for 16:9. The separate medieval wordmark uses pointed gold lettering with a deep pine teal outline. See [[08-art-bible]] and `asset-manifest.json` for palette and provenance.
-- The supplied Ogg track loops on the title screen. Play carries it into the opening shot and fades it out over the three-second transition.
+- [[Title screen ambience]] records the canopy sway, cloud drift, river glints, doorway glow, magic motes, falling leaves, and wordmark gleam.
+- The prototype track `WalnutProjectSongProto1.mp3` replaces the earlier looping Ogg track. The title's Music player loops it through `parameters/looping`. Play carries it into the opening shot and fades it out over the three-second transition.
 
 ## Player character
 

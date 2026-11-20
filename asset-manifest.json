@@ -925,6 +925,15 @@
       "usage": "Title screen music"
     },
     {
+      "path": "assets/title-screen/WalnutProjectSongProto1.mp3",
+      "original_url": null,
+      "source": "WalnutProjectSongProto1.mp3 (user-supplied prototype track)",
+      "creator": "Not provided",
+      "license": "Not provided; supplied by the user for this title screen",
+      "attribution": "Not provided",
+      "usage": "Title screen music, replacing titlescreen_music.ogg; carried into the Shot 0 fade"
+    },
+    {
       "path": "assets/staging/player/main-character-spritesheet.png",
       "original_url": null,
       "reference": "Approved Codex hooded adventurer concept, based on the right-hand figure of the user-supplied player character sketch",
