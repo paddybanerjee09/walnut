@@ -150,5 +150,6 @@ text = "Play"
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1926120964]
 stream = ExtResource("4_t7v6v")
 autoplay = true
+parameters/looping = true
 
 [connection signal="pressed" from="Menu/PlayButton" to="." method="_on_play_pressed"]
