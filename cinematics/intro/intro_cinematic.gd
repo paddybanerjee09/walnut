@@ -17,8 +17,18 @@ const SKY_INDEX := 5
 const OWL_GAZE_INDEX := 8
 const TREEHOUSE := "res://scenes/treehouse.tscn"
 const TITLE := "res://scenes/titlescreen.tscn"
+# Cuts between places that don't connect on screen dip through black. Keys are
+# the index of the incoming entry in SHOTS (SHOTS.size() is the treehouse).
+# Shots that already end on black set fade_out to 0.0 and only fade back up.
+const BLACK_DIPS := {
+	0: {"fade_out": 0.5, "fade_in": 0.7},  # Valley doorway -> Player at the desk.
+	5: {"fade_out": 0.0, "fade_in": 0.8},  # Shot 5's rear door -> overcast sky.
+	6: {"fade_out": 0.5, "fade_in": 0.7},  # Player's worried face -> village entrance.
+	10: {"fade_out": 0.0, "fade_in": 0.9},  # Shot 11's closing black -> playable treehouse.
+}
 
 var title_music_position := -1.0
+var title_prompt_alpha := 1.0
 
 @onready var festival: AudioStreamPlayer = $Festival
 @onready var ominous: AudioStreamPlayer = $Ominous
@@ -37,6 +47,7 @@ func _play_shot(index: int, scene: PackedScene) -> void:
 	var shot := scene.instantiate() as Control
 	if index == -1:
 		shot.title_music_position = title_music_position
+		shot.title_prompt_alpha = title_prompt_alpha
 	if index == 0:
 		festival.stream = (shot.get_node(^"Festival") as AudioStreamPlayer).stream
 		festival.play(8.0)
@@ -70,13 +81,23 @@ func _advance(index: int, previous: Control, path: String, requested: Error) -> 
 			scene = ResourceLoader.load_threaded_get(path) as PackedScene
 	if scene == null:
 		push_error("Unable to load the next intro scene: %s" % path)
+		SceneFader.fade_from_black(0.0)
 		get_tree().change_scene_to_file(TITLE)
 		return
+	var dip: Dictionary = BLACK_DIPS.get(index, {})
+	if not dip.is_empty():
+		if dip.fade_out > 0.0:
+			await SceneFader.fade_to_black(dip.fade_out)
+		else:
+			SceneFader.cover()
 	if index == SHOTS.size():
 		var result := get_tree().change_scene_to_packed(scene)
 		if result != OK:
 			push_error("Unable to enter the treehouse after the intro: %s" % error_string(result))
+		SceneFader.fade_from_black(dip.get("fade_in", 0.0))
 		return
 	previous.hide()
 	previous.queue_free()
 	_play_shot(index, scene)
+	if not dip.is_empty():
+		SceneFader.fade_from_black(dip.fade_in)

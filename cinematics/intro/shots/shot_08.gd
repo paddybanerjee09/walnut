@@ -25,7 +25,7 @@ func _ready() -> void:
 	stage.scale = Vector2.ONE * 1.10
 	stage.position = Vector2(-20, -34)
 	var shot := create_tween()
-	shot.tween_property(stage, "position", Vector2(-102, -38), 3.0)
+	shot.tween_property(stage, "position", Vector2(-102, -38), 3.0).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	shot.tween_callback(_cut_behind_player)
 	shot.tween_interval(0.45)
 	shot.tween_callback(hoot.play)

@@ -48,6 +48,9 @@ func cover() -> void:
 ## Holds the last drawn frame on top and dissolves it into whatever the caller
 ## draws next. Call it immediately before making the change.
 func crossfade(duration: float = 0.5) -> void:
+	# Headless runs have no drawn frame to hold.
+	if DisplayServer.get_name() == "headless":
+		return
 	var frame := get_viewport().get_texture().get_image()
 	if frame == null or frame.is_empty():
 		return
