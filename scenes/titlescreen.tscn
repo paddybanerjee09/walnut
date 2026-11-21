@@ -30,64 +30,6 @@ shader_parameter/gleam_period = 5.5
 shader_parameter/gleam_duration = 1.1
 shader_parameter/gleam_color = Color(1, 0.973, 0.827, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_play"]
-bg_color = Color(0.084, 0.318, 0.329, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.918, 0.804, 0.529, 1)
-corner_radius_top_left = 28
-corner_radius_top_right = 28
-corner_radius_bottom_right = 28
-corner_radius_bottom_left = 28
-shadow_color = Color(0.051, 0.188, 0.204, 0.6)
-shadow_size = 4
-shadow_offset = Vector2(0, 4)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pressed"]
-bg_color = Color(0.051, 0.188, 0.204, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.918, 0.804, 0.529, 1)
-corner_radius_top_left = 28
-corner_radius_top_right = 28
-corner_radius_bottom_right = 28
-corner_radius_bottom_left = 28
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
-bg_color = Color(0.125, 0.388, 0.361, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.984, 0.929, 0.659, 1)
-corner_radius_top_left = 28
-corner_radius_top_right = 28
-corner_radius_bottom_right = 28
-corner_radius_bottom_left = 28
-shadow_color = Color(0.051, 0.188, 0.204, 0.6)
-shadow_size = 4
-shadow_offset = Vector2(0, 4)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_focus"]
-draw_center = false
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.984, 0.929, 0.659, 1)
-corner_radius_top_left = 33
-corner_radius_top_right = 33
-corner_radius_bottom_right = 33
-corner_radius_bottom_left = 33
-expand_margin_left = 4.0
-expand_margin_top = 4.0
-expand_margin_right = 4.0
-expand_margin_bottom = 4.0
-
 [node name="TitleScreen" type="Control" unique_id=347313997]
 physics_interpolation_mode = 2
 layout_mode = 3
@@ -132,25 +74,20 @@ texture = ExtResource("2_wordmark")
 expand_mode = 1
 stretch_mode = 5
 
-[node name="PlayButton" type="Button" parent="Menu" unique_id=1412735412]
-custom_minimum_size = Vector2(164, 56)
+[node name="StartPrompt" type="Label" parent="Menu" unique_id=1412735412]
 layout_mode = 2
 size_flags_horizontal = 4
-mouse_default_cursor_shape = 2
+mouse_filter = 2
 theme_override_colors/font_color = Color(0.984, 0.929, 0.659, 1)
-theme_override_colors/font_focus_color = Color(1, 0.97, 0.83, 1)
-theme_override_colors/font_pressed_color = Color(0.984, 0.929, 0.659, 1)
-theme_override_colors/font_hover_color = Color(1, 0.97, 0.83, 1)
-theme_override_font_sizes/font_size = 24
-theme_override_styles/normal = SubResource("StyleBoxFlat_play")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_pressed")
-theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
-theme_override_styles/focus = SubResource("StyleBoxFlat_focus")
-text = "Play"
+theme_override_colors/font_outline_color = Color(0.051, 0.188, 0.204, 1)
+theme_override_colors/font_shadow_color = Color(0.051, 0.188, 0.204, 0.6)
+theme_override_constants/outline_size = 8
+theme_override_constants/shadow_offset_y = 3
+theme_override_font_sizes/font_size = 26
+text = "Press anywhere to start your adventure"
+horizontal_alignment = 1
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=1926120964]
 stream = ExtResource("4_t7v6v")
 autoplay = true
 parameters/looping = true
-
-[connection signal="pressed" from="Menu/PlayButton" to="." method="_on_play_pressed"]
