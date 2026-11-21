@@ -14,6 +14,7 @@ shader_parameter/wood_shift = Vector3(-13, -16, -38)
 shader_parameter/sage_shift = Vector3(-22, -8, -2)
 
 [node name="Shot05" type="Control"]
+physics_interpolation_mode = 2
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2
