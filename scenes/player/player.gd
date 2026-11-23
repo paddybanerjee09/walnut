@@ -6,6 +6,9 @@ const DIRECTIONS := ["e", "se", "s", "sw", "w", "nw", "n", "ne"]
 const FOOTSTEP_FRAMES := [1, 5]
 
 @export var walk_speed: float = 160.0
+## Pixels per second squared. Full speed arrives in about a tenth of a second.
+@export var acceleration: float = 1800.0
+@export var deceleration: float = 2400.0
 
 @onready var sprite: AnimatedSprite2D = $Sprite
 @onready var footsteps: AudioStreamPlayer2D = $Footsteps
@@ -20,15 +23,18 @@ func _ready() -> void:
 	sprite.frame_changed.connect(_on_frame_changed)
 
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	var direction := Input.get_vector(&"move_left", &"move_right", &"move_up", &"move_down")
 	if direction.is_zero_approx():
 		direction = touch_stick.direction
 
-	velocity = Vector2.ZERO
+	var target := Vector2.ZERO
 	if not direction.is_zero_approx():
 		facing = posmod(roundi(direction.angle() / DIRECTION_ANGLE), DIRECTIONS.size())
-		velocity = Vector2.RIGHT.rotated(facing * DIRECTION_ANGLE) * walk_speed
+		target = Vector2.RIGHT.rotated(facing * DIRECTION_ANGLE) * walk_speed
+	# Ease into and out of a walk so starts and stops don't snap.
+	var rate := acceleration if not target.is_zero_approx() else deceleration
+	velocity = velocity.move_toward(target, rate * delta)
 	move_and_slide()
 
 	var was_walking := walking

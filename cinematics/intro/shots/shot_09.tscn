@@ -28,6 +28,7 @@ region = Rect2(384, 0, 384, 384)
 filter_clip = true
 
 [node name="Shot09" type="Control"]
+physics_interpolation_mode = 2
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2

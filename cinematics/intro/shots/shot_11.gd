@@ -74,6 +74,7 @@ func _stow_item() -> void:
 
 
 func _turn_to_owl() -> void:
+	SceneFader.crossfade(0.5)
 	picture.texture = conversation_plate
 	outfit.texture = conversation_outfit
 	room_effect.set_shader_parameter(&"packing", false)
@@ -132,9 +133,13 @@ func _reframe_for_line(index: int, _line: Dictionary) -> void:
 
 
 func _move_camera(zoom: float, offset: Vector2, duration: float) -> void:
+	# A line can arrive while the camera is still travelling. Easing in again
+	# from rest would stall it for a beat, so carry on at speed and ease out.
+	var interrupted := camera_tween != null and camera_tween.is_running()
 	if camera_tween:
 		camera_tween.kill()
 	camera_tween = create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
+	camera_tween.set_ease(Tween.EASE_OUT if interrupted else Tween.EASE_IN_OUT)
 	camera_tween.tween_property(picture, "scale", Vector2.ONE * zoom, duration)
 	camera_tween.tween_property(picture, "position", offset, duration)
 

@@ -2,11 +2,16 @@
 
 ## Title screen
 
-- Status: Play starts the opening shot of the [[Cinematic introduction]].
+- Status: Any key, mouse click, tap, or gamepad button starts the opening shot of the [[Cinematic introduction]]. A pulsing "Press anywhere to start your adventure" prompt replaces the Play button.
+- Skip flag: `skip_intro` on the TitleScreen root (`res://scenes/titlescreen.gd`) is on by default during development. When it is on, starting dips through black straight into the playable [[Treehouse interior]]. Turn it off in the Inspector to watch the [[Cinematic introduction]].
 - Startup scene: `res://scenes/titlescreen.tscn`. The title layout targets the project's 1280 × 720 viewport.
 - Art: The valley follows the supplied treehouse reference, with the original lettering omitted. The title scene frames the top 1536 × 864 pixels of the original valley image for 16:9. The separate medieval wordmark uses pointed gold lettering with a deep pine teal outline. See [[08-art-bible]] and `asset-manifest.json` for palette and provenance.
 - [[Title screen ambience]] records the canopy sway, cloud drift, river glints, doorway glow, magic motes, falling leaves, and wordmark gleam.
-- The prototype track `WalnutProjectSongProto1.mp3` replaces the earlier looping Ogg track. The title's Music player loops it through `parameters/looping`. Play carries it into the opening shot and fades it out over the three-second transition.
+- The prototype track `WalnutProjectSongProto1.mp3` replaces the earlier looping Ogg track. The title's Music player loops it through `parameters/looping`. Starting carries it into the opening shot and fades it out over the three-second transition.
+
+## Scene transitions
+
+- [[Scene transitions]] records the shared `SceneFader`, where the intro dips through black or crossfades, and the motion smoothing in the cinematic shots.
 
 ## Player character
 

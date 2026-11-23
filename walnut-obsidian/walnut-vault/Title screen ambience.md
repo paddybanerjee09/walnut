@@ -15,4 +15,4 @@ The title valley in `res://scenes/titlescreen.tscn` animates through shaders and
 
 Strengths are exposed as shader uniforms on the Background and Wordmark materials, and as constants in the ambience script.
 
-Verified in Godot 4.7.2 on desktop: the title runs without errors, the effects animate, and they follow the push into the doorway after Play. Phone and browser exports remain untested. The shader cost is a full-screen pass with a few noise lookups.
+Verified in Godot 4.7.2 on desktop: the title runs without errors, the effects animate, and they follow the push into the doorway after the player starts. Phone and browser exports remain untested. The shader cost is a full-screen pass with a few noise lookups.

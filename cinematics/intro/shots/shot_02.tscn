@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/festival-crowd.mp3" id="3_crowd"]
 
 [node name="Shot02" type="Control"]
+physics_interpolation_mode = 2
 anchor_right = 1.0
 anchor_bottom = 1.0
 mouse_filter = 2

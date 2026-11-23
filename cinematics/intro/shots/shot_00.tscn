@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" path="res://scenes/titlescreen.tscn" id="2_title"]
 
 [node name="Shot00" type="Control"]
+physics_interpolation_mode = 2
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

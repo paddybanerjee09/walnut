@@ -13,20 +13,24 @@ const END_ZOOM := 3.2
 const OFFSCREEN_MARGIN := 16.0
 
 var title_music_position := -1.0
+var title_prompt_alpha := 1.0
 
 @onready var frame: Control = $Frame
 @onready var background: TextureRect = $Frame/TitleScreen/Background
 @onready var menu: VBoxContainer = $Frame/TitleScreen/Menu
 @onready var wordmark: TextureRect = $Frame/TitleScreen/Menu/Wordmark
-@onready var play_button: Button = $Frame/TitleScreen/Menu/PlayButton
+@onready var title: Control = $Frame/TitleScreen
+@onready var start_prompt: Label = $Frame/TitleScreen/Menu/StartPrompt
 @onready var music: AudioStreamPlayer = $Frame/TitleScreen/Music
 
 
 func _ready() -> void:
 	resized.connect(_fit_frame)
 	_fit_frame()
-	play_button.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	play_button.focus_mode = Control.FOCUS_NONE
+	# Hold the prompt where the title left it while it slides away.
+	title.accepts_start = false
+	title.prompt_pulse.kill()
+	start_prompt.modulate.a = title_prompt_alpha
 	if title_music_position >= 0.0:
 		music.play(title_music_position)
 		var fade := create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
@@ -36,17 +40,17 @@ func _ready() -> void:
 	# Let the title's container finish its normal layout before moving its children.
 	await get_tree().process_frame
 	var wordmark_start := menu.position + wordmark.position
-	var button_start := menu.position + play_button.position
+	var prompt_start := menu.position + start_prompt.position
 	wordmark.reparent(frame, false)
-	play_button.reparent(frame, false)
+	start_prompt.reparent(frame, false)
 	wordmark.position = wordmark_start
-	play_button.position = button_start
+	start_prompt.position = prompt_start
 
 	var opening := create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
 	var wordmark_end := -wordmark.size.y - OFFSCREEN_MARGIN
-	var button_end := FRAME_SIZE.y + OFFSCREEN_MARGIN
+	var prompt_end := FRAME_SIZE.y + OFFSCREEN_MARGIN
 	opening.tween_property(wordmark, "position:y", wordmark_end, SLIDE_DURATION).set_delay(TITLE_HOLD)
-	opening.tween_property(play_button, "position:y", button_end, SLIDE_DURATION).set_delay(TITLE_HOLD)
+	opening.tween_property(start_prompt, "position:y", prompt_end, SLIDE_DURATION).set_delay(TITLE_HOLD)
 	opening.chain().tween_method(_push_to_doorway, 0.0, 1.0, PUSH_DURATION)
 	await opening.finished
 	finished.emit()
@@ -59,5 +63,9 @@ func _fit_frame() -> void:
 
 
 func _push_to_doorway(progress: float) -> void:
-	background.scale = Vector2.ONE * lerpf(1.0, END_ZOOM, progress)
-	background.position = (FRAME_SIZE * 0.5 - DOORWAY * END_ZOOM) * progress
+	# Grow the zoom geometrically so the push reads at an even pace instead of
+	# rushing at the end, and carry the doorway to the center at the same rate.
+	var zoom := pow(END_ZOOM, progress)
+	var travel := (zoom - 1.0) / (END_ZOOM - 1.0)
+	background.scale = Vector2.ONE * zoom
+	background.position = DOORWAY.lerp(FRAME_SIZE * 0.5, travel) - DOORWAY * zoom
