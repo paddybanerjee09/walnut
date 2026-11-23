@@ -10,7 +10,7 @@ Press **M** or the temporary **Map (M)** button in the treehouse to open it. Pre
 | --- | --- |
 | Resource bar | Player level and experience, energy, coins, and gems. All five are placeholder values. |
 | Back button | Closes the map. |
-| Map | `assets/staging/map/world-map.png` covers the screen. Medallions sit on landmarks, and a dashed trail joins them in level order. |
+| Map | `assets/staging/map/world-map.png` covers the screen. It is a 1920 × 1080 Seedream 5.0 Flash placeholder in the title valley's style. See [[#Map background]]. Medallions sit on landmarks, and a dashed trail joins them in level order. |
 | Medallions | Orange with the level number when available, sage green with a tick when complete, and taupe with a padlock when locked. The selected medallion pulses with an amber halo. |
 | Side panel | Level name, lesson subject, description, one square per lesson, difficulty bar, coin reward, and the action button. |
 | Chapter strip | Chapter title and five page dots. Only Chapter 1 exists. |
@@ -23,11 +23,11 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 
 | # | Level | Subject | Difficulty | Reward | Landmark on the map |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The Treehouse | Counting coins | Easy | 10 | Forest, lower left |
-| 2 | Festival Village | Market maths | Easy | 20 | Castle, left |
-| 3 | Whispering Woods | Reading trail signs | Medium | 30 | Forest, lower middle |
-| 4 | Owl's Hollow | Riddles and logic | Medium | 40 | Spire beside the river |
-| 5 | Frostpeak Pass | Weather and seasons | Hard | 60 | Lake under the mountains |
+| 1 | The Treehouse | Counting coins | Easy | 10 | Treehouse, lower left |
+| 2 | Festival Village | Market maths | Easy | 20 | Village with bunting, left |
+| 3 | Whispering Woods | Reading trail signs | Medium | 30 | Dense forest with signposts, lower middle |
+| 4 | Owl's Hollow | Riddles and logic | Medium | 40 | Base of the hollow oak, right of the river |
+| 5 | Frostpeak Pass | Weather and seasons | Hard | 60 | Lake under the snowy peaks |
 
 ## Data
 
@@ -35,6 +35,12 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 - `MapChapter` (`res://scenes/map/map_chapter.gd`) holds a chapter title and its ordered levels.
 - `res://scenes/map/chapters/chapter_1.tres` holds Chapter 1. Edit levels in the Inspector, or add a level by appending a `MapLevel` to `levels`.
 - A level unlocks once the level before it appears in `WorldMap.completed_levels`. That list and the resource bar values are static variables that reset when the game restarts. The save system should replace them.
+
+## Map background
+
+The background was generated on 2026-11-23 with Seedream 5.0 Flash Edit (`bytedance/seedream/v5/flash/edit`) on fal. The title screen's `valley.png` was the only reference image, used for style. The prompt described the landmark positions and the art bible's style rules, and kept the right quarter calm because the side panel covers it. The run made two options, and the second was chosen. `asset-manifest.json` holds the full prompt and request id.
+
+It replaces the earlier user-supplied parchment map, whose source and licence were never verified. That file was removed from the project.
 
 ## Opening and closing
 
@@ -59,7 +65,7 @@ Rendered frames confirmed the layout at 1280 × 720. Mouse clicks on the medalli
 
 ## Open issues
 
-- The map image is only 740 × 415 px, so it looks soft when scaled to 720 px tall. The art bible asks for 1920 × 1080 px menu backgrounds.
-- The map image's source and licence are unverified. Its filename suggests Freepik, which `asset-sources.yaml` doesn't list. See [[06-bugs]].
+- The map background is an AI placeholder. Identity art should eventually be human-made or approved.
+- The wooden signposts in the Whispering Woods carry faint scribbles that read as text up close.
 - The side panel has no level portrait yet, unlike the _Shadow Fight 2_ panel.
 - The chapter dots don't switch chapters.

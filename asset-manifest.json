@@ -970,15 +970,6 @@
       }
     },
     {
-      "path": "assets/staging/map/world-map.png",
-      "original_url": null,
-      "reference": "User-supplied file fantasy-world-map-with-mountains-forests-rivers-castles-map-is-drawn-medieval-style-with-parchment-background_14117-446498.avif, converted to PNG at its original 740 x 415 px",
-      "creator": "Unknown. The filename follows Freepik's naming pattern; the creator is unconfirmed",
-      "license": "Unverified. Freepik is not a provider in asset-sources.yaml; imported at the user's explicit request as a staging placeholder",
-      "attribution": "Confirm the source and licence before release. Freepik's free licence requires attribution, and its premium licence requires a subscription",
-      "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn). Must be replaced or licensed before production"
-    },
-    {
       "path": "assets/staging/map/icons/two-coins.svg",
       "original_url": "https://game-icons.net/1x1/delapouite/two-coins.html",
       "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/two-coins.svg",
@@ -1049,6 +1040,27 @@
       "license": "CC BY 3.0",
       "attribution": "Credit \"Scroll Unfurled\" icon by Lorc, game-icons.net, CC BY 3.0",
       "usage": "Temporary Map button in the treehouse. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/world-map.png",
+      "original_url": null,
+      "reference": "assets/title-screen/valley.png (style reference only; layout described in the prompt)",
+      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 2 of 2",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn) at 1920 x 1080. Replaces the earlier user-supplied map of unverified origin",
+      "palette": [
+        "Morning Glory Pool",
+        "Meltwater Pulse",
+        "Planetarium"
+      ],
+      "generation_prompt": "Using the art style, line work and colour palette of the reference image (a whimsical cartoon treehouse valley), paint a brand-new full-bleed illustrated WORLD MAP of a fantasy valley for a 2D educational RPG called Walnut. Do not copy the reference composition; only match its style. VIEW: elevated bird's-eye map seen from a three-quarter overhead angle, so mountains, trees and buildings show their tops and front faces like a storybook game map. Whole frame is land, no sky. STYLE (Walnut art bible): cartoon 2D vector artwork like Animal Crossing, Adventure Time and Steven Universe. Solid hard-edged shapes with rounded corners, chunky expressive silhouettes, clean fountain-pen outlines. Mostly flat colour blocks, sparse texture, only soft ambient occlusion in creases and contact points, no directional shading and no cast shadows. Whimsical, ancient, nostalgic feel. Palette: moss, sage and fern greens, bark brown, ochre and parchment earth tones, turquoise and pale blue water, soft cream highlights, small accents of coral, citrus yellow and violet flowers. Map edges fade softly into warm parchment. LAYOUT: treehouse in forest (0.12, 0.62); festival village (0.28, 0.40); whispering forest with signposts (0.48, 0.72); hollow owl oak beside the river (0.665, 0.56); snowy peaks, pass and frozen lake (0.56, 0.22); turquoise river from the mountains to the bottom edge with waterfalls; dirt paths joining the landmarks; calm right quarter, top 8% and bottom 10%. No text, labels, compass rose, borders, UI or characters.",
+      "generation_settings": {
+        "image_size": "1920x1080",
+        "num_images": 2,
+        "output_format": "png",
+        "chosen": "second image"
+      }
     }
   ]
 }
