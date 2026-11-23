@@ -1,0 +1,65 @@
+[gd_resource type="Resource" script_class="MapChapter" format=3]
+
+[ext_resource type="Script" path="res://scenes/map/map_chapter.gd" id="1_chapter"]
+[ext_resource type="Script" path="res://scenes/map/map_level.gd" id="2_level"]
+
+[sub_resource type="Resource" id="Resource_treehouse"]
+script = ExtResource("2_level")
+id = &"treehouse"
+title = "The Treehouse"
+subject = "Counting coins"
+description = "Home. Count the coins on the desk and pack for the journey."
+map_position = Vector2(0.12, 0.62)
+difficulty = 0
+reward_coins = 10
+lesson_count = 3
+scene_path = "res://scenes/treehouse.tscn"
+
+[sub_resource type="Resource" id="Resource_village"]
+script = ExtResource("2_level")
+id = &"festival_village"
+title = "Festival Village"
+subject = "Market maths"
+description = "The festival stands frozen. Help the stallholders tally their wares."
+map_position = Vector2(0.28, 0.4)
+difficulty = 0
+reward_coins = 20
+lesson_count = 4
+
+[sub_resource type="Resource" id="Resource_woods"]
+script = ExtResource("2_level")
+id = &"whispering_woods"
+title = "Whispering Woods"
+subject = "Reading trail signs"
+description = "Old signposts point every way at once. Read them closely to find the path."
+map_position = Vector2(0.48, 0.72)
+difficulty = 1
+reward_coins = 30
+lesson_count = 4
+
+[sub_resource type="Resource" id="Resource_owl"]
+script = ExtResource("2_level")
+id = &"owls_hollow"
+title = "Owl's Hollow"
+subject = "Riddles and logic"
+description = "The Owl answers questions only with questions. Solve its riddles to pass."
+map_position = Vector2(0.665, 0.56)
+difficulty = 1
+reward_coins = 40
+lesson_count = 5
+
+[sub_resource type="Resource" id="Resource_peaks"]
+script = ExtResource("2_level")
+id = &"frostpeak_pass"
+title = "Frostpeak Pass"
+subject = "Weather and seasons"
+description = "Snow closes the pass. Read the sky to choose a safe day to climb."
+map_position = Vector2(0.56, 0.22)
+difficulty = 2
+reward_coins = 60
+lesson_count = 5
+
+[resource]
+script = ExtResource("1_chapter")
+title = "Chapter 1: The Walnut Valley"
+levels = Array[ExtResource("2_level")]([SubResource("Resource_treehouse"), SubResource("Resource_village"), SubResource("Resource_woods"), SubResource("Resource_owl"), SubResource("Resource_peaks")])

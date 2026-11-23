@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/chair.png" id="4_chair"]
 [ext_resource type="Texture2D" path="res://assets/staging/treehouse/front-wall.png" id="5_front_wall"]
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="6_player"]
+[ext_resource type="PackedScene" path="res://scenes/ui/map_button.tscn" id="7_map_button"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_horizontal_wall"]
 size = Vector2(1108, 24)
@@ -108,3 +109,5 @@ centered = false
 region_enabled = true
 region_rect = Rect2(54, 77, 2064, 566)
 region_filter_clip_enabled = true
+
+[node name="MapButton" parent="." instance=ExtResource("7_map_button")]

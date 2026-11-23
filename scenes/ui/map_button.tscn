@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/ui/map_button.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/staging/map/icons/scroll-unfurled.svg" id="2_icon"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal"]
+bg_color = Color(0.341, 0.204, 0.125, 0.92)
+border_color = Color(0.686, 0.475, 0.059, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 12.0
+content_margin_right = 14.0
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.537, 0.314, 0.196, 0.95)
+border_color = Color(0.992, 0.686, 0.161, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 12.0
+content_margin_right = 14.0
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+
+[node name="MapButton" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_script")
+
+[node name="Button" type="Button" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -148.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 64.0
+grow_horizontal = 0
+focus_mode = 0
+theme_override_colors/font_color = Color(0.945, 0.867, 0.729, 1)
+theme_override_colors/font_hover_color = Color(0.992, 0.776, 0.298, 1)
+theme_override_colors/font_pressed_color = Color(0.992, 0.776, 0.298, 1)
+theme_override_colors/icon_normal_color = Color(0.945, 0.867, 0.729, 1)
+theme_override_colors/icon_hover_color = Color(0.992, 0.776, 0.298, 1)
+theme_override_constants/icon_max_width = 28
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxFlat_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hover")
+text = "Map (M)"
+icon = ExtResource("2_icon")
