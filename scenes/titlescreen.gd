@@ -1,8 +1,12 @@
 extends Control
 
 const INTRO_CINEMATIC := "res://cinematics/intro/intro_cinematic.tscn"
+const TREEHOUSE := "res://scenes/treehouse.tscn"
 const PROMPT_DIM := 0.6
 const PROMPT_PULSE := 1.4
+
+## Skips the intro cinematic and starts in the treehouse. Turn off to watch it.
+@export var skip_intro := true
 
 ## Shot 0 instances this scene for its opening frame and turns this off.
 var accepts_start := true
@@ -38,6 +42,10 @@ func _start_adventure() -> void:
 		return
 
 	starting_intro = true
+	if skip_intro:
+		_skip_to_treehouse()
+		return
+
 	var scene := load(INTRO_CINEMATIC) as PackedScene
 	var intro := scene.instantiate() if scene != null else null
 	if intro == null:
@@ -53,3 +61,14 @@ func _start_adventure() -> void:
 		intro.free()
 		starting_intro = false
 		push_error("Unable to start the intro: %s" % error_string(result))
+
+
+func _skip_to_treehouse() -> void:
+	var fade := create_tween()
+	fade.tween_property(music, "volume_db", -40.0, SceneFader.DEFAULT_FADE_OUT)
+	await SceneFader.fade_to_black()
+	var result := get_tree().change_scene_to_file(TREEHOUSE)
+	if result != OK:
+		starting_intro = false
+		push_error("Unable to open the treehouse: %s" % error_string(result))
+	SceneFader.fade_from_black()
