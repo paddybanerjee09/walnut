@@ -1045,7 +1045,7 @@
       "path": "assets/staging/map/world-map.png",
       "original_url": null,
       "reference": "assets/title-screen/valley.png (style reference only; layout described in the prompt)",
-      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 2 of 2",
+      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 1 of 2",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
       "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn) at 1920 x 1080. Replaces the earlier user-supplied map of unverified origin",
@@ -1059,7 +1059,7 @@
         "image_size": "1920x1080",
         "num_images": 2,
         "output_format": "png",
-        "chosen": "second image"
+        "chosen": "first image"
       }
     }
   ]

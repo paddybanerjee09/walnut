@@ -38,7 +38,7 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 
 ## Map background
 
-The background was generated on 2026-11-23 with Seedream 5.0 Flash Edit (`bytedance/seedream/v5/flash/edit`) on fal. The title screen's `valley.png` was the only reference image, used for style. The prompt described the landmark positions and the art bible's style rules, and kept the right quarter calm because the side panel covers it. The run made two options, and the second was chosen. `asset-manifest.json` holds the full prompt and request id.
+The background was generated on 2026-11-23 with Seedream 5.0 Flash Edit (`bytedance/seedream/v5/flash/edit`) on fal. The title screen's `valley.png` was the only reference image, used for style. The prompt described the landmark positions and the art bible's style rules, and kept the right quarter calm because the side panel covers it. The run made two options. The second was used first, and the user switched to the first, finding it more visually pleasing. `asset-manifest.json` holds the full prompt and request id.
 
 It replaces the earlier user-supplied parchment map, whose source and licence were never verified. That file was removed from the project.
 
