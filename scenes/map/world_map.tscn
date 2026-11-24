@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/two-coins.svg" id="7_coins"]
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/cut-diamond.svg" id="8_gems"]
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/open-book.svg" id="9_book"]
+[ext_resource type="FontFile" path="res://assets/staging/fonts/Rye-Regular.ttf" id="10_heading_font"]
+[ext_resource type="FontFile" path="res://assets/staging/fonts/IMFellEnglish-Regular.ttf" id="11_body_font"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
 bg_color = Color(0.204, 0.129, 0.102, 0.94)
@@ -156,19 +158,23 @@ content_margin_top = 8.0
 content_margin_bottom = 8.0
 
 [sub_resource type="Theme" id="Theme_map"]
+default_font = ExtResource("11_body_font")
 Button/colors/font_color = Color(0.204, 0.129, 0.102, 1)
 Button/colors/font_hover_color = Color(0.204, 0.129, 0.102, 1)
 Button/colors/font_pressed_color = Color(0.204, 0.129, 0.102, 1)
 Button/colors/font_focus_color = Color(0.204, 0.129, 0.102, 1)
 Button/colors/font_disabled_color = Color(0.898, 0.867, 0.725, 1)
 Button/font_sizes/font_size = 22
+Button/fonts/font = ExtResource("10_heading_font")
 Button/styles/normal = SubResource("StyleBoxFlat_button")
 Button/styles/hover = SubResource("StyleBoxFlat_button_hover")
 Button/styles/pressed = SubResource("StyleBoxFlat_button_pressed")
 Button/styles/disabled = SubResource("StyleBoxFlat_button_disabled")
 Button/styles/focus = SubResource("StyleBoxFlat_button_hover")
 Label/colors/font_color = Color(0.204, 0.129, 0.102, 1)
-Label/font_sizes/font_size = 17
+Label/font_sizes/font_size = 19
+HeadingLabel/base_type = &"Label"
+HeadingLabel/fonts/font = ExtResource("10_heading_font")
 ProgressBar/styles/background = SubResource("StyleBoxFlat_track")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_xp_fill")
 
@@ -268,6 +274,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="LevelLabel" type="Label" parent="Root/TopBar/Resources/Level"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.945, 0.867, 0.729, 1)
@@ -322,6 +329,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="CoinsLabel" type="Label" parent="Root/TopBar/Resources/Coins"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.945, 0.867, 0.729, 1)
@@ -342,6 +350,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="GemsLabel" type="Label" parent="Root/TopBar/Resources/Gems"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.945, 0.867, 0.729, 1)
@@ -380,6 +389,7 @@ layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_title_band")
 
 [node name="TitleLabel" type="Label" parent="Root/SidePanel/Content/TitleBand"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.992, 0.776, 0.298, 1)
@@ -405,19 +415,20 @@ stretch_mode = 5
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.051, 0.188, 0.204, 1)
-theme_override_font_sizes/font_size = 19
+theme_override_font_sizes/font_size = 21
 text = "Subject"
 
 [node name="DescriptionLabel" type="Label" parent="Root/SidePanel/Content"]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 92)
 layout_mode = 2
-theme_override_font_sizes/font_size = 16
+theme_override_font_sizes/font_size = 18
 text = "Description"
 horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="LessonsTitle" type="Label" parent="Root/SidePanel/Content"]
+theme_type_variation = &"HeadingLabel"
 layout_mode = 2
 theme_override_font_sizes/font_size = 18
 text = "Lessons"
@@ -464,6 +475,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="RewardLabel" type="Label" parent="Root/SidePanel/Content/Reward"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_font_sizes/font_size = 22
@@ -493,6 +505,7 @@ alignment = 1
 theme_override_constants/separation = 6
 
 [node name="ChapterLabel" type="Label" parent="Root/BottomBar/Chapter"]
+theme_type_variation = &"HeadingLabel"
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_colors/font_color = Color(0.945, 0.867, 0.729, 1)

@@ -46,7 +46,7 @@ func _ready() -> void:
 	_name_label.add_theme_color_override(&"font_color", Color("#34211A"))
 	_name_label.add_theme_color_override(&"font_outline_color", Color("#F1DDBA"))
 	_name_label.add_theme_constant_override(&"outline_size", 6)
-	_name_label.add_theme_font_size_override(&"font_size", 15)
+	_name_label.add_theme_font_size_override(&"font_size", 18)
 	_name_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_name_label)
 	_name_label.reset_size()
@@ -93,7 +93,7 @@ func _draw() -> void:
 		var icon_size := Vector2.ONE * 26.0
 		draw_texture_rect(icon, Rect2(middle - icon_size / 2.0, icon_size), false, Color("#F1DDBA"))
 	else:
-		var font := get_theme_default_font()
+		var font := get_theme_font(&"font", &"HeadingLabel")
 		var text := str(number)
 		var font_size := 22
 		var text_size := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, font_size)
