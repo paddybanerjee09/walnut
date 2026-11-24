@@ -1044,23 +1044,51 @@
     {
       "path": "assets/staging/map/world-map.png",
       "original_url": null,
-      "reference": "assets/title-screen/valley.png (style reference only; layout described in the prompt)",
-      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 1 of 2",
+      "reference": "The previous Seedream world map (fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 1), used as a layout guide only",
+      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20fa4-40b1-7013-9d59-2ace9b5b79cd, image 1 of 2, 2026-11-24",
       "license": "AI-generated Walnut project placeholder; no third-party asset imported",
       "attribution": "Preserve reference provenance",
-      "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn) at 1920 x 1080. Replaces the earlier user-supplied map of unverified origin",
+      "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn) at 1920 x 1080: a flat, washed-out, coffee-stained parchment map",
       "palette": [
-        "Morning Glory Pool",
-        "Meltwater Pulse",
-        "Planetarium"
+        "Analog",
+        "Lascaux",
+        "Green Tea",
+        "Meltwater Pulse"
       ],
-      "generation_prompt": "Using the art style, line work and colour palette of the reference image (a whimsical cartoon treehouse valley), paint a brand-new full-bleed illustrated WORLD MAP of a fantasy valley for a 2D educational RPG called Walnut. Do not copy the reference composition; only match its style. VIEW: elevated bird's-eye map seen from a three-quarter overhead angle, so mountains, trees and buildings show their tops and front faces like a storybook game map. Whole frame is land, no sky. STYLE (Walnut art bible): cartoon 2D vector artwork like Animal Crossing, Adventure Time and Steven Universe. Solid hard-edged shapes with rounded corners, chunky expressive silhouettes, clean fountain-pen outlines. Mostly flat colour blocks, sparse texture, only soft ambient occlusion in creases and contact points, no directional shading and no cast shadows. Whimsical, ancient, nostalgic feel. Palette: moss, sage and fern greens, bark brown, ochre and parchment earth tones, turquoise and pale blue water, soft cream highlights, small accents of coral, citrus yellow and violet flowers. Map edges fade softly into warm parchment. LAYOUT: treehouse in forest (0.12, 0.62); festival village (0.28, 0.40); whispering forest with signposts (0.48, 0.72); hollow owl oak beside the river (0.665, 0.56); snowy peaks, pass and frozen lake (0.56, 0.22); turquoise river from the mountains to the bottom edge with waterfalls; dirt paths joining the landmarks; calm right quarter, top 8% and bottom 10%. No text, labels, compass rose, borders, UI or characters.",
+      "generation_prompt": "Use the reference image ONLY as a layout guide for where things are. Completely re-illustrate it as a flat, top-down, old hand-inked explorer's map, like an antique treasure map drawn by a cartographer with a fountain pen and pale watercolour washes. Everything is FLAT 2D map symbols seen from directly above or as simple flat side-profile icons: mountains are small flat inked triangle peaks with hatching, forests are clusters of small round flat tree symbols, the village is a few tiny flat house icons with bunting, the treehouse is a small flat tree-with-hut icon, the hollow owl oak is a flat round tree icon with a hollow, the river is a flat pale teal ribbon with inked wave lines, paths are dotted ink lines. No 3D, no perspective, no depth, no rendered lighting, no shading volumes, no realistic foliage. Same positions as the reference: treehouse lower left, festival village upper left, signposted forest lower middle, river from snowy peaks and frozen lake at top centre down to the bottom edge with a small waterfall, owl oak right of the river. Colours very washed out, faded and desaturated: sepia ink, pale moss and sage green washes, pale faded teal, ochre and umber, small faded coral and gold accents. Heavily damaged old paper filling the whole frame: big brown coffee spills and multiple coffee-cup ring stains, tea blotches, water damage where the ink bled, foxing spots, deep fold creases in a grid, worn scuffed areas, small tears, ragged burnt edges. Rustic, ancient, nostalgic. Keep the right quarter fairly empty parchment for UI. No text, no letters, no labels, no compass rose, no border frame, no characters.",
       "generation_settings": {
         "image_size": "1920x1080",
         "num_images": 2,
-        "output_format": "png",
+        "output_format": "jpeg converted to png",
         "chosen": "first image"
       }
+    },
+    {
+      "path": "assets/staging/fonts/Rye-Regular.ttf",
+      "original_url": "https://fonts.google.com/specimen/Rye (file: https://github.com/google/fonts/blob/main/ofl/rye/Rye-Regular.ttf)",
+      "creator": "Nicole Fally, Sorkin Type Co",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/Rye-OFL.txt",
+      "attribution": "Keep Rye-OFL.txt with the font. No in-game credit required, but crediting is welcome",
+      "usage": "Heading font for the world map: titles, numbers, buttons and medallion numbers (HeadingLabel theme variation)"
+    },
+    {
+      "path": "assets/staging/fonts/IMFellEnglish-Regular.ttf",
+      "original_url": "https://fonts.google.com/specimen/IM+Fell+English (file: https://github.com/google/fonts/blob/main/ofl/imfellenglish/IMFeENrm28P.ttf)",
+      "creator": "Igino Marini",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
+      "attribution": "Keep IMFellEnglish-OFL.txt with the font. No in-game credit required, but crediting is welcome",
+      "usage": "Body font for the world map theme (default_font)"
+    },
+    {
+      "path": "assets/staging/fonts/IMFellEnglish-Italic.ttf",
+      "original_url": "https://fonts.google.com/specimen/IM+Fell+English (file: https://github.com/google/fonts/blob/main/ofl/imfellenglish/IMFeENit28P.ttf)",
+      "creator": "Igino Marini",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
+      "attribution": "Keep IMFellEnglish-OFL.txt with the font",
+      "usage": "Italic companion to the body font; staged, not yet used"
     }
   ]
 }

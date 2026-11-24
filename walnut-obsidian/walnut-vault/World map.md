@@ -10,7 +10,7 @@ Press **M** or the temporary **Map (M)** button in the treehouse to open it. Pre
 | --- | --- |
 | Resource bar | Player level and experience, energy, coins, and gems. All five are placeholder values. |
 | Back button | Closes the map. |
-| Map | `assets/staging/map/world-map.png` covers the screen. It is a 1920 × 1080 Seedream 5.0 Flash placeholder in the title valley's style. See [[#Map background]]. Medallions sit on landmarks, and a dashed trail joins them in level order. |
+| Map | `assets/staging/map/world-map.png` covers the screen. It is a 1920 × 1080 Seedream 5.0 Flash placeholder: a flat, washed-out parchment map with coffee stains. See [[#Map background]]. Medallions sit on landmarks, and a dashed trail joins them in level order. |
 | Medallions | Orange with the level number when available, sage green with a tick when complete, and taupe with a padlock when locked. The selected medallion pulses with an amber halo. |
 | Side panel | Level name, lesson subject, description, one square per lesson, difficulty bar, coin reward, and the action button. |
 | Chapter strip | Chapter title and five page dots. Only Chapter 1 exists. |
@@ -23,11 +23,11 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 
 | # | Level | Subject | Difficulty | Reward | Landmark on the map |
 | --- | --- | --- | --- | --- | --- |
-| 1 | The Treehouse | Counting coins | Easy | 10 | Treehouse, lower left |
-| 2 | Festival Village | Market maths | Easy | 20 | Village with bunting, left |
-| 3 | Whispering Woods | Reading trail signs | Medium | 30 | Dense forest with signposts, lower middle |
-| 4 | Owl's Hollow | Riddles and logic | Medium | 40 | Base of the hollow oak, right of the river |
-| 5 | Frostpeak Pass | Weather and seasons | Hard | 60 | Lake under the snowy peaks |
+| 1 | The Treehouse | Counting coins | Easy | 10 | Treehouse icon, lower left |
+| 2 | Festival Village | Market maths | Easy | 20 | Village with bunting, upper left |
+| 3 | Whispering Woods | Reading trail signs | Medium | 30 | Ringed forest with signposts, lower middle |
+| 4 | Owl's Hollow | Riddles and logic | Medium | 40 | Round owl-oak emblem, right of the river |
+| 5 | Frostpeak Pass | Weather and seasons | Hard | 60 | Frozen lake under the snowy peaks, top middle |
 
 ## Data
 
@@ -38,9 +38,20 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 
 ## Map background
 
-The background was generated on 2026-11-23 with Seedream 5.0 Flash Edit (`bytedance/seedream/v5/flash/edit`) on fal. The title screen's `valley.png` was the only reference image, used for style. The prompt described the landmark positions and the art bible's style rules, and kept the right quarter calm because the side panel covers it. The run made two options. The second was used first, and the user switched to the first, finding it more visually pleasing. `asset-manifest.json` holds the full prompt and request id.
+The current background was generated on 2026-11-24 with Seedream 5.0 Flash Edit (`bytedance/seedream/v5/flash/edit`) on fal. The user asked for a flatter, more 2D map that looks washed out, coffee-stained and damaged. The previous map was the only reference image, used as a layout guide. The prompt asked for flat inked map symbols, faded watercolour washes, coffee rings, fold creases, and ragged edges, with a calm right quarter for the side panel.
 
-It replaces the earlier user-supplied parchment map, whose source and licence were never verified. That file was removed from the project.
+Two runs made four options. The first run kept the old map's three-quarter view, so a second run told the model to re-illustrate the map instead. Its first image was used. The landmarks moved slightly, so the medallion positions in `chapter_1.tres` moved with them. `asset-manifest.json` holds the full prompt and request id.
+
+The 2026-11-23 version was a three-quarter-view valley in the title screen's style. It replaced an earlier user-supplied parchment map whose source and licence were never verified.
+
+## Fonts
+
+The map theme uses two SIL OFL fonts from Google Fonts, staged in `assets/staging/fonts/` with their licence files:
+
+- **Rye** is a Victorian woodtype face for headings. It covers buttons, the level title, Lessons, the chapter title, the resource and reward numbers, and the medallion numbers. Labels opt in with the `HeadingLabel` theme type variation. `MapMarker` draws its number with `get_theme_font(&"font", &"HeadingLabel")`.
+- **IM Fell English** is an old printed serif and the theme's `default_font`. It covers the subject, description, difficulty, and medallion names. Body sizes went up by two points because its x-height is small.
+
+The temporary **Map (M)** button in the treehouse still uses Godot's default font.
 
 ## Opening and closing
 
@@ -61,11 +72,12 @@ Validated in Godot 4.7.2 on 2026-11-23 with a scripted run against the treehouse
 - You are here closed the map.
 - Back from the standalone map opened the treehouse.
 
-Rendered frames confirmed the layout at 1280 × 720. Mouse clicks on the medallions, touch input, and phone or browser exports remain untested.
+Rendered frames confirmed the layout at 1280 × 720. On 2026-11-24 a rendered frame confirmed the new background, the medallion positions, and both fonts. Mouse clicks on the medallions, touch input, and phone or browser exports remain untested.
 
 ## Open issues
 
 - The map background is an AI placeholder. Identity art should eventually be human-made or approved.
+- The orange medallions and buttons are brighter than the faded map. They may need muting to match it.
 - The wooden signposts in the Whispering Woods carry faint scribbles that read as text up close.
 - The side panel has no level portrait yet, unlike the _Shadow Fight 2_ panel.
 - The chapter dots don't switch chapters.

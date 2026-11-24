@@ -17,7 +17,7 @@
 
 - Status: Press M or the temporary Map (M) button in the treehouse to open a _Shadow Fight 2_ style map over the running scene. Chapter 1 lists five boilerplate levels, and only the treehouse has a scene.
 - [[World map]] records the layout, level data, unlock rule, opening behaviour, and open issues.
-- Art: The map background is a 1920 × 1080 Seedream 5.0 Flash placeholder in the title valley's style. The UI draws from the Lascaux, Bonfire, Daybreak, Planetarium, and Morning Glory Pool palettes, and eight CC BY icons from game-icons.net. See `asset-manifest.json`.
+- Art: The map background is a 1920 × 1080 Seedream 5.0 Flash placeholder: a flat, washed-out, coffee-stained parchment map, mostly Analog, Lascaux, Green Tea, and Meltwater Pulse tones. Rye (headings) and IM Fell English (body) are the map's OFL fonts from Google Fonts. The UI draws from the Lascaux, Bonfire, Daybreak, Planetarium, and Morning Glory Pool palettes, and eight CC BY icons from game-icons.net. See `asset-manifest.json`.
 
 ## Player character
 
