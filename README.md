@@ -11,7 +11,7 @@ Teaches children ages 3-10 fundamental topics because the school curriculum bomb
 
 Learning these topics, lay the foundation that will make learning math, science, languages, etc wayyy easier, and the child user will become more interested in learning too, not just application.
 
-#Theme: Ancient greek, ancient fantasy/medieval fantasy, ancient egypt, etc
+##Theme: Ancient greek, ancient fantasy/medieval fantasy, ancient egypt, etc
 
   Why?: Ancient Greece was pioneers in logic, Ancient fantasy/Egypt we will create a fake undecipherable language that is reminiscent of Egyptian hieroglyphs, and for feelings, not sure yet, but we are thinking the settings will be in the clouds, where the weather represents emotions.
 
