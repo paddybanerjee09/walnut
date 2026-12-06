@@ -11,7 +11,8 @@ This vault contains persistent project context and memory. When making additions
 - [[05-decisions]] — Important decisions
 - [[06-bugs]] — Known problems
 - [[07-handoffs]] — Agent session handoffs
-- [[08-art-bible]] — Persistent art design instructions for AI asset generation. 
+- [[08-art-bible]] — Persistent art design instructions for AI asset generation.
+- [[09-ui-bible]] - Fonts and UI design guidelines
 
 ## Agent Protocol
 
