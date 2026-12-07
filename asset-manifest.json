@@ -1070,7 +1070,7 @@
       "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
       "license_file": "assets/staging/fonts/Rye-OFL.txt",
       "attribution": "Keep Rye-OFL.txt with the font. No in-game credit required, but crediting is welcome",
-      "usage": "Heading font for the world map: titles, numbers, buttons and medallion numbers (HeadingLabel theme variation)"
+      "usage": "Heading font for the world map: titles, numbers and medallion numbers (HeadingLabel theme variation). Buttons now use Caligo"
     },
     {
       "path": "assets/staging/fonts/IMFellEnglish-Regular.ttf",
@@ -1079,7 +1079,7 @@
       "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
       "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
       "attribution": "Keep IMFellEnglish-OFL.txt with the font. No in-game credit required, but crediting is welcome",
-      "usage": "Body font for the world map theme (default_font)"
+      "usage": "Previously the world map body font; replaced by Caligo per the UI bible. Unused for now"
     },
     {
       "path": "assets/staging/fonts/IMFellEnglish-Italic.ttf",
@@ -1089,6 +1089,15 @@
       "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
       "attribution": "Keep IMFellEnglish-OFL.txt with the font",
       "usage": "Italic companion to the body font; staged, not yet used"
+    },
+    {
+      "path": "assets/staging/fonts/Caligo.ttf",
+      "original_url": null,
+      "reference": "walnut-obsidian/walnut-vault/fonts/Caligo.ttf (added to the vault by the team, see 09-ui-bible.md)",
+      "creator": "Unknown (font file carries no designer or vendor metadata)",
+      "license": "UNVERIFIED: no license metadata in the file and no license text in the repo. Confirm commercial-use terms before promoting out of staging",
+      "attribution": "Unknown until the license is confirmed",
+      "usage": "Primary UI font per the UI bible: project-wide default (gui/theme/custom_font) for dialogue, buttons and main text; world map default_font and Button font"
     }
   ]
 }

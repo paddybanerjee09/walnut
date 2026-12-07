@@ -48,8 +48,8 @@ The 2026-11-23 version was a three-quarter-view valley in the title screen's sty
 
 The map theme uses two SIL OFL fonts from Google Fonts, staged in `assets/staging/fonts/` with their licence files:
 
-- **Rye** is a Victorian woodtype face for headings. It covers buttons, the level title, Lessons, the chapter title, the resource and reward numbers, and the medallion numbers. Labels opt in with the `HeadingLabel` theme type variation. `MapMarker` draws its number with `get_theme_font(&"font", &"HeadingLabel")`.
-- **IM Fell English** is an old printed serif and the theme's `default_font`. It covers the subject, description, difficulty, and medallion names. Body sizes went up by two points because its x-height is small.
+- **Rye** is a Victorian woodtype face for headings. It covers the level title, Lessons, the chapter title, the resource and reward numbers, and the medallion numbers. Labels opt in with the `HeadingLabel` theme type variation. `MapMarker` draws its number with `get_theme_font(&"font", &"HeadingLabel")`.
+- **Caligo** is the theme's `default_font` and the Button font, following the UI bible (Caligo is the primary UI font and is also the project-wide default via `gui/theme/custom_font`). It covers buttons, the subject, description, difficulty, and medallion names. It replaced IM Fell English on 2026-12-06; body sizes were tuned for IM Fell and may need another pass.
 
 The temporary **Map (M)** button in the treehouse still uses Godot's default font.
 
