@@ -1,19 +1,13 @@
-extends SceneTree
+extends "res://tests/test_base.gd"
 ## Checks saving and loading profiles in a throwaway folder. Run with:
 ## godot --headless --path . --script res://tests/profile_test.gd
 
 const Store := preload("res://scenes/profiles/profile_store.gd")
 const DIRECTORY := "user://profile_test"
 
-var failures := 0
-
-
-func _initialize() -> void:
-	_run.call_deferred()
-
 
 func _run() -> void:
-	_clear()
+	_clear(DIRECTORY)
 	var store := _new_store()
 	_check(store.current != null and store.current.id == "test", "a test profile is created")
 	_check(store.current.backpack == {&"booklet": 1}, "a new backpack holds only the booklet")
@@ -31,8 +25,7 @@ func _run() -> void:
 	profile.complete_level(&"treehouse")
 	profile.visit("res://scenes/treehouse.tscn")
 	profile.mark_intro_seen()
-	await process_frame
-	await process_frame
+	await _wait()
 	var before := profile.to_dict()
 	# Read the file without freeing the first store, so only autosave wrote it.
 	var second := _new_store()
@@ -90,7 +83,7 @@ func _run() -> void:
 	_check(store.list().size() == 2, "a profile with only its backup is listed")
 	_check(store.create("sibling", "New", &"owl") == null, "and its id is still taken")
 	store.free()
-	_clear()
+	_clear(DIRECTORY)
 
 	DirAccess.make_dir_recursive_absolute(blocker)
 	store = _new_store()
@@ -101,9 +94,8 @@ func _run() -> void:
 	_check(store._read("test") != null and store._read("test").item_count(&"coin") == 1, "and saves once it can")
 	store.free()
 
-	_clear()
-	print("Profiles: %s" % ("all passed" if failures == 0 else "%d failed" % failures))
-	quit(mini(failures, 1))
+	_clear(DIRECTORY)
+	_finish("Profiles")
 
 
 func _new_store() -> Node:
@@ -125,16 +117,3 @@ func _unreadable() -> Array:
 func _overwrite(file_name: String, text: String) -> void:
 	var file := FileAccess.open(DIRECTORY.path_join(file_name), FileAccess.WRITE)
 	file.store_string(text)
-
-
-func _clear() -> void:
-	if DirAccess.dir_exists_absolute(DIRECTORY):
-		for file in DirAccess.get_files_at(DIRECTORY):
-			DirAccess.remove_absolute(DIRECTORY.path_join(file))
-		DirAccess.remove_absolute(DIRECTORY)
-
-
-func _check(passed: bool, what: String) -> void:
-	print("%s  %s" % ["ok  " if passed else "FAIL", what])
-	if not passed:
-		failures += 1

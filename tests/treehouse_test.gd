@@ -1,4 +1,4 @@
-extends SceneTree
+extends "res://tests/test_base.gd"
 ## Plays through the treehouse with simulated clicks and a throwaway profile:
 ## coins, potions, key, door, and the slot limit. Run with:
 ## godot --headless --path . --script res://tests/treehouse_test.gd
@@ -7,21 +7,16 @@ const DIRECTORY := "user://treehouse_test"
 const TREEHOUSE := "res://scenes/treehouse.tscn"
 const TOUCH := InputEvent.DEVICE_ID_EMULATION
 
-var failures := 0
 var profiles: Node
 var profile: Variant
 var room: Node
 var player: Node
 
 
-func _initialize() -> void:
-	_run.call_deferred()
-
-
 func _run() -> void:
 	profiles = root.get_node(^"Profiles")
 	profiles.directory = DIRECTORY
-	_clear()
+	_clear(DIRECTORY)
 	profiles.create("sample", "Sample", &"owl")
 	_check(profiles.open("sample"), "a throwaway profile opens")
 	profile = profiles.current
@@ -68,7 +63,7 @@ func _run() -> void:
 	_panel().close()
 	await _wait()
 
-	await _open_backpack()
+	await _press(&"open_backpack")
 	_choose(&"potion_speed")
 	_panel().get_node(^"%UseButton").pressed.emit()
 	await _wait()
@@ -121,7 +116,7 @@ func _run() -> void:
 	_check(profile.item_count(&"potion_invisible") == 0 and is_instance_valid(spot), "a full backpack leaves the item there")
 	_check(settings.has_room_for(profile, load("res://scenes/backpack/items/coin.tres")), "more of a stack still fits")
 	_check(settings.has_room_for(profile, load("res://scenes/backpack/items/key.tres")), "quest items still fit")
-	await _open_backpack()
+	await _press(&"open_backpack")
 	_choose(&"booklet")
 	_check(not _panel().get_node(^"%PutDownButton").visible, "quest items can't be put down")
 	_choose(&"coin")
@@ -172,9 +167,8 @@ func _run() -> void:
 	await create_timer(0.6).timeout
 
 	profiles.save()
-	_clear()
-	print("Treehouse: %s" % ("all passed" if failures == 0 else "%d failed" % failures))
-	quit(mini(failures, 1))
+	_clear(DIRECTORY)
+	_finish("Treehouse")
 
 
 func _enter_room() -> void:
@@ -186,10 +180,6 @@ func _enter_room() -> void:
 
 func _panel() -> Node:
 	return root.get_node_or_null(^"Backpack")
-
-
-func _open_backpack() -> void:
-	await _press(&"open_backpack")
 
 
 func _choose(item: StringName) -> void:
@@ -221,15 +211,6 @@ func _click(at: Vector2, device: int = 0) -> void:
 		root.push_input(event, true)
 
 
-func _press(action: StringName) -> void:
-	for down: bool in [true, false]:
-		var event := InputEventAction.new()
-		event.action = action
-		event.pressed = down
-		Input.parse_input_event(event)
-		await _wait()
-
-
 func _until(done: Callable) -> void:
 	var deadline := Time.get_ticks_msec() + 5000
 	while not done.call() and Time.get_ticks_msec() < deadline:
@@ -240,16 +221,3 @@ func _wait() -> void:
 	for i in 3:
 		await physics_frame
 		await process_frame
-
-
-func _clear() -> void:
-	if DirAccess.dir_exists_absolute(DIRECTORY):
-		for file in DirAccess.get_files_at(DIRECTORY):
-			DirAccess.remove_absolute(DIRECTORY.path_join(file))
-		DirAccess.remove_absolute(DIRECTORY)
-
-
-func _check(passed: bool, what: String) -> void:
-	print("%s  %s" % ["ok  " if passed else "FAIL", what])
-	if not passed:
-		failures += 1

@@ -1,21 +1,15 @@
-extends SceneTree
+extends "res://tests/test_base.gd"
 ## Checks the backpack panel over the treehouse, with a throwaway profile. Run with:
 ## godot --headless --path . --script res://tests/backpack_test.gd
 
 const DIRECTORY := "user://backpack_test"
 const POTIONS: Array[StringName] = [&"potion_speed", &"potion_strength", &"potion_invisible"]
 
-var failures := 0
-
-
-func _initialize() -> void:
-	_run.call_deferred()
-
 
 func _run() -> void:
 	var profiles := root.get_node(^"Profiles")
 	profiles.directory = DIRECTORY
-	_clear()
+	_clear(DIRECTORY)
 	profiles.create("sample", "Sample", &"owl")
 	_check(profiles.open("sample"), "a throwaway profile opens")
 	var profile: Variant = profiles.current
@@ -92,9 +86,8 @@ func _run() -> void:
 	_check(root.get_node_or_null(^"WorldMap") != null and root.get_node_or_null(^"Backpack") == null, "the backpack stays shut while the map opens")
 
 	profiles.save()
-	_clear()
-	print("Backpack: %s" % ("all passed" if failures == 0 else "%d failed" % failures))
-	quit(mini(failures, 1))
+	_clear(DIRECTORY)
+	_finish("Backpack")
 
 
 func _shown(panel: Node, container: String) -> Array:
@@ -107,15 +100,6 @@ func _shown(panel: Node, container: String) -> Array:
 
 func _visible_slots(panel: Node) -> int:
 	return panel.get_node(^"%Grid").get_children().filter(func(slot: Control) -> bool: return slot.visible).size()
-
-
-func _press(action: StringName) -> void:
-	for down: bool in [true, false]:
-		var event := InputEventAction.new()
-		event.action = action
-		event.pressed = down
-		Input.parse_input_event(event)
-		await _wait()
 
 
 func _swipe(panel: Node, distance: float) -> void:
@@ -131,16 +115,3 @@ func _swipe(panel: Node, distance: float) -> void:
 func _wait() -> void:
 	for i in 3:
 		await process_frame
-
-
-func _clear() -> void:
-	if DirAccess.dir_exists_absolute(DIRECTORY):
-		for file in DirAccess.get_files_at(DIRECTORY):
-			DirAccess.remove_absolute(DIRECTORY.path_join(file))
-		DirAccess.remove_absolute(DIRECTORY)
-
-
-func _check(passed: bool, what: String) -> void:
-	print("%s  %s" % ["ok  " if passed else "FAIL", what])
-	if not passed:
-		failures += 1
