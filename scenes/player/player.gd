@@ -5,8 +5,8 @@ const DIRECTION_ANGLE := TAU / 8.0
 const DIRECTIONS := ["e", "se", "s", "sw", "w", "nw", "n", "ne"]
 const FOOTSTEP_FRAMES := [1, 5]
 
-@export var walk_speed: float = 160.0
-## Pixels per second squared. Full speed arrives in about a tenth of a second.
+@export var walk_speed: float = 320.0
+## Pixels per second squared. Full speed arrives in just under a fifth of a second.
 @export var acceleration: float = 1800.0
 @export var deceleration: float = 2400.0
 
