@@ -33,6 +33,8 @@ func _show_door() -> void:
 
 
 func _leave() -> void:
+	if WorldMap.is_opening():
+		return
 	_door.enabled = false
 	await SceneFader.fade_to_black()
 	var result := get_tree().change_scene_to_file(next_scene)

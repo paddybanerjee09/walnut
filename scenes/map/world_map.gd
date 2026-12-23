@@ -49,9 +49,10 @@ var _closing := false
 @onready var _chapter_dots: HBoxContainer = %ChapterDots
 
 
-## Fades out the running scene, pauses it, and shows the map above it.
+## Fades out the running scene, pauses it, and shows the map above it. Does
+## nothing while the scene is already fading out to somewhere else.
 static func open(tree: SceneTree) -> void:
-	if _transitioning or tree.root.has_node(^"WorldMap"):
+	if _transitioning or SceneFader.is_going_dark() or tree.root.has_node(^"WorldMap"):
 		return
 	_transitioning = true
 	await SceneFader.fade_to_black(FADE_OUT)

@@ -145,6 +145,32 @@ func _run() -> void:
 		await _until(func() -> bool: return profile.item_count(&"coin") == 6)
 	_check(profile.item_count(&"coin") == 6 and profile.put_down.is_empty(), "and can be picked up again")
 
+	# Fades that meet. Loop the door back to this room, as it leads nowhere yet.
+	var fader := root.get_node(^"SceneFader")
+	var map: Variant = load("res://scenes/map/world_map.gd")
+	room.next_scene = TREEHOUSE
+	map.open(self)
+	room._leave()
+	await _until(func() -> bool: return root.has_node(^"WorldMap"))
+	_check(root.has_node(^"WorldMap") and current_scene == room and not map.is_opening(), "the door waits while the map opens")
+	if root.has_node(^"WorldMap"):
+		root.get_node(^"WorldMap").close()
+	await _until(func() -> bool: return not root.has_node(^"WorldMap"))
+	room._leave()
+	map.open(self)
+	_check(not map.is_opening(), "the map stays shut while leaving through the door")
+	var old_room := room.get_instance_id()
+	await _until(func() -> bool: return current_scene != null and current_scene.get_instance_id() != old_room)
+	_check(current_scene != null and current_scene.get_instance_id() != old_room and not paused, "the door leads on")
+	map.open(self)
+	fader.fade_to_black(0.1)
+	await _until(func() -> bool: return not map.is_opening())
+	_check(not map.is_opening() and root.has_node(^"WorldMap"), "an interrupted fade doesn't lock the map")
+	if root.has_node(^"WorldMap"):
+		root.get_node(^"WorldMap").close()
+	await _until(func() -> bool: return not root.has_node(^"WorldMap"))
+	await create_timer(0.6).timeout
+
 	profiles.save()
 	_clear()
 	print("Treehouse: %s" % ("all passed" if failures == 0 else "%d failed" % failures))
