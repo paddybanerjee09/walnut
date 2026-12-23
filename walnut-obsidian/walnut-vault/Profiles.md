@@ -23,8 +23,9 @@ Each profile is a JSON file at `user://profiles/<id>.json`.
 
 ## Behaviour
 
-- **Saving:** a changed profile saves at the end of the frame, and again on exit if anything is left.
-- **Damaged saves:** each save keeps the one before it as `.bak`, which loads if the latest is damaged. If neither can be read, both are renamed with `.unreadable-<time>` and the test profile starts fresh.
+- **Saving:** a changed profile saves at the end of the frame, and again on exit if anything is left. Each save is read back before it replaces the old one, because a full disk reports no error.
+- **Failed saves:** the changes stay in memory and are tried again on the next change, on switching profiles and on exit. Switching is refused until they are saved. If nothing can be written at the first launch, the game plays on without a file.
+- **Damaged saves:** each save keeps the one before it as `.bak`, which loads if the latest is damaged. The next save then renames the damaged file with `.unreadable-<time>` and leaves the good `.bak` alone. If neither can be read, both are renamed with `.unreadable-<time>` and the test profile starts fresh.
 - **Resuming:** the title continues in `last_scene`, at that scene's normal entrance. Any scene containing the player records itself as `last_scene`.
 - **Intro:** a profile sees the intro once. `skip_intro` on the title screen is on during development and skips it for everyone. To see the intro again, turn that off and delete the profile's file and its `.bak`.
 - **Password:** it keeps siblings out of each other's games and is not real security. An empty password means no lock.

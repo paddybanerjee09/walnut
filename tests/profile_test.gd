@@ -61,14 +61,44 @@ func _run() -> void:
 	store = _new_store()
 	_check(store.current.item_count(&"coin") == 5 and store.current.item_count(&"gem") == 0, "a damaged save falls back to the previous one")
 	store.current.add_item(&"coin")
+	store.save()
+	_check(store._parse(DIRECTORY.path_join("test.json.bak"), "test") != null, "a damaged save never replaces the good backup")
+	_check(_unreadable().size() == 1, "the damaged save is kept")
 	store.free()
 
 	_overwrite("test.json", '{"version": 99}')
 	_overwrite("test.json.bak", "")
 	store = _new_store()
 	_check(store.current.backpack == {&"booklet": 1}, "an unreadable save starts fresh")
-	var kept := Array(DirAccess.get_files_at(DIRECTORY)).filter(func(file: String) -> bool: return "unreadable" in file)
-	_check(kept.size() == 2, "unreadable saves are kept")
+	_check(_unreadable().size() == 3, "unreadable saves are kept")
+
+	# A folder where the temporary file goes makes every save fail.
+	var blocker := DIRECTORY.path_join("test.json.tmp")
+	print("Save errors are expected below.")
+	DirAccess.make_dir_absolute(blocker)
+	store.current.add_item(&"coin")
+	await _wait()
+	_check(not store.save(), "a failed save is reported")
+	_check(not store.open("sibling") and store.current.id == "test", "switching is refused while changes can't be saved")
+	DirAccess.remove_absolute(blocker)
+	store.current.add_item(&"gem")
+	await _wait()
+	var saved: Profile = store._read("test")
+	_check(saved.item_count(&"coin") == 1 and saved.item_count(&"gem") == 1, "autosave recovers after a failed save")
+
+	DirAccess.rename_absolute(DIRECTORY.path_join("sibling.json"), DIRECTORY.path_join("sibling.json.bak"))
+	_check(store.list().size() == 2, "a profile with only its backup is listed")
+	_check(store.create("sibling", "New", &"owl") == null, "and its id is still taken")
+	store.free()
+	_clear()
+
+	DirAccess.make_dir_recursive_absolute(blocker)
+	store = _new_store()
+	_check(store.current != null and store.current.item_count(&"booklet") == 1, "the game still starts when nothing can be saved")
+	DirAccess.remove_absolute(blocker)
+	store.current.add_item(&"coin")
+	await _wait()
+	_check(store._read("test") != null and store._read("test").item_count(&"coin") == 1, "and saves once it can")
 	store.free()
 
 	_clear()
@@ -81,6 +111,15 @@ func _new_store() -> Node:
 	store.directory = DIRECTORY
 	root.add_child(store)
 	return store
+
+
+func _wait() -> void:
+	for i in 2:
+		await process_frame
+
+
+func _unreadable() -> Array:
+	return Array(DirAccess.get_files_at(DIRECTORY)).filter(func(file: String) -> bool: return "unreadable" in file)
 
 
 func _overwrite(file_name: String, text: String) -> void:
