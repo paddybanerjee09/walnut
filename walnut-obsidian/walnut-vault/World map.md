@@ -46,7 +46,7 @@ The 2026-11-23 version was a three-quarter-view valley in the title screen's sty
 
 ## Fonts
 
-The map theme uses two SIL OFL fonts from Google Fonts, staged in `assets/staging/fonts/` with their licence files:
+The map theme, `res://scenes/ui/parchment_theme.tres`, is shared with the [[Backpack]]. It uses two SIL OFL fonts from Google Fonts, staged in `assets/staging/fonts/` with their licence files:
 
 - **Rye** is a Victorian woodtype face for headings. It covers the level title, Lessons, the chapter title, the resource and reward numbers, and the medallion numbers. Labels opt in with the `HeadingLabel` theme type variation. `MapMarker` draws its number with `get_theme_font(&"font", &"HeadingLabel")`.
 - **Caligo** is the theme's `default_font` and the Button font, following the UI bible (Caligo is the primary UI font and is also the project-wide default via `gui/theme/custom_font`). It covers buttons, the subject, description, difficulty, and medallion names. It replaced IM Fell English on 2026-12-06; body sizes were tuned for IM Fell and may need another pass.

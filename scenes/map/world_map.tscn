@@ -9,8 +9,7 @@
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/two-coins.svg" id="7_coins"]
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/cut-diamond.svg" id="8_gems"]
 [ext_resource type="Texture2D" path="res://assets/staging/map/icons/open-book.svg" id="9_book"]
-[ext_resource type="FontFile" path="res://assets/staging/fonts/Rye-Regular.ttf" id="10_heading_font"]
-[ext_resource type="FontFile" path="res://assets/staging/fonts/Caligo.ttf" id="11_body_font"]
+[ext_resource type="Theme" path="res://scenes/ui/parchment_theme.tres" id="12_theme"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
 bg_color = Color(0.204, 0.129, 0.102, 0.94)
@@ -29,25 +28,6 @@ content_margin_left = 20.0
 content_margin_right = 20.0
 content_margin_top = 8.0
 content_margin_bottom = 8.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_track"]
-bg_color = Color(0.341, 0.204, 0.125, 1)
-border_color = Color(0.204, 0.129, 0.102, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xp_fill"]
-bg_color = Color(0.992, 0.686, 0.161, 1)
-corner_radius_top_left = 5
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_radius_bottom_left = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_energy_fill"]
 bg_color = Color(0.984, 0.929, 0.518, 1)
@@ -93,91 +73,6 @@ corner_radius_top_right = 5
 corner_radius_bottom_right = 5
 corner_radius_bottom_left = 5
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
-bg_color = Color(0.957, 0.545, 0.216, 1)
-border_color = Color(0.204, 0.129, 0.102, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 5
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-content_margin_left = 16.0
-content_margin_right = 16.0
-content_margin_top = 8.0
-content_margin_bottom = 8.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
-bg_color = Color(0.992, 0.686, 0.161, 1)
-border_color = Color(0.204, 0.129, 0.102, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 5
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-content_margin_left = 16.0
-content_margin_right = 16.0
-content_margin_top = 8.0
-content_margin_bottom = 8.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_pressed"]
-bg_color = Color(0.878, 0.388, 0.075, 1)
-border_color = Color(0.204, 0.129, 0.102, 1)
-border_width_left = 3
-border_width_top = 5
-border_width_right = 3
-border_width_bottom = 3
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-content_margin_left = 16.0
-content_margin_right = 16.0
-content_margin_top = 8.0
-content_margin_bottom = 8.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_disabled"]
-bg_color = Color(0.569, 0.522, 0.443, 1)
-border_color = Color(0.341, 0.204, 0.125, 1)
-border_width_left = 3
-border_width_top = 3
-border_width_right = 3
-border_width_bottom = 5
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-content_margin_left = 16.0
-content_margin_right = 16.0
-content_margin_top = 8.0
-content_margin_bottom = 8.0
-
-[sub_resource type="Theme" id="Theme_map"]
-default_font = ExtResource("11_body_font")
-Button/colors/font_color = Color(0.204, 0.129, 0.102, 1)
-Button/colors/font_hover_color = Color(0.204, 0.129, 0.102, 1)
-Button/colors/font_pressed_color = Color(0.204, 0.129, 0.102, 1)
-Button/colors/font_focus_color = Color(0.204, 0.129, 0.102, 1)
-Button/colors/font_disabled_color = Color(0.898, 0.867, 0.725, 1)
-Button/font_sizes/font_size = 22
-Button/fonts/font = ExtResource("11_body_font")
-Button/styles/normal = SubResource("StyleBoxFlat_button")
-Button/styles/hover = SubResource("StyleBoxFlat_button_hover")
-Button/styles/pressed = SubResource("StyleBoxFlat_button_pressed")
-Button/styles/disabled = SubResource("StyleBoxFlat_button_disabled")
-Button/styles/focus = SubResource("StyleBoxFlat_button_hover")
-Label/colors/font_color = Color(0.204, 0.129, 0.102, 1)
-Label/font_sizes/font_size = 19
-HeadingLabel/base_type = &"Label"
-HeadingLabel/fonts/font = ExtResource("10_heading_font")
-ProgressBar/styles/background = SubResource("StyleBoxFlat_track")
-ProgressBar/styles/fill = SubResource("StyleBoxFlat_xp_fill")
-
 [node name="WorldMap" type="CanvasLayer"]
 process_mode = 3
 layer = 50
@@ -192,7 +87,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_map")
+theme = ExtResource("12_theme")
 
 [node name="Backdrop" type="ColorRect" parent="Root"]
 layout_mode = 1
