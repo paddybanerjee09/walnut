@@ -12,7 +12,7 @@
 ## Profiles and backpack
 
 - [[Profiles]] records the separate saved playthroughs. The data and saving work with one test profile; there is no profile screen yet.
-- [[Backpack]] records the agreed backpack design. Only its saved contents are built.
+- [[Backpack]] records the backpack. The panel (B or the button beside Map) shows items, quest items and pages. Picking up and using items is not built yet.
 
 ## Scene transitions
 

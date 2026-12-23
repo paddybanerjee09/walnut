@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" path="res://scenes/backpack/item.gd" id="1_item"]
+[ext_resource type="Texture2D" path="res://assets/potions/speed.png" id="2_icon"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_icon"]
+atlas = ExtResource("2_icon")
+region = Rect2(231, 281, 600, 600)
+
+[resource]
+script = ExtResource("1_item")
+id = &"potion_speed"
+title = "Speed Potion"
+description = "One sip and your feet want to run!"
+icon = SubResource("AtlasTexture_icon")

@@ -1098,6 +1098,60 @@
       "license": "UNVERIFIED: no license metadata in the file and no license text in the repo. Confirm commercial-use terms before promoting out of staging",
       "attribution": "Unknown until the license is confirmed",
       "usage": "Primary UI font per the UI bible: project-wide default (gui/theme/custom_font) for dialogue, buttons and main text; world map default_font and Button font"
+    },
+    {
+      "path": "assets/staging/backpack/icons/backpack.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/backpack.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/backpack.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Backpack\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Backpack button and panel heading. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/notebook.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/notebook.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/notebook.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Notebook\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder icon for the booklet item. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/key.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/key.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/key.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Key\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder icon for the door key item. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/potions/speed.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the speed potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/potions/strength.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the strength potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/potions/invisible.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the invisible potion in the backpack, cropped in Godot"
     }
   ]
 }

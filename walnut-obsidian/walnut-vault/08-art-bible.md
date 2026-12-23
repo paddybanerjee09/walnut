@@ -267,7 +267,8 @@ The values below are representative RGB samples from the supplied _TR’s Palett
 |Small creatures|40–64 px tall|80–128 px-tall silhouette, with room for animation|
 |Ground tiles, if using a tilemap|64 × 64 px per cell|128 × 128 px per cell at 2×, with the tilemap scaled accordingly|
 |Dropped items|24–32 px across|64 × 64 px transparent canvas|
-|Inventory and HUD icons|32–40 px across|80 × 80 px transparent canvas|
+|HUD icons|32–40 px across|80 × 80 px transparent canvas|
+|Backpack item icons|72 px across in a 96 px slot, 190 px in the details|384 × 384 px transparent canvas|
 |Dialogue portraits|128–192 px across|384 × 384 px transparent canvas|
 |World props|Crate around 48–64 px wide, door around 120–140 px tall|2× the intended size, preserving proportions|
 |Full-screen title or menu background|1280 × 720 px|1920 × 1080 px at 16:9|

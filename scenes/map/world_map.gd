@@ -62,6 +62,11 @@ static func open(tree: SceneTree) -> void:
 	SceneFader.fade_from_black(FADE_IN)
 
 
+## True while the screen is fading into the map.
+static func is_opening() -> bool:
+	return _transitioning
+
+
 static func is_unlocked(levels: Array[MapLevel], index: int) -> bool:
 	return index == 0 or levels[index - 1].id in Profiles.current.completed_levels
 

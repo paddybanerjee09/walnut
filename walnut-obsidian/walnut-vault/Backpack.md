@@ -1,6 +1,6 @@
 # Backpack
 
-Status: designed with the user on 2026-12-22. Only the saved contents exist, in [[Profiles]]. The panel, button, pickups and item use are not built.
+Status: the panel, its button and the saved contents work. Pickups, auto-walk, item use and putting items down are designed but not built, so the Use button is disabled. The contents are saved by [[Profiles]].
 
 The backpack holds the puzzle and quest items the player carries through the whole story. `GLOSSARY.md` defines the terms.
 
@@ -19,6 +19,24 @@ The backpack holds the puzzle and quest items the player carries through the who
 - With the limit on and the backpack full, items stay where they are and the button shakes. Items other than quest items can be put down in walking scenes.
 - The button sits next to the Map button and uses the Game Icons backpack. B opens and closes the panel. The button is hidden on the title, in cinematics and on the map.
 - Every action has to work without reading. Each item has a place for a voice clip.
+
+## Code
+
+Everything is in `res://scenes/backpack/`.
+
+- `Backpack.open(get_tree())` shows the panel. It does nothing if the game is already paused or the map is opening.
+- `backpack_button.tscn` is the on-screen button. Add it to every walking scene and close-up. It also handles the `open_backpack` action (B).
+- `items/<id>.tres` holds one item: id, title, description, icon, tint, whether it's a quest item, and a voice clip. To add an item, duplicate one and make the file name match its id.
+- `backpack_settings.tres` holds `limit_enabled` and `slot_count`. A limit lower than the number of items carried still shows them all.
+- The panel and the map share `res://scenes/ui/parchment_theme.tres`.
+
+The booklet, key, coin and gem use tinted Game Icons as placeholders. The potions use the team's art. Item descriptions are placeholder text. See `asset-manifest.json`.
+
+## Tests
+
+`godot --headless --path . --script res://tests/backpack_test.gd`
+
+Validated in Godot 4.7.2 on 2026-12-22 with the tests and rendered frames at 1280 × 720. Swiping was tested with simulated touches. Phones, tablets and browser exports remain untested.
 
 ## Interacting
 
