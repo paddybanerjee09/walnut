@@ -5,7 +5,7 @@ const TREEHOUSE := "res://scenes/treehouse.tscn"
 const PROMPT_DIM := 0.6
 const PROMPT_PULSE := 1.4
 
-## Skips the intro cinematic and starts in the treehouse. Turn off to watch it.
+## Skips the intro cinematic. Turn off to play it for profiles that haven't seen it.
 @export var skip_intro := true
 
 ## Shot 0 instances this scene for its opening frame and turns this off.
@@ -42,8 +42,8 @@ func _start_adventure() -> void:
 		return
 
 	starting_intro = true
-	if skip_intro:
-		_skip_to_treehouse()
+	if skip_intro or Profiles.current.intro_seen:
+		_resume()
 		return
 
 	var scene := load(INTRO_CINEMATIC) as PackedScene
@@ -63,12 +63,12 @@ func _start_adventure() -> void:
 		push_error("Unable to start the intro: %s" % error_string(result))
 
 
-func _skip_to_treehouse() -> void:
+## Continues in the last walking scene, or the treehouse for a new profile.
+func _resume() -> void:
 	var fade := create_tween()
 	fade.tween_property(music, "volume_db", -40.0, SceneFader.DEFAULT_FADE_OUT)
-	await SceneFader.fade_to_black()
-	var result := get_tree().change_scene_to_file(TREEHOUSE)
-	if result != OK:
+	var scene_path := Profiles.current.last_scene
+	if not scene_path.begins_with("res://") or not ResourceLoader.exists(scene_path, "PackedScene"):
+		scene_path = TREEHOUSE
+	if await SceneFader.change_scene(scene_path) != OK:
 		starting_intro = false
-		push_error("Unable to open the treehouse: %s" % error_string(result))
-	SceneFader.fade_from_black()

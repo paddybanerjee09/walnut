@@ -1,0 +1,221 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/backpack/backpack.gd" id="1_backpack"]
+[ext_resource type="Theme" path="res://scenes/ui/parchment_theme.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/staging/backpack/icons/backpack.svg" id="3_icon"]
+[ext_resource type="Resource" path="res://scenes/backpack/backpack_settings.tres" id="4_settings"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.898, 0.867, 0.725, 1)
+border_color = Color(0.341, 0.204, 0.125, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+content_margin_left = 18.0
+content_margin_right = 18.0
+content_margin_top = 18.0
+content_margin_bottom = 18.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_details"]
+bg_color = Color(0.871, 0.796, 0.58, 1)
+border_color = Color(0.341, 0.204, 0.125, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 16.0
+content_margin_right = 16.0
+content_margin_top = 16.0
+content_margin_bottom = 16.0
+
+[node name="Backpack" type="CanvasLayer"]
+process_mode = 3
+layer = 40
+script = ExtResource("1_backpack")
+settings = ExtResource("4_settings")
+
+[node name="Root" type="Control" parent="."]
+physics_interpolation_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+
+[node name="Dim" type="ColorRect" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.204, 0.129, 0.102, 0.6)
+
+[node name="Center" type="CenterContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Panel" type="PanelContainer" parent="Root/Center"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Rows" type="VBoxContainer" parent="Root/Center/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Header" type="HBoxContainer" parent="Root/Center/Panel/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Icon" type="TextureRect" parent="Root/Center/Panel/Rows/Header"]
+self_modulate = Color(0.341, 0.204, 0.125, 1)
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+texture = ExtResource("3_icon")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Title" type="Label" parent="Root/Center/Panel/Rows/Header"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 32
+text = "Backpack"
+
+[node name="CloseButton" type="Button" parent="Root/Center/Panel/Rows/Header"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(110, 52)
+layout_mode = 2
+text = "Back"
+
+[node name="Body" type="HBoxContainer" parent="Root/Center/Panel/Rows"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Left" type="VBoxContainer" parent="Root/Center/Panel/Rows/Body"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="QuestLabel" type="Label" parent="Root/Center/Panel/Rows/Body/Left"]
+layout_mode = 2
+text = "For your quest"
+
+[node name="QuestScroll" type="ScrollContainer" parent="Root/Center/Panel/Rows/Body/Left"]
+custom_minimum_size = Vector2(626, 106)
+layout_mode = 2
+vertical_scroll_mode = 0
+
+[node name="QuestRow" type="HBoxContainer" parent="Root/Center/Panel/Rows/Body/Left/QuestScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ItemsLabel" type="Label" parent="Root/Center/Panel/Rows/Body/Left"]
+layout_mode = 2
+text = "Your things"
+
+[node name="Grid" type="GridContainer" parent="Root/Center/Panel/Rows/Body/Left"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(626, 202)
+layout_mode = 2
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 6
+
+[node name="PagerSpace" type="CenterContainer" parent="Root/Center/Panel/Rows/Body/Left"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+
+[node name="Pager" type="HBoxContainer" parent="Root/Center/Panel/Rows/Body/Left/PagerSpace"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="PreviousButton" type="Button" parent="Root/Center/Panel/Rows/Body/Left/PagerSpace/Pager"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "<"
+
+[node name="PageLabel" type="Label" parent="Root/Center/Panel/Rows/Body/Left/PagerSpace/Pager"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(70, 0)
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 24
+text = "1/2"
+horizontal_alignment = 1
+
+[node name="NextButton" type="Button" parent="Root/Center/Panel/Rows/Body/Left/PagerSpace/Pager"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(80, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = ">"
+
+[node name="Details" type="PanelContainer" parent="Root/Center/Panel/Rows/Body"]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_details")
+
+[node name="Rows" type="VBoxContainer" parent="Root/Center/Panel/Rows/Body/Details"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Picture" type="TextureRect" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 190)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NameLabel" type="Label" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_type_variation = &"HeadingLabel"
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="DescriptionLabel" type="Label" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="UseButton" type="Button" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+disabled = true
+text = "Use"
+
+[node name="PutDownButton" type="Button" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+text = "Put down"

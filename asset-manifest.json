@@ -968,6 +968,199 @@
         "nw": "NORTHWEST (up-left). REAR three-quarter, walking toward upper left. See back and top of hood, cape and rear of boots. Hide eyes and chest.",
         "sw": "SOUTHWEST (down-left). FRONT three-quarter, nose left, both eyes, large top of hood, boot tops."
       }
+    },
+    {
+      "path": "assets/staging/map/icons/two-coins.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/two-coins.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/two-coins.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Two Coins\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Coin counter in the map resource bar and level reward. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/cut-diamond.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/cut-diamond.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/cut-diamond.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Cut Diamond\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Gem counter in the map resource bar. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/round-star.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/round-star.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/round-star.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Round Star\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Player level in the map resource bar. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/lightning-arc.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/lightning-arc.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/lightning-arc.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Lightning Arc\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Energy meter in the map resource bar. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/padlock.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/padlock.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/padlock.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Padlock\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Locked level medallions on the world map. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/check-mark.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/check-mark.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/check-mark.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Check Mark\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Completed level medallions on the world map. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/open-book.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/open-book.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/open-book.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Open Book\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Lesson subject on the map side panel. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/icons/scroll-unfurled.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/scroll-unfurled.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/scroll-unfurled.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Scroll Unfurled\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Temporary Map button in the treehouse. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/map/world-map.png",
+      "original_url": null,
+      "reference": "The previous Seedream world map (fal request 01a20989-72f5-7281-bf9a-c92addcdcbbf, image 1), used as a layout guide only",
+      "creator": "AI-generated with Seedream 5.0 Flash Edit (bytedance/seedream/v5/flash/edit) on fal, fal request 01a20fa4-40b1-7013-9d59-2ace9b5b79cd, image 1 of 2, 2026-11-24",
+      "license": "AI-generated Walnut project placeholder; no third-party asset imported",
+      "attribution": "Preserve reference provenance",
+      "usage": "Placeholder background for the world map scene (res://scenes/map/world_map.tscn) at 1920 x 1080: a flat, washed-out, coffee-stained parchment map",
+      "palette": [
+        "Analog",
+        "Lascaux",
+        "Green Tea",
+        "Meltwater Pulse"
+      ],
+      "generation_prompt": "Use the reference image ONLY as a layout guide for where things are. Completely re-illustrate it as a flat, top-down, old hand-inked explorer's map, like an antique treasure map drawn by a cartographer with a fountain pen and pale watercolour washes. Everything is FLAT 2D map symbols seen from directly above or as simple flat side-profile icons: mountains are small flat inked triangle peaks with hatching, forests are clusters of small round flat tree symbols, the village is a few tiny flat house icons with bunting, the treehouse is a small flat tree-with-hut icon, the hollow owl oak is a flat round tree icon with a hollow, the river is a flat pale teal ribbon with inked wave lines, paths are dotted ink lines. No 3D, no perspective, no depth, no rendered lighting, no shading volumes, no realistic foliage. Same positions as the reference: treehouse lower left, festival village upper left, signposted forest lower middle, river from snowy peaks and frozen lake at top centre down to the bottom edge with a small waterfall, owl oak right of the river. Colours very washed out, faded and desaturated: sepia ink, pale moss and sage green washes, pale faded teal, ochre and umber, small faded coral and gold accents. Heavily damaged old paper filling the whole frame: big brown coffee spills and multiple coffee-cup ring stains, tea blotches, water damage where the ink bled, foxing spots, deep fold creases in a grid, worn scuffed areas, small tears, ragged burnt edges. Rustic, ancient, nostalgic. Keep the right quarter fairly empty parchment for UI. No text, no letters, no labels, no compass rose, no border frame, no characters.",
+      "generation_settings": {
+        "image_size": "1920x1080",
+        "num_images": 2,
+        "output_format": "jpeg converted to png",
+        "chosen": "first image"
+      }
+    },
+    {
+      "path": "assets/staging/fonts/Rye-Regular.ttf",
+      "original_url": "https://fonts.google.com/specimen/Rye (file: https://github.com/google/fonts/blob/main/ofl/rye/Rye-Regular.ttf)",
+      "creator": "Nicole Fally, Sorkin Type Co",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/Rye-OFL.txt",
+      "attribution": "Keep Rye-OFL.txt with the font. No in-game credit required, but crediting is welcome",
+      "usage": "Heading font for the world map: titles, numbers and medallion numbers (HeadingLabel theme variation). Buttons now use Caligo"
+    },
+    {
+      "path": "assets/staging/fonts/IMFellEnglish-Regular.ttf",
+      "original_url": "https://fonts.google.com/specimen/IM+Fell+English (file: https://github.com/google/fonts/blob/main/ofl/imfellenglish/IMFeENrm28P.ttf)",
+      "creator": "Igino Marini",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
+      "attribution": "Keep IMFellEnglish-OFL.txt with the font. No in-game credit required, but crediting is welcome",
+      "usage": "Previously the world map body font; replaced by Caligo per the UI bible. Unused for now"
+    },
+    {
+      "path": "assets/staging/fonts/IMFellEnglish-Italic.ttf",
+      "original_url": "https://fonts.google.com/specimen/IM+Fell+English (file: https://github.com/google/fonts/blob/main/ofl/imfellenglish/IMFeENit28P.ttf)",
+      "creator": "Igino Marini",
+      "license": "SIL Open Font License 1.1 (commercial use allowed; the font may not be sold on its own; Reserved Font Name applies to modified versions)",
+      "license_file": "assets/staging/fonts/IMFellEnglish-OFL.txt",
+      "attribution": "Keep IMFellEnglish-OFL.txt with the font",
+      "usage": "Italic companion to the body font; staged, not yet used"
+    },
+    {
+      "path": "assets/staging/fonts/Caligo.ttf",
+      "original_url": null,
+      "reference": "walnut-obsidian/walnut-vault/fonts/Caligo.ttf (added to the vault by the team, see 09-ui-bible.md)",
+      "creator": "Unknown (font file carries no designer or vendor metadata)",
+      "license": "UNVERIFIED: no license metadata in the file and no license text in the repo. Confirm commercial-use terms before promoting out of staging",
+      "attribution": "Unknown until the license is confirmed",
+      "usage": "Primary UI font per the UI bible: project-wide default (gui/theme/custom_font) for dialogue, buttons and main text; world map default_font and Button font"
+    },
+    {
+      "path": "assets/staging/backpack/icons/backpack.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/backpack.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/backpack.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Backpack\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Backpack button and panel heading. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/notebook.svg",
+      "original_url": "https://game-icons.net/1x1/delapouite/notebook.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/delapouite/notebook.svg",
+      "creator": "Delapouite (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Notebook\" icon by Delapouite, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder icon for the booklet item. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/key.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/key.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/key.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Key\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder icon for the door key item. White SVG tinted in Godot"
+    },
+    {
+      "path": "assets/potions/speed.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the speed potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/potions/strength.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the strength potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/potions/invisible.png",
+      "original_url": null,
+      "reference": "Added by the team on 2026-12-06 in commit b2524bc",
+      "creator": "UNCONFIRMED: committed by LS and looks hand-drawn. Treat as human-made and never overwrite",
+      "license": "UNCONFIRMED: confirm with the team",
+      "attribution": "Unknown until the creator is confirmed",
+      "usage": "Icon for the invisible potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/crown-coin.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/crown-coin.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/crown-coin.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Crown Coin\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder for a single coin on the treehouse desk. White SVG tinted in Godot"
     }
   ]
 }

@@ -23,6 +23,13 @@ sources:
     licenses: [CC0]
     auto_import: false
 
+  - name: Google Fonts
+    domain: fonts.google.com
+    allowed: true
+    licenses: [OFL-1.1]
+    auto_import: false
+    note: Fonts only. Approved by the user on 2026-11-24. Download from the google/fonts GitHub repository and keep each family's OFL.txt beside it.
+
 policy:
   unknown_sources: reject
   missing_license: reject

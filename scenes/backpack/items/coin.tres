@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item" format=3]
+
+[ext_resource type="Script" path="res://scenes/backpack/item.gd" id="1_item"]
+[ext_resource type="Texture2D" path="res://assets/staging/map/icons/two-coins.svg" id="2_icon"]
+[ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-01/audio/coin-contact.mp3" id="3_sound"]
+
+[resource]
+script = ExtResource("1_item")
+id = &"coin"
+title = "Coin"
+description = "Shiny and round. You can spend these."
+icon = ExtResource("2_icon")
+pickup_sound = ExtResource("3_sound")
+tint = Color(0.910, 0.588, 0.153, 1)

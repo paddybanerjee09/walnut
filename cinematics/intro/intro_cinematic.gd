@@ -94,6 +94,8 @@ func _advance(index: int, previous: Control, path: String, requested: Error) -> 
 		var result := get_tree().change_scene_to_packed(scene)
 		if result != OK:
 			push_error("Unable to enter the treehouse after the intro: %s" % error_string(result))
+		else:
+			Profiles.current.mark_intro_seen()
 		SceneFader.fade_from_black(dip.get("fade_in", 0.0))
 		return
 	previous.hide()

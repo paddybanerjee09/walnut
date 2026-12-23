@@ -10,6 +10,10 @@ The `SceneFader` autoload at `res://scenes/transitions/scene_fader.gd` draws scr
 | Crossfade | One sequence changes plate or camera, such as the beats of the Shot 7 montage. | `SceneFader.crossfade(duration)` immediately before the change |
 | Black dip | The two places don't connect on screen, such as the valley doorway and the room inside. | `await SceneFader.fade_to_black()`, swap, then `SceneFader.fade_from_black()` |
 
+Starting a black fade replaces the one running, and whoever was awaiting the old one carries on at once. `SceneFader.is_going_dark()` is true from the start of a fade to black until the screen starts to clear. The [[World map]] won't open during that time, and the treehouse door waits while the map is opening.
+
+`await SceneFader.change_scene(path)` does the whole black dip into another scene file, and returns the error if it couldn't open.
+
 `SceneFader.cover()` shows black at once for scenes that already faded out themselves. The crossfade holds the last drawn frame on top and dissolves it, so pose changes on one camera should stay hard cuts to avoid ghosting.
 
 ## Cinematic introduction

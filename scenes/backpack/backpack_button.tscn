@@ -1,0 +1,52 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/backpack/backpack_button.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/staging/backpack/icons/backpack.svg" id="2_icon"]
+[ext_resource type="Theme" path="res://scenes/ui/hud_button_theme.tres" id="3_theme"]
+
+[node name="BackpackButton" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_script")
+
+[node name="Button" type="Button" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -252.0
+offset_top = 16.0
+offset_right = -160.0
+offset_bottom = 64.0
+grow_horizontal = 0
+focus_mode = 0
+theme = ExtResource("3_theme")
+tooltip_text = "Backpack"
+text = "(B)"
+icon = ExtResource("2_icon")
+
+[node name="Hand" type="Button" parent="."]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -332.0
+offset_top = 16.0
+offset_right = -264.0
+offset_bottom = 84.0
+grow_horizontal = 0
+focus_mode = 0
+theme = ExtResource("3_theme")
+
+[node name="Icon" type="TextureRect" parent="Hand"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PickupSound" type="AudioStreamPlayer" parent="."]

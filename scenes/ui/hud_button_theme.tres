@@ -1,0 +1,45 @@
+[gd_resource type="Theme" format=3]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_normal"]
+bg_color = Color(0.341, 0.204, 0.125, 0.92)
+border_color = Color(0.686, 0.475, 0.059, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 12.0
+content_margin_right = 14.0
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.537, 0.314, 0.196, 0.95)
+border_color = Color(0.992, 0.686, 0.161, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 12.0
+content_margin_right = 14.0
+content_margin_top = 6.0
+content_margin_bottom = 6.0
+
+[resource]
+Button/colors/font_color = Color(0.945, 0.867, 0.729, 1)
+Button/colors/font_hover_color = Color(0.992, 0.776, 0.298, 1)
+Button/colors/font_pressed_color = Color(0.992, 0.776, 0.298, 1)
+Button/colors/icon_normal_color = Color(0.945, 0.867, 0.729, 1)
+Button/colors/icon_hover_color = Color(0.992, 0.776, 0.298, 1)
+Button/constants/icon_max_width = 28
+Button/font_sizes/font_size = 20
+Button/styles/normal = SubResource("StyleBoxFlat_normal")
+Button/styles/hover = SubResource("StyleBoxFlat_hover")
+Button/styles/pressed = SubResource("StyleBoxFlat_hover")
