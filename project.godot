@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 _mcp_game_helper="*res://addons/godot_ai/runtime/game_helper.gd"
 SceneFader="*res://scenes/transitions/scene_fader.gd"
+Profiles="*res://scenes/profiles/profile_store.gd"
 
 [display]
 

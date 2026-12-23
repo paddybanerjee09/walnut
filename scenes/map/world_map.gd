@@ -15,14 +15,10 @@ const CHAPTER_COUNT := 5
 const DIFFICULTY_NAMES := ["Easy", "Medium", "Hard"]
 const DIFFICULTY_COLORS := [Color("#59803F"), Color("#E89627"), Color("#CB513F")]
 
-## Placeholder progress until the save system exists. Completed level ids
-## unlock the next level along the trail.
-static var completed_levels: Array[StringName] = []
+## Placeholder values that nothing changes yet.
 static var player_level := 1
 static var player_xp := 0.35
 static var energy := 5
-static var coins := 0
-static var gems := 0
 
 static var _transitioning := false
 
@@ -67,7 +63,7 @@ static func open(tree: SceneTree) -> void:
 
 
 static func is_unlocked(levels: Array[MapLevel], index: int) -> bool:
-	return index == 0 or levels[index - 1].id in completed_levels
+	return index == 0 or levels[index - 1].id in Profiles.current.completed_levels
 
 
 func _ready() -> void:
@@ -113,7 +109,7 @@ func _build_chapter() -> void:
 		var marker := MapMarker.new()
 		marker.level = level
 		marker.number = i + 1
-		if level.id in completed_levels:
+		if level.id in Profiles.current.completed_levels:
 			marker.state = MapMarker.State.COMPLETED
 		elif is_unlocked(chapter.levels, i):
 			marker.state = MapMarker.State.AVAILABLE
@@ -223,8 +219,8 @@ func _refresh_resources() -> void:
 	_level_label.text = str(player_level)
 	_xp_bar.value = player_xp
 	_energy_bar.value = energy
-	_coins_label.text = str(coins)
-	_gems_label.text = str(gems)
+	_coins_label.text = str(Profiles.current.item_count(&"coin"))
+	_gems_label.text = str(Profiles.current.item_count(&"gem"))
 
 
 func _dot_style(active: bool) -> StyleBoxFlat:

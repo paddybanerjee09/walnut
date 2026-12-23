@@ -3,6 +3,7 @@
 ## Autoloads
 
 - `SceneFader` (`res://scenes/transitions/scene_fader.gd`) draws black dips and crossfades above every scene. See [[Scene transitions]].
+- `Profiles` (`res://scenes/profiles/profile_store.gd`) loads and saves the playthrough. `Profiles.current` holds the backpack and progress. See [[Profiles]].
 - `_mcp_game_helper` belongs to the Godot AI editor plugin.
 
 ## Overlays

@@ -8,7 +8,7 @@ Press **M** or the temporary **Map (M)** button in the treehouse to open it. Pre
 
 | Part | What it shows |
 | --- | --- |
-| Resource bar | Player level and experience, energy, coins, and gems. All five are placeholder values. |
+| Resource bar | Player level and experience, energy, coins, and gems. Coins and gems come from the [[Backpack]]; the rest are placeholder values. |
 | Back button | Closes the map. |
 | Map | `assets/staging/map/world-map.png` covers the screen. It is a 1920 × 1080 Seedream 5.0 Flash placeholder: a flat, washed-out parchment map with coffee stains. See [[#Map background]]. Medallions sit on landmarks, and a dashed trail joins them in level order. |
 | Medallions | Orange with the level number when available, sage green with a tick when complete, and taupe with a padlock when locked. The selected medallion pulses with an amber halo. |
@@ -34,7 +34,7 @@ These levels are boilerplate drawn from the intro. Only the treehouse has a scen
 - `MapLevel` (`res://scenes/map/map_level.gd`) holds one level: id, title, subject, description, map position, difficulty, coin reward, lesson count, and scene path. `map_position` is a fraction of the map image, so a medallion stays on its landmark at any screen size.
 - `MapChapter` (`res://scenes/map/map_chapter.gd`) holds a chapter title and its ordered levels.
 - `res://scenes/map/chapters/chapter_1.tres` holds Chapter 1. Edit levels in the Inspector, or add a level by appending a `MapLevel` to `levels`.
-- A level unlocks once the level before it appears in `WorldMap.completed_levels`. That list and the resource bar values are static variables that reset when the game restarts. The save system should replace them.
+- A level unlocks once the level before it appears in the current profile's `completed_levels`. See [[Profiles]]. Player level, experience and energy are still static placeholders.
 
 ## Map background
 

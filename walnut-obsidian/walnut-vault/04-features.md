@@ -3,11 +3,16 @@
 ## Title screen
 
 - Status: Any key, mouse click, tap, or gamepad button starts the opening shot of the [[Cinematic introduction]]. A pulsing "Press anywhere to start your adventure" prompt replaces the Play button.
-- Skip flag: `skip_intro` on the TitleScreen root (`res://scenes/titlescreen.gd`) is on by default during development. When it is on, starting dips through black straight into the playable [[Treehouse interior]]. Turn it off in the Inspector to watch the [[Cinematic introduction]].
+- Skip flag: `skip_intro` on the TitleScreen root (`res://scenes/titlescreen.gd`) is on by default during development. When it is on, starting dips through black straight into the profile's last walking scene, or the playable [[Treehouse interior]] for a new profile. Profiles that have seen the intro always do this. Turn it off in the Inspector to watch the [[Cinematic introduction]].
 - Startup scene: `res://scenes/titlescreen.tscn`. The title layout targets the project's 1280 × 720 viewport.
 - Art: The valley follows the supplied treehouse reference, with the original lettering omitted. The title scene frames the top 1536 × 864 pixels of the original valley image for 16:9. The separate medieval wordmark uses pointed gold lettering with a deep pine teal outline. See [[08-art-bible]] and `asset-manifest.json` for palette and provenance.
 - [[Title screen ambience]] records the canopy sway, cloud drift, river glints, doorway glow, magic motes, falling leaves, and wordmark gleam.
 - The prototype track `WalnutProjectSongProto1.mp3` replaces the earlier looping Ogg track. The title's Music player loops it through `parameters/looping`. Starting carries it into the opening shot and fades it out over the three-second transition.
+
+## Profiles and backpack
+
+- [[Profiles]] records the separate saved playthroughs. The data and saving work with one test profile; there is no profile screen yet.
+- [[Backpack]] records the agreed backpack design. Only its saved contents are built.
 
 ## Scene transitions
 

@@ -21,6 +21,9 @@ var changing_animation := false
 
 func _ready() -> void:
 	sprite.frame_changed.connect(_on_frame_changed)
+	# A scene with the player in it is where the profile resumes.
+	if owner:
+		Profiles.current.visit(owner.scene_file_path)
 
 
 func _physics_process(delta: float) -> void:
