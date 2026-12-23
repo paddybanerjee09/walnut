@@ -62,3 +62,33 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_hover")
 tooltip_text = "Backpack"
 text = "(B)"
 icon = ExtResource("2_icon")
+
+[node name="Hand" type="Button" parent="."]
+visible = false
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -332.0
+offset_top = 16.0
+offset_right = -264.0
+offset_bottom = 84.0
+grow_horizontal = 0
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_hover")
+
+[node name="Icon" type="TextureRect" parent="Hand"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = -8.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PickupSound" type="AudioStreamPlayer" parent="."]

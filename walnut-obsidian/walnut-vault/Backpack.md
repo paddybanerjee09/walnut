@@ -1,6 +1,6 @@
 # Backpack
 
-Status: the panel, its button and the saved contents work. Pickups, auto-walk, item use and putting items down are designed but not built, so the Use button is disabled. The contents are saved by [[Profiles]].
+Status: built, and playable in the [[Treehouse interior]]. The contents are saved by [[Profiles]], and [[Interactions]] covers picking up and using items in the world.
 
 The backpack holds the puzzle and quest items the player carries through the whole story. `GLOSSARY.md` defines the terms.
 
@@ -16,7 +16,7 @@ The backpack holds the puzzle and quest items the player carries through the who
 - Its own scene, shown over the dimmed, paused scene without a black dip. Slots on the left; picture, name, short friendly description and Use button on the right.
 - 12 slots per page, with left and right buttons, a page marker, and swiping on touchscreens.
 - The slot total and whether the limit applies are Inspector settings. The limit is off by default, and pages are added as needed.
-- With the limit on and the backpack full, items stay where they are and the button shakes. Items other than quest items can be put down in walking scenes.
+- With the limit on and the backpack full, items stay where they are and the button shakes. Items other than quest items can then be put down in walking scenes, a whole stack at a time.
 - The button sits next to the Map button and uses the Game Icons backpack. B opens and closes the panel. The button is hidden on the title, in cinematics and on the map.
 - Every action has to work without reading. Each item has a place for a voice clip.
 
@@ -42,7 +42,7 @@ Validated in Godot 4.7.2 on 2026-12-22 with the tests and rendered frames at 128
 
 - **Walking scenes:** hovering shows the label and a click walks the player over. On touchscreens the first tap shows the label and the second walks. Movement input cancels the walk.
 - **Close-up scenes:** items go straight into the backpack.
-- **Using items:** mainly, clicking something locked opens the backpack to ask what could help. Players can also take an item in hand first. A wrong item is never used up.
+- **Using items:** mainly, clicking something locked opens the backpack to ask what could help. Players can also press Use first to take an item in hand; it shows beside the button, and clicking it puts it away. A wrong item is never used up.
 
 ## Treehouse
 

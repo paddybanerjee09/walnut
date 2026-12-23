@@ -6,6 +6,7 @@ extends RefCounted
 ## Change it through its methods so `changed` fires and the store saves.
 
 signal changed
+signal hand_changed
 
 ## Raise this when the saved layout changes, and upgrade old files in from_dict().
 const VERSION := 1
@@ -29,6 +30,9 @@ var unlocked: Array[StringName] = []
 var completed_levels: Array[StringName] = []
 var last_scene := ""
 var intro_seen := false
+
+## The item the player is about to use on something. Not saved.
+var in_hand: StringName
 
 
 ## Returns null when the data is damaged or comes from a newer version.
@@ -126,8 +130,33 @@ func remove_item(item: StringName, count: int = 1) -> bool:
 		backpack.erase(item)
 	else:
 		backpack[item] = left
+	if left == 0 and in_hand == item:
+		hold(&"")
 	changed.emit()
 	return true
+
+
+## Pass an empty name to put the item in hand away.
+func hold(item: StringName) -> void:
+	if in_hand != item and (item.is_empty() or item_count(item) > 0):
+		in_hand = item
+		hand_changed.emit()
+
+
+## Moves a whole stack into the world. Returns its record, or an empty one.
+func put_down_item(item: StringName, scene: String, position: Vector2) -> Dictionary:
+	var count := item_count(item)
+	if not remove_item(item, count):
+		return {}
+	var entry := {"item": item, "count": count, "scene": scene, "position": position}
+	put_down.append(entry)
+	changed.emit()
+	return entry
+
+
+func forget_put_down(entry: Dictionary) -> void:
+	put_down.erase(entry)
+	changed.emit()
 
 
 func mark_collected(pickup: StringName) -> void:

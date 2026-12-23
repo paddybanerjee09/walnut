@@ -13,6 +13,7 @@ const FOLDER := "res://scenes/backpack/items"
 @export var tint := Color.WHITE
 ## Needed for the story, so it always fits in the backpack.
 @export var is_quest_item := false
+@export var pickup_sound: AudioStream
 ## Reads the title and description aloud. Empty until voiceovers exist.
 @export var voice: AudioStream
 

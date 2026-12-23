@@ -3,7 +3,8 @@ extends CanvasLayer
 ## The backpack panel. Shows what the current profile is carrying.
 ##
 ## Open it over any scene with `Backpack.open(get_tree())`. The scene
-## underneath stays visible and pauses until the panel closes.
+## underneath stays visible and pauses until the panel closes. Pass a lock to
+## ask which item could help with it.
 
 const SCENE := "res://scenes/backpack/backpack.tscn"
 const SLOT := preload("res://scenes/backpack/backpack_slot.tscn")
@@ -16,6 +17,8 @@ var _things: Array[Item] = []
 var _quest_items: Array[Item] = []
 var _selected: Item
 var _page := 0
+var _lock: Lock
+var _was_paused := false
 var _swipe_index := -1
 var _swipe_start := Vector2.ZERO
 
@@ -29,19 +32,29 @@ var _swipe_start := Vector2.ZERO
 @onready var _picture: TextureRect = %Picture
 @onready var _name_label: Label = %NameLabel
 @onready var _description_label: Label = %DescriptionLabel
+@onready var _use_button: Button = %UseButton
+@onready var _put_down_button: Button = %PutDownButton
 
 
-## Does nothing if something else already paused the game, such as the map.
-static func open(tree: SceneTree) -> void:
-	if tree.paused or WorldMap.is_opening():
+## Does nothing while the backpack or map is already up. A close-up keeps the
+## game paused underneath.
+static func open(tree: SceneTree, lock: Lock = null) -> void:
+	if tree.root.has_node(^"Backpack") or tree.root.has_node(^"WorldMap") or WorldMap.is_opening():
 		return
-	tree.root.add_child((load(SCENE) as PackedScene).instantiate())
+	var panel := (load(SCENE) as PackedScene).instantiate() as Backpack
+	panel._lock = lock
+	panel._was_paused = tree.paused
+	tree.root.add_child(panel)
 	tree.paused = true
 
 
 func _ready() -> void:
 	name = &"Backpack"
+	if _lock:
+		%Title.text = "What could help here?"
 	%CloseButton.pressed.connect(close)
+	_use_button.pressed.connect(_use)
+	_put_down_button.pressed.connect(_put_down)
 	_dim.gui_input.connect(_on_dim_input)
 	_previous_button.pressed.connect(_turn_page.bind(-1))
 	_next_button.pressed.connect(_turn_page.bind(1))
@@ -72,7 +85,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func close() -> void:
 	if is_queued_for_deletion():
 		return
-	get_tree().paused = false
+	get_tree().paused = _was_paused
 	queue_free()
 
 
@@ -122,6 +135,31 @@ func _show_details() -> void:
 	_picture.self_modulate = _selected.tint if _selected else Color.WHITE
 	_name_label.text = _selected.title if _selected else ""
 	_description_label.text = _selected.description if _selected else "Nothing in here yet."
+	_use_button.disabled = _selected == null
+	# Putting things down only helps when space can run out.
+	_put_down_button.visible = (settings.limit_enabled and _lock == null and not _was_paused
+			and _selected != null and not _selected.is_quest_item
+			and get_tree().current_scene is WalkingScene)
+
+
+## Tries the item on the lock that asked, or takes it in hand.
+func _use() -> void:
+	if _lock == null:
+		Profiles.current.hold(_selected.id)
+		close()
+	elif _lock.try_item(_selected.id):
+		close()
+	else:
+		_description_label.text = "Hmm, that doesn't help here. Try something else!"
+		_picture.pivot_offset = _picture.size / 2.0
+		var tween := create_tween()
+		for angle: float in [0.12, -0.12, 0.08, -0.08, 0.0]:
+			tween.tween_property(_picture, "rotation", angle, 0.07)
+
+
+func _put_down() -> void:
+	(get_tree().current_scene as WalkingScene).put_down(_selected.id)
+	close()
 
 
 func _turn_page(step: int) -> void:

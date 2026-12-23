@@ -94,6 +94,7 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Title" type="Label" parent="Root/Center/Panel/Rows/Header"]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_type_variation = &"HeadingLabel"
@@ -211,3 +212,10 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 26
 disabled = true
 text = "Use"
+
+[node name="PutDownButton" type="Button" parent="Root/Center/Panel/Rows/Body/Details/Rows"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+text = "Put down"

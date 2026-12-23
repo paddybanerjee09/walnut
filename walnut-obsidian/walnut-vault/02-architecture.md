@@ -8,7 +8,7 @@
 
 ## Overlays
 
-The [[World map]] opens above the running scene instead of replacing it. `WorldMap.open()` adds the map to the root and pauses the tree, and the map runs with `process_mode` Always. Future menus that should keep the scene underneath can follow the same pattern. The [[Backpack]] does, but leaves the scene visible and skips the fade.
+The [[World map]] opens above the running scene instead of replacing it. `WorldMap.open()` adds the map to the root and pauses the tree, and the map runs with `process_mode` Always. Future menus that should keep the scene underneath can follow the same pattern. Close-ups do too; see [[Interactions]]. The [[Backpack]] does, but leaves the scene visible and skips the fade.
 
 ## Input actions
 

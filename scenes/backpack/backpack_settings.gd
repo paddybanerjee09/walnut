@@ -13,3 +13,15 @@ func slots_shown(used: int, per_page: int) -> int:
 	if limit_enabled:
 		return maxi(slot_count, used)
 	return maxi(ceili(used / float(per_page)), 1) * per_page
+
+
+## Quest items always fit, and so does more of something already carried.
+func has_room_for(profile: Profile, item: Item) -> bool:
+	if not limit_enabled or item.is_quest_item or profile.item_count(item.id) > 0:
+		return true
+	var used := 0
+	for id in profile.backpack:
+		var carried := Item.find(id)
+		if carried and not carried.is_quest_item:
+			used += 1
+	return used < slot_count

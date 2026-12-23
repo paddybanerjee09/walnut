@@ -35,3 +35,15 @@ _Avoid_: Room, overworld
 **Close-up scene**:
 A scene such as a table or puzzle where the player character is not visible and interactions happen instantly.
 _Avoid_: Puzzle screen, minigame
+
+**Lock**:
+Something in the world that one particular item opens, such as a door or an obstacle a potion gets past.
+_Avoid_: Gate, barrier
+
+**In hand**:
+The one item the player has taken out of the backpack to use on the next thing they click.
+_Avoid_: Equipped, held, active item
+
+**Put down**:
+To leave a whole stack of an item in a walking scene, where it stays until picked up again.
+_Avoid_: Drop, discard, throw away
