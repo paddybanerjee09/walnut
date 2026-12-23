@@ -38,6 +38,16 @@ func fade_from_black(duration: float = DEFAULT_FADE_IN) -> void:
 	await _fade_black(0.0, duration)
 
 
+## Changes scene behind a dip to black. Returns the error if it couldn't.
+func change_scene(path: String) -> Error:
+	await fade_to_black()
+	var result := get_tree().change_scene_to_file(path)
+	if result != OK:
+		push_error("Unable to open %s: %s" % [path, error_string(result)])
+	fade_from_black()
+	return result
+
+
 ## True from the start of a fade to black until the screen starts to clear.
 func is_going_dark() -> bool:
 	return _going_dark

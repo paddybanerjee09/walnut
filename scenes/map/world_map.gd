@@ -89,16 +89,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 ## Returns to the scene underneath, or to the home level when run directly.
 func close() -> void:
-	if _closing:
-		return
-	if _is_current_scene():
-		_go_to(HOME_SCENE)
-		return
-	_closing = true
-	await SceneFader.fade_to_black(FADE_OUT)
-	get_tree().paused = false
-	queue_free()
-	SceneFader.fade_from_black(FADE_IN)
+	_go_to(HOME_SCENE if _is_current_scene() else "")
 
 
 func _build_chapter() -> void:
@@ -106,7 +97,7 @@ func _build_chapter() -> void:
 	for i in CHAPTER_COUNT:
 		var dot := Panel.new()
 		dot.custom_minimum_size = Vector2(14, 14)
-		dot.add_theme_stylebox_override(&"panel", _dot_style(i == 0))
+		dot.add_theme_stylebox_override(&"panel", _box_style(Color("#F48B37") if i == 0 else Color("#573420"), Color("#EACD87"), 7))
 		_chapter_dots.add_child(dot)
 
 	var first_open: MapMarker
@@ -163,11 +154,12 @@ func _select(marker: MapMarker) -> void:
 
 	for child in _lessons.get_children():
 		child.queue_free()
-	var done := level.lesson_count if marker.state == MapMarker.State.COMPLETED else 0
+	var done := marker.state == MapMarker.State.COMPLETED
+	var lesson_style := _box_style(Color("#59803F") if done else Color("#34211A"), Color("#AF790F"), 4)
 	for i in level.lesson_count:
 		var square := Panel.new()
 		square.custom_minimum_size = Vector2(26, 26)
-		square.add_theme_stylebox_override(&"panel", _lesson_style(i < done))
+		square.add_theme_stylebox_override(&"panel", lesson_style)
 		_lessons.add_child(square)
 
 	match marker.state:
@@ -194,6 +186,7 @@ func _enter_selected() -> void:
 		_go_to(_selected.level.scene_path)
 
 
+## Leaves the map. An empty path returns to the scene underneath.
 func _go_to(scene_path: String) -> void:
 	if _closing:
 		return
@@ -202,9 +195,10 @@ func _go_to(scene_path: String) -> void:
 	var is_overlay := not _is_current_scene()
 	await SceneFader.fade_to_black(FADE_OUT)
 	tree.paused = false
-	var result := tree.change_scene_to_file(scene_path)
-	if result != OK:
-		push_error("Unable to open %s: %s" % [scene_path, error_string(result)])
+	if not scene_path.is_empty():
+		var result := tree.change_scene_to_file(scene_path)
+		if result != OK:
+			push_error("Unable to open %s: %s" % [scene_path, error_string(result)])
 	# The tree frees the map itself when it was the current scene.
 	if is_overlay:
 		queue_free()
@@ -229,19 +223,10 @@ func _refresh_resources() -> void:
 	_gems_label.text = str(Profiles.current.item_count(&"gem"))
 
 
-func _dot_style(active: bool) -> StyleBoxFlat:
+func _box_style(fill: Color, border: Color, radius: int) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
-	style.bg_color = Color("#F48B37") if active else Color("#573420")
-	style.border_color = Color("#EACD87")
+	style.bg_color = fill
+	style.border_color = border
 	style.set_border_width_all(2)
-	style.set_corner_radius_all(7)
-	return style
-
-
-func _lesson_style(done: bool) -> StyleBoxFlat:
-	var style := StyleBoxFlat.new()
-	style.bg_color = Color("#59803F") if done else Color("#34211A")
-	style.border_color = Color("#AF790F")
-	style.set_border_width_all(2)
-	style.set_corner_radius_all(4)
+	style.set_corner_radius_all(radius)
 	return style

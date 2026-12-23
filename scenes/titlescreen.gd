@@ -67,12 +67,8 @@ func _start_adventure() -> void:
 func _resume() -> void:
 	var fade := create_tween()
 	fade.tween_property(music, "volume_db", -40.0, SceneFader.DEFAULT_FADE_OUT)
-	await SceneFader.fade_to_black()
 	var scene_path := Profiles.current.last_scene
 	if not scene_path.begins_with("res://") or not ResourceLoader.exists(scene_path, "PackedScene"):
 		scene_path = TREEHOUSE
-	var result := get_tree().change_scene_to_file(scene_path)
-	if result != OK:
+	if await SceneFader.change_scene(scene_path) != OK:
 		starting_intro = false
-		push_error("Unable to open %s: %s" % [scene_path, error_string(result)])
-	SceneFader.fade_from_black()

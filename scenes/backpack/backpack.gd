@@ -14,7 +14,6 @@ const SWIPE_DISTANCE := 80.0
 @export var settings: BackpackSettings
 
 var _things: Array[Item] = []
-var _quest_items: Array[Item] = []
 var _selected: Item
 var _page := 0
 var _lock: Lock
@@ -91,23 +90,23 @@ func close() -> void:
 
 func _refresh() -> void:
 	_things.clear()
-	_quest_items.clear()
+	var quest_items: Array[Item] = []
 	for id in Profiles.current.backpack:
 		var item := Item.find(id)
 		if item:
-			(_quest_items if item.is_quest_item else _things).append(item)
+			(quest_items if item.is_quest_item else _things).append(item)
 
-	while _quest_row.get_child_count() < _quest_items.size():
+	while _quest_row.get_child_count() < quest_items.size():
 		_add_slot(_quest_row)
 	for i in _quest_row.get_child_count():
 		var slot := _quest_row.get_child(i) as BackpackSlot
-		slot.visible = i < _quest_items.size()
-		_fill(slot, _quest_items, i)
+		slot.visible = i < quest_items.size()
+		_fill(slot, quest_items, i)
 
 	if _selected == null or not Profiles.current.backpack.has(_selected.id):
 		_selected = null
-		if not _quest_items.is_empty():
-			_selected = _quest_items[0]
+		if not quest_items.is_empty():
+			_selected = quest_items[0]
 		elif not _things.is_empty():
 			_selected = _things[0]
 	_show_page()

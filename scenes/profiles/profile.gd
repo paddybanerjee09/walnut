@@ -128,10 +128,10 @@ func remove_item(item: StringName, count: int = 1) -> bool:
 		return false
 	if left == 0:
 		backpack.erase(item)
+		if in_hand == item:
+			hold(&"")
 	else:
 		backpack[item] = left
-	if left == 0 and in_hand == item:
-		hold(&"")
 	changed.emit()
 	return true
 

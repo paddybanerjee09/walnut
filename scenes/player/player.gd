@@ -98,9 +98,8 @@ func _follow_path(delta: float) -> void:
 	while not _path.is_empty() and global_position.distance_to(_path[0]) <= maxf(speed * delta, 2.0):
 		_path.remove_at(0)
 	if _path.is_empty():
-		_path.append(global_position)
 		var reachable := _reachable
-		_end_walk(reachable)
+		_finish_walk(reachable)
 		if not reachable:
 			shake_head()
 		return
@@ -114,9 +113,13 @@ func _follow_path(delta: float) -> void:
 		shake_head()
 
 
+## Does nothing when no walk is under way.
 func _end_walk(reached: bool) -> void:
-	if _path.is_empty():
-		return
+	if not _path.is_empty():
+		_finish_walk(reached)
+
+
+func _finish_walk(reached: bool) -> void:
 	_path.clear()
 	if reached:
 		velocity = Vector2.ZERO

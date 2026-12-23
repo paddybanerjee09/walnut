@@ -36,12 +36,8 @@ func _leave() -> void:
 	if WorldMap.is_opening():
 		return
 	_door.enabled = false
-	await SceneFader.fade_to_black()
-	var result := get_tree().change_scene_to_file(next_scene)
-	if result != OK:
+	if await SceneFader.change_scene(next_scene) != OK:
 		_door.enabled = true
-		push_error("Unable to open %s: %s" % [next_scene, error_string(result)])
-	SceneFader.fade_from_black()
 
 
 ## The small coins on the desk match the ones left in the close-up.
