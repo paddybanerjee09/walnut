@@ -12,7 +12,8 @@
 ## Profiles and backpack
 
 - [[Profiles]] records the separate saved playthroughs. The data and saving work with one test profile; there is no profile screen yet.
-- [[Backpack]] records the backpack. The panel (B or the button beside Map) shows items, quest items and pages. Picking up and using items is not built yet.
+- [[Backpack]] records the backpack. The panel (B or the button beside Map) shows items, quest items and pages.
+- [[Interactions]] records labels, walking over to things, pickups, locks and close-ups. The treehouse has coins, potions, and a key for the door.
 
 ## Scene transitions
 

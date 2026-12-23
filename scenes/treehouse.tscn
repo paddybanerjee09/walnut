@@ -8,6 +8,16 @@
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="6_player"]
 [ext_resource type="PackedScene" path="res://scenes/ui/map_button.tscn" id="7_map_button"]
 [ext_resource type="PackedScene" path="res://scenes/backpack/backpack_button.tscn" id="8_backpack_button"]
+[ext_resource type="Script" path="res://scenes/treehouse/treehouse.gd" id="9_treehouse"]
+[ext_resource type="Script" path="res://scenes/interaction/lock.gd" id="10_lock"]
+[ext_resource type="Script" path="res://scenes/interaction/interactable.gd" id="11_interactable"]
+[ext_resource type="PackedScene" path="res://scenes/interaction/pickup.tscn" id="12_pickup"]
+[ext_resource type="Resource" path="res://scenes/backpack/items/key.tres" id="13_key"]
+[ext_resource type="Resource" path="res://scenes/backpack/items/potion_speed.tres" id="14_speed"]
+[ext_resource type="Resource" path="res://scenes/backpack/items/potion_strength.tres" id="15_strength"]
+[ext_resource type="Resource" path="res://scenes/backpack/items/potion_invisible.tres" id="16_invisible"]
+[ext_resource type="Texture2D" path="res://assets/staging/backpack/icons/crown-coin.svg" id="17_coin"]
+[ext_resource type="AudioStream" path="res://assets/staging/cinematics/intro/shot-05/door-creak.wav" id="18_creak"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_horizontal_wall"]
 size = Vector2(1108, 24)
@@ -26,6 +36,8 @@ size = Vector2(62, 34)
 
 [node name="Treehouse" type="Node2D"]
 y_sort_enabled = true
+script = ExtResource("9_treehouse")
+walk_area = Rect2(86, 282, 1108, 459)
 
 [node name="Background" type="Sprite2D" parent="."]
 z_index = -1
@@ -35,6 +47,19 @@ centered = false
 region_enabled = true
 region_rect = Rect2(0, 145, 1672, 796)
 region_filter_clip_enabled = true
+
+[node name="OpenDoor" type="Node2D" parent="."]
+visible = false
+z_index = -1
+position = Vector2(0, 1)
+
+[node name="Outside" type="Polygon2D" parent="OpenDoor"]
+color = Color(0.051, 0.188, 0.204, 1)
+polygon = PackedVector2Array(257.0, 303.0, 257.0, 136.0, 259.0, 120.5, 265.0, 106.0, 274.4, 93.6, 286.8, 84.0, 301.1, 78.0, 316.5, 76.0, 331.9, 78.0, 346.2, 84.0, 358.6, 93.6, 368.0, 106.0, 374.0, 120.5, 376.0, 136.0, 376.0, 303.0)
+
+[node name="Leaf" type="Polygon2D" parent="OpenDoor"]
+color = Color(0.427, 0.584, 0.345, 1)
+polygon = PackedVector2Array(257.0, 303.0, 257.0, 136.0, 259.0, 120.5, 265.0, 106.0, 274.4, 93.6, 284.0, 119.0, 284.0, 315.0)
 
 [node name="Walls" type="StaticBody2D" parent="."]
 collision_mask = 0
@@ -96,6 +121,97 @@ offset = Vector2(-887, -798)
 [node name="Footprint" type="CollisionShape2D" parent="Desk"]
 position = Vector2(0, -25)
 shape = SubResource("RectangleShape2D_desk")
+
+[node name="Coins" type="Node2D" parent="Desk"]
+
+[node name="DeskCoin1" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(-88, -98)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin2" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(-62, -107)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin3" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(-40, -96)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin4" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(-8, -105)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin5" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(18, -97)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin6" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(50, -106)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskCoin7" type="Sprite2D" parent="Desk/Coins"]
+self_modulate = Color(0.992, 0.776, 0.298, 1)
+position = Vector2(80, -98)
+scale = Vector2(0.036, 0.026)
+texture = ExtResource("17_coin")
+
+[node name="DeskSpot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 873.0
+offset_top = 540.0
+offset_right = 1117.0
+offset_bottom = 668.0
+script = ExtResource("11_interactable")
+stand_at = Vector2(-35, 100)
+
+[node name="Door" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 237.0
+offset_top = 52.0
+offset_right = 396.0
+offset_bottom = 306.0
+script = ExtResource("10_lock")
+lock_id = &"treehouse_door"
+opens_with = ExtResource("13_key")
+action = 3
+stand_at = Vector2(80, 293)
+
+[node name="DoorCreak" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("18_creak")
+
+[node name="Key" parent="." instance=ExtResource("12_pickup")]
+position = Vector2(516, 696)
+item = ExtResource("13_key")
+id = &"treehouse_key"
+picture_size = 48.0
+
+[node name="SpeedPotion" parent="." instance=ExtResource("12_pickup")]
+position = Vector2(560, 398)
+item = ExtResource("14_speed")
+id = &"treehouse_potion_speed"
+
+[node name="StrengthPotion" parent="." instance=ExtResource("12_pickup")]
+position = Vector2(230, 540)
+item = ExtResource("15_strength")
+id = &"treehouse_potion_strength"
+
+[node name="InvisiblePotion" parent="." instance=ExtResource("12_pickup")]
+position = Vector2(700, 570)
+item = ExtResource("16_invisible")
+id = &"treehouse_potion_invisible"
 
 [node name="Player" parent="." instance=ExtResource("6_player")]
 position = Vector2(790, 410)

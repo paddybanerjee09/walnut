@@ -1152,6 +1152,15 @@
       "license": "UNCONFIRMED: confirm with the team",
       "attribution": "Unknown until the creator is confirmed",
       "usage": "Icon for the invisible potion in the backpack, cropped in Godot"
+    },
+    {
+      "path": "assets/staging/backpack/icons/crown-coin.svg",
+      "original_url": "https://game-icons.net/1x1/lorc/crown-coin.html",
+      "reference": "asset-libraries/Game Icons/icons/ffffff/transparent/1x1/lorc/crown-coin.svg",
+      "creator": "Lorc (game-icons.net)",
+      "license": "CC BY 3.0",
+      "attribution": "Credit \"Crown Coin\" icon by Lorc, game-icons.net, CC BY 3.0",
+      "usage": "Placeholder for a single coin on the treehouse desk. White SVG tinted in Godot"
     }
   ]
 }

@@ -1,0 +1,134 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/interaction/close_up.gd" id="1_close_up"]
+[ext_resource type="Theme" path="res://scenes/ui/parchment_theme.tres" id="2_theme"]
+[ext_resource type="PackedScene" path="res://scenes/interaction/pickup.tscn" id="3_pickup"]
+[ext_resource type="Resource" path="res://scenes/backpack/items/coin.tres" id="4_coin"]
+[ext_resource type="Texture2D" path="res://assets/staging/backpack/icons/crown-coin.svg" id="5_coin_picture"]
+[ext_resource type="PackedScene" path="res://scenes/backpack/backpack_button.tscn" id="6_backpack_button"]
+
+[node name="CloseUp" type="CanvasLayer"]
+process_mode = 3
+layer = 30
+script = ExtResource("1_close_up")
+
+[node name="Root" type="Control" parent="."]
+physics_interpolation_mode = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme = ExtResource("2_theme")
+
+[node name="Tabletop" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.537, 0.314, 0.196, 1)
+
+[node name="Seam1" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 133.0
+offset_bottom = 137.0
+color = Color(0.341, 0.204, 0.125, 1)
+
+[node name="Seam2" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 268.0
+offset_bottom = 272.0
+color = Color(0.341, 0.204, 0.125, 1)
+
+[node name="Seam3" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 403.0
+offset_bottom = 407.0
+color = Color(0.341, 0.204, 0.125, 1)
+
+[node name="Seam4" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 538.0
+offset_bottom = 542.0
+color = Color(0.341, 0.204, 0.125, 1)
+
+[node name="Edge" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -46.0
+offset_bottom = 0.0
+color = Color(0.341, 0.204, 0.125, 1)
+
+[node name="EdgeLine" type="ColorRect" parent="Root"]
+layout_mode = 0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -52.0
+offset_bottom = -46.0
+color = Color(0.204, 0.129, 0.102, 1)
+
+[node name="BackButton" type="Button" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 136.0
+offset_bottom = 68.0
+text = "Back"
+
+[node name="DeskCoin1" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(270, 330)
+item = ExtResource("4_coin")
+id = &"desk_coin_1"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin2" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(430, 520)
+item = ExtResource("4_coin")
+id = &"desk_coin_2"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin3" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(520, 290)
+item = ExtResource("4_coin")
+id = &"desk_coin_3"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin4" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(640, 440)
+item = ExtResource("4_coin")
+id = &"desk_coin_4"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin5" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(790, 300)
+item = ExtResource("4_coin")
+id = &"desk_coin_5"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin6" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(860, 560)
+item = ExtResource("4_coin")
+id = &"desk_coin_6"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="DeskCoin7" parent="Root" instance=ExtResource("3_pickup")]
+position = Vector2(1010, 410)
+item = ExtResource("4_coin")
+id = &"desk_coin_7"
+picture = ExtResource("5_coin_picture")
+picture_size = 88.0
+
+[node name="BackpackButton" parent="." instance=ExtResource("6_backpack_button")]
+layer = 31
